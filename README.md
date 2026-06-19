@@ -10,14 +10,13 @@ The patches were built against City Car Driving 2, Build 126 (revision 222730). 
 
 ## Installation
 
-1. Download the repository (Code, then Download ZIP), or download the `.pak` directly from the language folder.
-2. Open the folder for your language:
-   - Simplified Chinese: [`zh-Hans/`](zh-Hans/), file `pakchunk999-Windows_P.pak`
-   - Spanish: [`es/`](es/), file `pakchunk999es-Windows_P.pak`
-3. Copy that `.pak` into the game's `Paks` directory:
+1. Download the `.pak` for your language from the [latest release](https://github.com/sayluca/ccd2-translation-patch/releases/latest):
+   - Simplified Chinese: `pakchunk999-Windows_P.pak`
+   - Spanish: `pakchunk999es-Windows_P.pak`
+2. Copy that `.pak` into the game's `Paks` directory:
    `…\City Car Driving 2.0\CityCarDriving2\Content\Paks\`
    In Steam, this folder can be opened from the game's context menu under Manage, Browse local files.
-4. Start the game and select the language under Settings, Language.
+3. Start the game and select the language under Settings, Language.
 
 To uninstall, delete the `.pak` from the `Paks` directory.
 
@@ -25,7 +24,7 @@ Only one language pack should be installed at a time. Each pack registers its ow
 
 ## Editing the translation
 
-The translation can be edited in a web browser, without installing anything:
+The translation can be edited in a web browser, without installing anything. Download the project zip from the [latest release](https://github.com/sayluca/ccd2-translation-patch/releases/latest) (or use Code → Download ZIP), unzip it, then:
 
 1. Open the editor in your language folder (`zh-Hans/翻译编辑器.html` or `es/editor_traduccion.html`).
 2. Open the `.csv` file next to it (`翻译表.csv` or `traduccion.csv`).
