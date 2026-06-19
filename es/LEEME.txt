@@ -1,0 +1,31 @@
+CCD2: traducción al español (versión de la comunidad)
+=====================================================
+
+Este parche añade el idioma español a City Car Driving 2.0. Solo cambia los
+textos y no modifica el juego.
+
+1. Instalación
+   a. Cierra el juego por completo.
+   b. Copia el archivo pakchunk999es-Windows_P.pak en la carpeta Paks del juego:
+      ...\City Car Driving 2.0\CityCarDriving2\Content\Paks\
+   c. Inicia el juego y selecciona el idioma en Ajustes, Idioma, Español.
+   Para desinstalar, elimina ese archivo de la carpeta Paks.
+
+2. Editar la traducción (opcional, sin necesidad de programas adicionales)
+   a. Abre editor_traduccion.html en un navegador (Edge o Chrome; no requiere
+      instalación).
+   b. Pulsa "Abrir traduccion.csv" y elige el archivo traduccion.csv de esta carpeta.
+   c. El texto original en inglés aparece a la izquierda, solo como referencia; la
+      traducción al español se edita a la derecha. Las entradas pueden filtrarse por
+      categoría y buscarse. Si una {variable} o un plural deja de coincidir con el
+      original, la fila se marca.
+   d. Pulsa "Generar parche .pak". El navegador descargará el archivo
+      pakchunk999eszz-Windows_P.pak.
+   e. Copia ese archivo en la carpeta Paks y reinicia el juego. Tus cambios tienen
+      prioridad sobre el parche base. Elimínalo para volver al estado anterior.
+
+3. Notas
+   a. No guardes traduccion.csv con WPS ni Excel, ya que se corrompe la codificación;
+      utiliza el editor incluido.
+   b. Mantén instalado el parche base (pakchunk999es-Windows_P.pak): es el que aporta
+      la opción de idioma español. El archivo pakchunk999eszz solo sustituye el texto.

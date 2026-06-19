@@ -1,0 +1,11 @@
+# build scratch / 临时工作目录
+tools/build/
+tools/_*/
+tools/SHS/
+# third-party binaries fetched by the maintainer (see tools/MAINTAINER.md)
+tools/repak.exe
+tools/UnrealLocres.exe
+tools/*.dll
+# backups / temp
+*.bak
+*.tmp

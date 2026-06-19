@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CCD2 Translation Editor</title>
+<style>
+  :root{--bg:#1e2229;--panel:#272c34;--line:#3a414c;--txt:#e6e9ee;--muted:#9aa3af;--en:#aeb6c2;--accent:#ffb347;--warn:#ff6b6b;--ok:#5fd38d;}
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:"Segoe UI","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--txt);font-size:14px;}
+  header{position:sticky;top:0;z-index:10;background:var(--panel);border-bottom:1px solid var(--line);padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+  header h1{font-size:15px;margin:0 8px 0 0;color:var(--accent);}
+  button{background:#3a8a6b;border:none;color:#fff;padding:7px 14px;border-radius:6px;cursor:pointer;font-size:13px;}
+  button.sec{background:#444b56;}
+  button:hover{filter:brightness(1.12);}
+  input[type=text],select{background:#1a1d23;border:1px solid var(--line);color:var(--txt);padding:7px 10px;border-radius:6px;}
+  input[type=text]{min-width:200px;}
+  .stat{color:var(--muted);} .stat .w{color:var(--warn);}
+  label.chk{color:var(--muted);font-size:13px;cursor:pointer;user-select:none;}
+  #list{padding:10px 14px 80px;}
+  .row{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px;}
+  .row.warn{border-color:var(--warn);}
+  .row.edited{border-left:3px solid var(--accent);padding-left:9px;}
+  .key{font-size:11px;color:var(--muted);margin-bottom:6px;word-break:break-all;font-family:Consolas,monospace;display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+  .cat{background:#34507a;color:#cfe0ff;font-family:"Segoe UI","Microsoft YaHei",sans-serif;font-size:11px;padding:1px 8px;border-radius:10px;white-space:nowrap;}
+  .cells{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  @media(max-width:760px){.cells{grid-template-columns:1fr;}}
+  .en{color:var(--en);white-space:pre-wrap;background:#1a1d23;border:1px solid var(--line);border-radius:6px;padding:8px;line-height:1.5;}
+  .zhwrap{display:flex;flex-direction:column;}
+  textarea{width:100%;background:#15181d;border:1px solid var(--line);color:var(--txt);border-radius:6px;padding:8px;font-family:inherit;font-size:14px;line-height:1.5;resize:vertical;field-sizing:content;min-height:40px;}
+  textarea.bad{border-color:var(--warn);background:#2a1a1a;}
+  .msg{font-size:12px;color:var(--warn);margin-top:4px;min-height:15px;}
+  #empty{padding:48px 20px;text-align:center;color:var(--muted);line-height:1.8;}
+  kbd{background:#1a1d23;border:1px solid var(--line);border-radius:4px;padding:1px 6px;color:var(--accent);}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="h1">CCD2</h1>
+  <select id="uiLang" title="Interface language">
+    <option value="en">English</option>
+    <option value="zh">中文</option>
+    <option value="es">Español</option>
+  </select>
+  <button id="openBtn"></button>
+  <button id="saveBtn" class="sec"></button>
+  <button id="genBtn"></button>
+  <select id="catSel"></select>
+  <input type="text" id="search">
+  <label class="chk"><input type="checkbox" id="onlyWarn"> <span id="lblWarn"></span></label>
+  <label class="chk"><input type="checkbox" id="onlyEdited"> <span id="lblEdited"></span></label>
+  <span class="stat" id="stat"></span>
+  <input type="file" id="fileInput" accept=".csv" style="display:none">
+</header>
+<div id="empty"></div>
+<div id="list"></div>
+<script>
+const CSVNAME='__CSVNAME__', PAKNAME='__PAKNAME__';
+const I18N={
+ en:{
+  title:'CCD2 Translation Editor',
+  open:'Open {csv}', save:'Save table', gen:'Generate patch .pak',
+  filterTitle:'Filter by category', catAll:'All categories',
+  searchPh:'Search source / translation / key…',
+  onlyWarn:'Warnings only', onlyEdited:'Edited only',
+  stat:'<b>{t}</b> entries · <b>{e}</b> edited · <span class="w"><b>{w}</b></span> warnings',
+  empty:'Click <kbd>Open {csv}</kbd> to begin.<br>The English source is on the left (read-only); the translation is on the right. Edit only the right side.<br>Entries can be filtered by category and searched. If a <kbd>{variable}</kbd> or a plural no longer matches the source, the row is flagged.<br>When finished, click <kbd>Generate patch .pak</kbd> and place the file in the Paks folder of the game.<br>Do not save the CSV in Excel or WPS; use this editor.',
+  cats:{menu:'Menu / Settings',control:'Controls / Input',vehicle:'Vehicle / Dashboard',place:'Places / Services',police:'Police / Exams',delivery:'Deliveries / Work',otherUI:'Other UI',tasks:'Missions / Tasks',dialogue:'Dialogue',tutorial:'Tutorial / Driving school',phone:'Phone',traffic:'Traffic / Violations',vehspec:'Vehicle data',trans:'Transactions / Rewards',credits:'Credits',legal:'Legal terms',other:'Other'},
+  mEmptied:'The translation is empty',
+  mPh:'A {…} marker was changed (it must match the source)',
+  mPlural:'The |plural structure was changed',
+  aEmptyFile:'The file is empty or could not be read',
+  aNoFile:'No file is open yet',
+  aOpenFirst:'Open {csv} first',
+  aGenFail:'Generation failed: ',
+  cSaveWarn:'There are {n} warnings (markers / plural / empty). They may cause errors.\nSave anyway?',
+  cGenWarn:'There are {n} warnings (markers / plural / empty). They may cause errors in the patch.\nGenerate anyway?',
+  tExport:'{csv} exported. Replace the original file.',
+  tSaved:'Saved. Now click Generate patch .pak.',
+  tGen:'{pak} generated. Copy it into the Paks folder of the game and restart.'
+ },
+ zh:{
+  title:'CCD2 翻译编辑器',
+  open:'打开 {csv}', save:'保存表格', gen:'生成补丁 .pak',
+  filterTitle:'按分类筛选', catAll:'全部分类',
+  searchPh:'搜索 英文 / 译文 / 键名…',
+  onlyWarn:'只看警告', onlyEdited:'只看已改',
+  stat:'共 <b>{t}</b> 条 · 已改 <b>{e}</b> · 警告 <span class="w"><b>{w}</b></span>',
+  empty:'点击上方 <kbd>打开 {csv}</kbd> 开始。<br>左侧是英文原文(只读参考),右侧是译文,只改右侧即可。<br>可按分类筛选与搜索。改坏 <kbd>{变量}</kbd> 或复数结构,该行会标红。<br>改完点 <kbd>生成补丁 .pak</kbd>,把文件放进游戏 Paks 目录。<br>请勿用 Excel 或 WPS 保存 CSV(会乱码),请使用本编辑器。',
+  cats:{menu:'菜单 / 设置',control:'控制 / 输入',vehicle:'车内 / 仪表',place:'场所 / 服务',police:'警局 / 考试',delivery:'送货 / 工作',otherUI:'其它界面',tasks:'任务 / 待办',dialogue:'剧情对话',tutorial:'教程 / 学车',phone:'手机',traffic:'交规 / 违规',vehspec:'车辆参数',trans:'交易 / 奖励',credits:'制作人员',legal:'法律条款',other:'其它'},
+  mEmptied:'译文被清空了',
+  mPh:'占位符 {…} 被改动(请与原文保持一致)',
+  mPlural:'复数 |plural 结构被改动',
+  aEmptyFile:'文件为空或解析失败',
+  aNoFile:'还没打开文件',
+  aOpenFirst:'请先打开 {csv}',
+  aGenFail:'生成失败: ',
+  cSaveWarn:'还有 {n} 条警告(占位符 / 复数 / 空译),可能导致出错。\n仍要保存吗?',
+  cGenWarn:'有 {n} 条警告(占位符 / 复数 / 空译),生成的补丁里可能出错。\n仍要生成吗?',
+  tExport:'已导出 {csv},覆盖原文件后再使用。',
+  tSaved:'已保存。接下来点「生成补丁 .pak」。',
+  tGen:'已生成 {pak},放进游戏 Paks 目录并重启即可。'
+ },
+ es:{
+  title:'Editor de traducción CCD2',
+  open:'Abrir {csv}', save:'Guardar tabla', gen:'Generar parche .pak',
+  filterTitle:'Filtrar por categoría', catAll:'Todas las categorías',
+  searchPh:'Buscar inglés / traducción / clave…',
+  onlyWarn:'Solo avisos', onlyEdited:'Solo modificados',
+  stat:'<b>{t}</b> entradas · <b>{e}</b> editadas · <span class="w"><b>{w}</b></span> avisos',
+  empty:'Pulsa <kbd>Abrir {csv}</kbd> para empezar.<br>El inglés original está a la izquierda (solo lectura); la traducción, a la derecha. Edita solo la derecha.<br>Las entradas pueden filtrarse por categoría y buscarse. Si una <kbd>{variable}</kbd> o un plural deja de coincidir con el original, la fila se marca.<br>Al terminar, pulsa <kbd>Generar parche .pak</kbd> y coloca el archivo en la carpeta Paks del juego.<br>No guardes el CSV en Excel o WPS; usa este editor.',
+  cats:{menu:'Menú / Ajustes',control:'Controles / Entrada',vehicle:'Vehículo / Tablero',place:'Lugares / Servicios',police:'Policía / Exámenes',delivery:'Entregas / Trabajo',otherUI:'Otra interfaz',tasks:'Misiones / Tareas',dialogue:'Diálogos',tutorial:'Tutorial / Autoescuela',phone:'Teléfono',traffic:'Tráfico / Infracciones',vehspec:'Datos del vehículo',trans:'Transacciones / Recompensas',credits:'Créditos',legal:'Términos legales',other:'Otros'},
+  mEmptied:'La traducción está vacía',
+  mPh:'Se cambió un marcador {…} (debe coincidir con el original)',
+  mPlural:'Se cambió la estructura de plural |plural',
+  aEmptyFile:'El archivo está vacío o no se pudo leer',
+  aNoFile:'Aún no has abierto un archivo',
+  aOpenFirst:'Primero abre {csv}',
+  aGenFail:'Error al generar: ',
+  cSaveWarn:'Hay {n} avisos (marcadores / plural / vacío). Pueden causar errores.\n¿Guardar igualmente?',
+  cGenWarn:'Hay {n} avisos (marcadores / plural / vacío). Pueden fallar en el parche.\n¿Generar igualmente?',
+  tExport:'{csv} exportado. Reemplaza el archivo original.',
+  tSaved:'Guardado. Ahora pulsa Generar parche .pak.',
+  tGen:'{pak} generado. Cópialo en la carpeta Paks del juego y reinicia.'
+ }
+};
+let LANG=(function(){try{return localStorage.getItem('ccd2_uilang')||'__DEFAULTLANG__';}catch(e){return '__DEFAULTLANG__';}})();
+if(!I18N[LANG])LANG='en';
+function fmt(s,n){return String(s).replace(/\{csv\}/g,CSVNAME).replace(/\{pak\}/g,PAKNAME).replace(/\{n\}/g,n);}
+function T(k){return I18N[LANG][k];}
+
+const PH=/\{[^}]*\}/g;
+const BOM='﻿';
+let header=['key','source','target'], data=[], rows=[], fileHandle=null;
+
+function decodeSmart(buf){
+  try{ return new TextDecoder('utf-8',{fatal:true}).decode(buf); }
+  catch(e){ try{ return new TextDecoder('gb18030').decode(buf); }catch(e2){ return new TextDecoder('utf-8').decode(buf); } }
+}
+function parseCSV(t){
+  if(t.charCodeAt(0)===0xFEFF)t=t.slice(1);
+  const out=[];let f='',r=[],q=false,i=0;
+  while(i<t.length){const c=t[i];
+    if(q){ if(c==='"'){ if(t[i+1]==='"'){f+='"';i+=2;continue;} q=false;i++;} else {f+=c;i++;} }
+    else{ if(c==='"'){q=true;i++;} else if(c===','){r.push(f);f='';i++;} else if(c==='\n'){r.push(f);out.push(r);r=[];f='';i++;} else if(c==='\r'){i++;} else {f+=c;i++;} }
+  }
+  if(f!==''||r.length){r.push(f);out.push(r);}
+  return out;
+}
+function csvField(s){s=(s==null)?'':String(s);return /[",\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;}
+function toCSV(){let L=[header.slice(0,3).map(csvField).join(',')];for(const d of data)L.push([d[0],d[1],d[2]].map(csvField).join(','));return BOM+L.join('\r\n')+'\r\n';}
+
+function categoryOf(key){
+  const ns=key.split('/')[0], sub=key.indexOf('/')>=0?key.split('/')[1]:'';
+  if(ns==='UI'||ns==='ST_UI'){
+    const s=sub;
+    if(/^(MainMenu|SaveGame|Time|UI_Settings|UI_Display|Localization)/.test(s))return 'menu';
+    if(/^(UI_Input|ControlSystem|Input)/.test(s))return 'control';
+    if(/^(Vehicle|UI_Vehicle)/.test(s))return 'vehicle';
+    if(/^(GasStation|CarWash|CarPaint|RepairStation|Garage|BuyCar|Bar)/.test(s))return 'place';
+    if(/^(PoliceStation|Autodrome|Autodrom|Exercise|Fines)/.test(s))return 'police';
+    if(/^(Shipping|Delivery|Tasks|Inventory)/.test(s))return 'delivery';
+    return 'otherUI';
+  }
+  const m={
+    'CCD2_MissionsTasks':'tasks','CCD2_MissionsText':'tasks','CCD2_TodoList':'tasks','CCD2_FinishWidgetText':'tasks',
+    'MissionCues':'dialogue','MissionMessages':'dialogue','CCD2_DialogueAuthors':'dialogue',
+    'Education':'tutorial','Telephone':'phone',
+    'CCD2_RuleMessages':'traffic','PlayerMistakes':'traffic',
+    'VehicleSpecifications':'vehspec','VehicleSpecificationValues':'vehspec',
+    'CCD2_Transactions':'trans','Rewards':'trans',
+    'ST_Credits':'credits','ST_CCD2_Jurisprudence':'legal'
+  };
+  return m[ns]||'other';
+}
+
+function phSet(s){return ((s||'').match(PH)||[]).slice().sort().join('|');}
+function plc(s){return ((s||'').match(/\|plural\(/g)||[]).length;}
+function checkRow(orig,cur){
+  if(orig&&orig.trim()&&(!cur||!cur.trim()))return T('mEmptied');
+  if(phSet(orig)!==phSet(cur))return T('mPh');
+  if(plc(orig)!==plc(cur))return T('mPlural');
+  return '';
+}
+
+function loadData(text){
+  const all=parseCSV(text);
+  if(all.length<2){alert(fmt(T('aEmptyFile')));return;}
+  header=all[0];
+  data=all.slice(1).filter(r=>r.length&&r[0]!=='').map(r=>[r[0]||'',r[1]||'',r[2]||'']);
+  build();
+}
+function build(){
+  document.getElementById('empty').style.display='none';
+  const list=document.getElementById('list'); list.innerHTML=''; rows=[];
+  const frag=document.createDocumentFragment();
+  data.forEach((d,idx)=>{
+    const cat=categoryOf(d[0]);
+    const row=document.createElement('div');row.className='row';
+    const key=document.createElement('div');key.className='key';
+    const chip=document.createElement('span');chip.className='cat';chip.textContent=I18N[LANG].cats[cat];
+    key.appendChild(chip);key.appendChild(document.createTextNode(d[0]));
+    const cells=document.createElement('div');cells.className='cells';
+    const en=document.createElement('div');en.className='en';en.textContent=d[1];
+    const zhw=document.createElement('div');zhw.className='zhwrap';
+    const ta=document.createElement('textarea');ta.value=d[2];ta.spellcheck=false;
+    ta.rows=Math.min(Math.max((d[2].match(/\n/g)||[]).length+1+Math.floor(d[2].length/55),1),40);
+    const msg=document.createElement('div');msg.className='msg';
+    zhw.appendChild(ta);zhw.appendChild(msg);
+    cells.appendChild(en);cells.appendChild(zhw);
+    row.appendChild(key);row.appendChild(cells);
+    frag.appendChild(row);
+    const rec={row,ta,msg,key:d[0],en:d[1],orig:d[2],idx,cat};
+    rows.push(rec);
+    ta.addEventListener('input',()=>{ data[idx][2]=ta.value; updateRow(rec,true); updateStat(); applyFilter(rec); });
+    updateRow(rec,false);
+  });
+  list.appendChild(frag);
+  populateCats();
+  updateStat();
+}
+function populateCats(){
+  const sel=document.getElementById('catSel');
+  const cnt={}; for(const r of rows){cnt[r.cat]=(cnt[r.cat]||0)+1;}
+  const cats=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]);
+  let h='<option value="">'+T('catAll')+' ('+rows.length+')</option>';
+  for(const c of cats){h+='<option value="'+c+'">'+I18N[LANG].cats[c]+' ('+cnt[c]+')</option>';}
+  sel.innerHTML=h;
+}
+function updateRow(rec,grow){
+  const d=data[rec.idx]; const w=checkRow(rec.orig, d[2]);
+  rec.msg.textContent=w;
+  rec.ta.classList.toggle('bad',!!w);
+  rec.row.classList.toggle('warn',!!w);
+  rec.row.classList.toggle('edited',d[2]!==rec.orig);
+  rec._warn=!!w; rec._edited=(d[2]!==rec.orig);
+}
+function updateStat(){
+  let w=0,e=0; for(const r of rows){if(r._warn)w++;if(r._edited)e++;}
+  document.getElementById('stat').innerHTML=T('stat').replace('{t}',rows.length).replace('{e}',e).replace('{w}',w);
+}
+function applyFilter(rec){
+  const q=document.getElementById('search').value.trim().toLowerCase();
+  const ow=document.getElementById('onlyWarn').checked, oe=document.getElementById('onlyEdited').checked;
+  const cat=document.getElementById('catSel').value;
+  let show=true;
+  if(cat&&rec.cat!==cat)show=false;
+  if(ow&&!rec._warn)show=false;
+  if(oe&&!rec._edited)show=false;
+  if(show&&q){const hay=(rec.key+'\n'+rec.en+'\n'+data[rec.idx][2]).toLowerCase();if(hay.indexOf(q)<0)show=false;}
+  rec.row.style.display=show?'':'none';
+}
+function filterAll(){for(const r of rows)applyFilter(r);}
+
+document.getElementById('search').addEventListener('input',filterAll);
+document.getElementById('catSel').addEventListener('change',filterAll);
+document.getElementById('onlyWarn').addEventListener('change',filterAll);
+document.getElementById('onlyEdited').addEventListener('change',filterAll);
+
+document.getElementById('openBtn').addEventListener('click',async()=>{
+  try{
+    if(window.showOpenFilePicker){
+      const [h]=await window.showOpenFilePicker({types:[{description:'CSV',accept:{'text/csv':['.csv']}}]});
+      fileHandle=h; const f=await h.getFile(); loadData(decodeSmart(await f.arrayBuffer()));
+    } else { document.getElementById('fileInput').click(); }
+  }catch(e){ if(e&&e.name==='AbortError') return; document.getElementById('fileInput').click(); }
+});
+document.getElementById('fileInput').addEventListener('change',e=>{
+  const f=e.target.files[0]; if(!f)return;
+  const rd=new FileReader(); rd.onload=()=>loadData(decodeSmart(rd.result)); rd.readAsArrayBuffer(f);
+});
+document.getElementById('saveBtn').addEventListener('click',async()=>{
+  if(!data.length){alert(fmt(T('aNoFile')));return;}
+  const warn=rows.filter(r=>r._warn).length;
+  if(warn && !confirm(fmt(T('cSaveWarn'),warn))) return;
+  const out=toCSV();
+  const dl=()=>{ const b=new Blob([out],{type:'text/csv'}); const a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=CSVNAME; a.click(); toast(fmt(T('tExport'))); };
+  try{
+    if(fileHandle){ const w=await fileHandle.createWritable(); await w.write(out); await w.close(); toast(fmt(T('tSaved'))); }
+    else { dl(); }
+  }catch(e){ dl(); }
+});
+function toast(m){const s=document.getElementById('stat');s.innerHTML='<b style="color:var(--ok)">'+m+'</b>';setTimeout(updateStat,6000);}
+
+// ===================== Generate .pak directly (no .bat) =====================
+const TEMPLATE = __TEMPLATE__;
+const MAGIC=[0x0e,0x14,0x74,0x75,0x67,0x4a,0x03,0xfc,0x4a,0x15,0x90,0x9d,0xc3,0x37,0x7f,0x1b];
+function hexToBytes(h){const a=new Uint8Array(h.length/2);for(let i=0;i<a.length;i++)a[i]=parseInt(h.substr(i*2,2),16);return a;}
+function b64ToBytes(b){const s=atob(b);const a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a;}
+const PHI=hexToBytes('__PHI__');
+const FDI=b64ToBytes('__FDI__');
+const COMP=new Uint8Array(160);
+function w_u32(a,v){v=v>>>0;a.push(v&255,(v>>>8)&255,(v>>>16)&255,(v>>>24)&255);}
+function w_i32(a,v){w_u32(a,v);}
+function w_i64(a,v){let b=BigInt(v);for(let i=0;i<8;i++){a.push(Number(b&255n));b>>=8n;}}
+function w_fstr(a,s){
+  if(s===''){w_i32(a,0);return;}
+  let ascii=true;for(let i=0;i<s.length;i++){if(s.charCodeAt(i)>127){ascii=false;break;}}
+  if(ascii){w_i32(a,s.length+1);for(let i=0;i<s.length;i++)a.push(s.charCodeAt(i));a.push(0);}
+  else{w_i32(a,-(s.length+1));for(let i=0;i<s.length;i++){let c=s.charCodeAt(i);a.push(c&255,(c>>8)&255);}a.push(0,0);}
+}
+function buildLocres(template,map){
+  const order=[],index=new Map(),refc=[];
+  function sid(s){if(!index.has(s)){index.set(s,order.length);order.push(s);refc.push(0);}const i=index.get(s);refc[i]++;return i;}
+  const body=[];let total=0;for(const ns of template)total+=ns[2].length;
+  w_u32(body,total);w_u32(body,template.length);
+  for(const t of template){const nh=t[0],ns=t[1],keys=t[2];
+    w_u32(body,nh);w_fstr(body,ns);w_u32(body,keys.length);
+    for(const kk of keys){const kh=kk[0],k=kk[1],sh=kk[2];
+      const full=ns?(ns+'/'+k):('/'+k);
+      const i=sid(map.has(full)?map.get(full):'');
+      w_u32(body,kh);w_fstr(body,k);w_u32(body,sh);w_i32(body,i);}}
+  const out=[];for(const b of MAGIC)out.push(b);out.push(3);
+  const offPos=out.length;for(let i=0;i<8;i++)out.push(0);
+  for(const b of body)out.push(b);
+  const stroff=out.length;w_i32(out,order.length);
+  for(let i=0;i<order.length;i++){w_fstr(out,order[i]);w_i32(out,refc[i]);}
+  let bb=BigInt(stroff);for(let i=0;i<8;i++){out[offPos+i]=Number(bb&255n);bb>>=8n;}
+  return Uint8Array.from(out);
+}
+async function sha1(u8){const h=await crypto.subtle.digest('SHA-1',u8);return new Uint8Array(h);}
+async function buildPak(locres){
+  const recHash=await sha1(locres);
+  const body=[];w_i64(body,0);w_i64(body,locres.length);w_i64(body,locres.length);w_i32(body,0);
+  for(const b of recHash)body.push(b);body.push(0);w_u32(body,0);
+  for(const b of locres)body.push(b);
+  const idxoff=body.length,phioff=idxoff+126,fdioff=phioff+20;
+  const phihash=await sha1(PHI),fdihash=await sha1(FDI);
+  const enc=[];w_u32(enc,0xE0000000);w_u32(enc,0);w_u32(enc,locres.length);
+  const pidx=[];w_fstr(pidx,'../../../');w_i32(pidx,1);w_i64(pidx,0);
+  w_i32(pidx,1);w_i64(pidx,phioff);w_i64(pidx,20);for(const b of phihash)pidx.push(b);
+  w_i32(pidx,1);w_i64(pidx,fdioff);w_i64(pidx,FDI.length);for(const b of fdihash)pidx.push(b);
+  w_i32(pidx,enc.length);for(const b of enc)pidx.push(b);w_i32(pidx,0);
+  const idxhash=await sha1(Uint8Array.from(pidx));
+  const footer=[];for(let i=0;i<16;i++)footer.push(0);footer.push(0);
+  w_u32(footer,0x5A6F12E1);w_i32(footer,11);w_i64(footer,idxoff);w_i64(footer,126);
+  for(const b of idxhash)footer.push(b);for(const b of COMP)footer.push(b);
+  return Uint8Array.from(body.concat(pidx,Array.from(PHI),Array.from(FDI),footer));
+}
+document.getElementById('genBtn').addEventListener('click',async()=>{
+  if(!data.length){alert(fmt(T('aOpenFirst')));return;}
+  const warn=rows.filter(r=>r._warn).length;
+  if(warn && !confirm(fmt(T('cGenWarn'),warn))) return;
+  try{
+    const map=new Map();for(const d of data)map.set(d[0],d[2]);
+    const locres=buildLocres(TEMPLATE,map);
+    const pak=await buildPak(locres);
+    const blob=new Blob([pak],{type:'application/octet-stream'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=PAKNAME;a.click();
+    toast(fmt(T('tGen')));
+  }catch(e){ alert(fmt(T('aGenFail'))+e.message); }
+});
+
+function applyLang(){
+  const t=I18N[LANG];
+  document.title=fmt(t.title);
+  document.documentElement.lang=LANG;
+  document.getElementById('h1').textContent=fmt(t.title);
+  document.getElementById('openBtn').textContent=fmt(t.open);
+  document.getElementById('saveBtn').textContent=fmt(t.save);
+  document.getElementById('genBtn').textContent=fmt(t.gen);
+  document.getElementById('catSel').title=t.filterTitle;
+  document.getElementById('search').placeholder=fmt(t.searchPh);
+  document.getElementById('lblWarn').textContent=t.onlyWarn;
+  document.getElementById('lblEdited').textContent=t.onlyEdited;
+  document.getElementById('empty').innerHTML=fmt(t.empty);
+  if(data.length){ build(); } else { document.getElementById('stat').innerHTML=''; }
+}
+const uiLangSel=document.getElementById('uiLang');
+uiLangSel.value=LANG;
+uiLangSel.addEventListener('change',()=>{ LANG=uiLangSel.value; try{localStorage.setItem('ccd2_uilang',LANG);}catch(e){} applyLang(); });
+applyLang();
+</script>
+</body>
+</html>

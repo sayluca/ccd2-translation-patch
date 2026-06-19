@@ -1,0 +1,1902 @@
+﻿key,source,target
+/DB8CC77E4F6B9A23775BDF9975DB8216,,Category
+/E0728B684B9C8CDD9C04B69CD78C44D6,,Category
+/E0EA75EA45CD45FD750F598AF4CAFD95,,Category
+/55BDBFA940B2229767DE589E05172D65,,Name
+/9E90C74845E1B86048BD4EA546579C26,,Name
+/E6806DC743F09DBF314B7FB99EEE09C2,,Post
+CCD2_DialogueAuthors/JewelWearOwner,Beatrice,比阿特丽斯
+CCD2_DialogueAuthors/Market,Beatrice,比阿特丽斯
+CCD2_DialogueAuthors/TaxiStation,Galvaji,加尔瓦吉
+CCD2_DialogueAuthors/Uncle,Uncle Bruno,布鲁诺叔叔
+CCD2_DialogueAuthors/Inspector,PVPD Inspector,PVPD 考官
+CCD2_DialogueAuthors/GarageCooperative,Claudio,克劳迪奥
+CCD2_DialogueAuthors/JewelMealOwner,Matteo,马泰奥
+CCD2_DialogueAuthors/Radio,Radio,收音机
+CCD2_DialogueAuthors/CarLook,Artist,艺术家
+CCD2_DialogueAuthors/Sheriff,Sheriff,警长
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_4_Content_1,,+ 1000
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_3_Content_1,,ULGARES FOLK U92
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_6,Gas Station,加油站
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_3,Car,汽车
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_7,Car Wash,洗车
+CCD2_FinishWidgetText/MM_FamilyBusiness_FailWindow_Description_1,You failed to complete the delivery within the allotted time.,你没能在规定时间内完成配送。
+CCD2_FinishWidgetText/MM_TangentRoutes_LawViolation,You’ve made too many mistakes. A pleasant rest has turned into a complete misunderstanding…,你犯的错误太多了。一次愉快的休息，最后闹成了一场天大的误会……
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_2,Garage,车库
+CCD2_FinishWidgetText/MM_FamilyBusiness_AvailableItem_4,Garage,车库
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_4,Money,金钱
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_NoFuel,It seems something went wrong while you were driving to the city...,看样子你开车进城的路上出了点状况……
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_ResultDescription,"It feels like moving to the big city was one of the best decisions of life. Your Uncle Bruno is kindly helping you settle in: a car, a phone, and a garage are now at your full disposal.",搬到大城市，大概是这辈子做得最对的决定之一。布鲁诺叔叔热心地帮你安顿下来：一辆车、一部手机、一个车库，现在都归你随意使用。
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_2_Content_1,Bed,床
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_8,Traffic Violation Log,交通违规记录
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_2_Content_2,Parking Spot,停车位
+CCD2_FinishWidgetText/MM_FamilyBusiness_AvailableItem_3,Car Painting,汽车喷漆
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_9,Police Station,警察局
+CCD2_FinishWidgetText/MM_HelpingTheCity_ResultDescription,"After talking to Uncle Bruno, you are free to do whatever you want in the city. Helping his friends is a great opportunity to make a name for yourself, earn some money, and help the city, just as they've been urging on the radio.",和布鲁诺叔叔聊完，你就能在城里随心所欲了。帮他的朋友们搭把手，正是个闯出名头、顺便赚点钱、也为这座城市出份力的好机会——电台里大家一直都在这么号召。
+CCD2_FinishWidgetText/MM_FamilyBusiness_AvailableItem_2_Content_1,"""Trunk"" App",「后备厢」App
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_1_Content_1,"""Planner"" App",「日程」App
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_1_Content_2,"""Navigator"" App",「导航」App
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_1_Content_3,"""Messages"" App",「消息」App
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_1_Content_5,"""Fines” App",「罚单」App
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_1_Content_4,"""Tow Truck"" App",「拖车」App
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_5,Service Station,服务站
+CCD2_FinishWidgetText/MM_FamilyBusiness_AvailableItem_4_Content_1,Garage Storage,车库储物间
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_AvailableItem_1,Smartphone,手机
+CCD2_FinishWidgetText/MM_FamilyBusiness_AvailableItem_2,Smartphone,手机
+CCD2_FinishWidgetText/MM_ArrivalInPortoValanta_LawViolation,"The traffic situation you caused was too dangerous, and your uncle no longer trusts you.",你制造的险情太危险，叔叔已经不再信任你了。
+CCD2_MissionsTasks/UT_ParkingBreak,Release the parking brake using {InputAction::IA_ParkingBrake},用{InputAction::IA_ParkingBrake}松开手刹
+CCD2_MissionsTasks/MM_FirstKilometers_TaskDescription_3_1,The phone's navigator displays available tasks and many other game objects. It will plot routes for active missions. You can also set your own route to any location in the city,手机导航会显示可接的任务和许多其他游戏目标，还会为进行中的任务规划路线。你也可以自己设定通往城里任意地点的路线
+CCD2_MissionsTasks/MM_TangentRoutes_TaskDescription_2,"Your uncle suggests resting after work. Time to visit the ""Toucher"" bar",叔叔建议你下班后歇一歇。去「Toucher」酒吧坐坐吧
+CCD2_MissionsTasks/MM_FirstKilometers_TaskDescription_2,Your phone has new messages. It's likely from your uncle — better check it,手机来新消息了，多半是叔叔发的——快看看吧
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_3,Return to the car by pressing the Exit button or {InputAction::IA_UIBack},按退出按钮或{InputAction::IA_UIBack}回到车上
+CCD2_MissionsTasks/UT_LeftTurnLight,Turn on the left signal by pressing {InputAction::IA_LeftTurnLight},按{InputAction::IA_LeftTurnLight}打开左转向灯
+CCD2_MissionsTasks/UT_LowBeam,Turn on the low beam headlights by pressing {InputAction::IA_LowBeam}<StyleBacklight> twice</>,按{InputAction::IA_LowBeam}<StyleBacklight>两次</>打开近光灯
+CCD2_MissionsTasks/MM_ArrivalInPortoValana_Tasks_6,Use the car wash,去洗车
+CCD2_MissionsTasks/MM_TangentRoutes_Tasks_13,"Use the ""Designated Driver"" service by pressing the corresponding button",按对应按钮使用「代驾」服务
+CCD2_MissionsTasks/MM_FirstKilometers_TaskDescription_4,"All your missions are recorded in your planner. There, you can check what needs to be done and where on the city map",你的所有任务都记在日程里。在那儿可以查看要做什么，以及它们在城市地图上的位置
+CCD2_MissionsTasks/MM_AutodromeBox_TaskDescription_1,Reverse parking,倒车入库
+CCD2_MissionsTasks/MM_FirstKilometers_TaskDescription_7,You are fully prepared for all the city's challenges! Get ready for an adventure,你已经为城里的各种挑战做好了万全准备！去迎接冒险吧
+CCD2_MissionsTasks/MM_AutodromeBox_Tasks_2,Turn right and stop before the STOP line,右转，并在停止线前停车
+CCD2_MissionsTasks/MM_AutodromeParallelPark_Tasks_2,Exit the parking space and stop before the STOP line,驶出停车位，在停止线前停车
+CCD2_MissionsTasks/UT_Gear-1,"While depressing the clutch {InputAction::IA_Clutch}, shift into neutral using {InputAction::IA_ShiftDown} and {InputAction::IA_ShiftUp}",踩下离合器 {InputAction::IA_Clutch}，用 {InputAction::IA_ShiftDown} 和 {InputAction::IA_ShiftUp} 换入空挡
+CCD2_MissionsTasks/UT_Gear1,"While depressing the clutch {InputAction::IA_Clutch}, shift into 1st gear using {InputAction::IA_ShiftDown} and {InputAction::IA_ShiftUp}",踩下离合器 {InputAction::IA_Clutch}，用 {InputAction::IA_ShiftDown} 和 {InputAction::IA_ShiftUp} 换入 1 挡
+CCD2_MissionsTasks/MM_PickupBuyback_Task_001,Buy back Uncle's pickup truck,买回叔叔的皮卡
+CCD2_MissionsTasks/MM_AutodromeParallelPark_TaskDescription_1,Performing parallel reverse parking,侧方停车
+CCD2_MissionsTasks/MM_AutodromeSequenceExercises_TaskDescription_1,Complete the exercises in sequence,按顺序完成各项科目
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_0,Listen to Uncle,听叔叔说
+CCD2_MissionsTasks/UT_AutoShifterState0,Shift into P using {InputAction::IA_ShiftDown} and {InputAction::IA_ShiftUp},用 {InputAction::IA_ShiftDown} 和 {InputAction::IA_ShiftUp} 换入 P 挡
+CCD2_MissionsTasks/MM_FamilyBusiness_TutorialSlide_1,CARGO TRANSPORT,货物运输
+CCD2_MissionsTasks/MM_FirstKilometers_TutorialSlide_Header_9,WELCOME,欢迎
+CCD2_MissionsTasks/MM_FamilyBusiness_TaskDescription_6,Job done. Time to move on,活儿干完了，该继续了
+CCD2_MissionsTasks/MM_FamilyBusiness_Tasks_3,"To rotate the resource, use <StyleTasksLight>[Mouse Wheel]</> or {InputAction::IA_UITabLeft}/{InputAction::IA_UITabRight}",要切换资源，用 <StyleTasksLight>[Mouse Wheel]</> 或 {InputAction::IA_UITabLeft}/{InputAction::IA_UITabRight}
+CCD2_MissionsTasks/MM_TangentRoutes_Tasks_2,"Reach the ""Toucher"" bar ",前往「Toucher」酒吧
+CCD2_MissionsTasks/MM_ArrivalInPortoValana_Tasks_8,Reach the garage,前往车库
+CCD2_MissionsTasks/MM_ArrivalInPortoValana_Tasks_13,Reach the city,前往城里
+CCD2_MissionsTasks/MM_TangentRoutes_Tasks_12,Reach your garage,前往你的车库
+CCD2_MissionsTasks/MM_Autodrome_Tasks_ErrorsCount,Errors made: {MissionCounter::TotalError}/{MissionCounter::MaxError},失误次数：{MissionCounter::TotalError}/{MissionCounter::MaxError}
+CCD2_MissionsTasks/MM_FamilyBusiness_TaskDescription_4,"Delivery complete – now, finish building the workshop",配送完成——接下来把车间建好
+CCD2_MissionsTasks/MM_ItemDeliveryTask,Deliver {0} {1}/{2},运送 {0} {1}/{2}
+CCD2_MissionsTasks/MM_FamilyBusiness_CarLook,Deliver {0} to CarLook {1}/{2},把 {0} 送到「CarLook」 {1}/{2}
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_4_1,Take out the smartphone by pressing {InputAction::IA_TelephoneToggle},按 {InputAction::IA_TelephoneToggle} 掏出手机
+CCD2_MissionsTasks/MM_ArrivalInPortoValana_TaskDescription_1,Uncle Bruno has agreed to help you get settled in the city. Follow his instructions,布鲁诺叔叔答应帮你在城里安顿下来，照他说的做
+CCD2_MissionsTasks/MM_FamilyBusiness_BookStore,Pick up {0} from the bookstore {1}/{2},去书店取 {0} {1}/{2}
+CCD2_MissionsTasks/MM_FamilyBusiness_Sawmill,Pick up {0} from the sawmill {1}/{2},去锯木厂取 {0} {1}/{2}
+CCD2_MissionsTasks/MM_FamilyBusiness_PrintingHouse,Pick up {0} from the print shop {1}/{2},去印刷厂取 {0} {1}/{2}
+CCD2_MissionsTasks/MM_FamilyBusiness_Tasks_1,Pick up Planks from the sawmill<StyleTasksLight>10</>,去锯木厂取木板 <StyleTasksLight>10</>
+CCD2_MissionsTasks/UT_Ignition,Start the engine by holding {InputAction::IA_Ignition},按住 {InputAction::IA_Ignition} 启动发动机
+CCD2_MissionsTasks/MM_HelpingTheCity_Sawmill_Stage2,Complete stage 2 of the sawmill construction,完成锯木厂的第二阶段建设
+CCD2_MissionsTasks/MM_HelpingTheCity_JewelWear_Stage1,Complete stage 1 of the clothing market construction,完成服装市场的第一阶段建设
+CCD2_MissionsTasks/MM_HelpingTheCity_Sawmill_Stage1,Complete stage 1 of the sawmill construction,完成锯木厂的第一阶段建设
+CCD2_MissionsTasks/MM_HelpingTheCity_JewelMeal_Stage1,Complete stage 1 of the grocery market construction,完成食品市场的第一阶段建设
+CCD2_MissionsTasks/MM_FamilyBusiness_Tasks_8,Finish building CarLook,把「CarLook」建好
+CCD2_MissionsTasks/MM_HelpingTheCity_JewelWear_Stage2,Complete the construction of the clothing market,完成服装市场的建设
+CCD2_MissionsTasks/MM_HelpingTheCity_GarageCooperative_Finish,Complete the construction of the garage cooperative,完成车库合作社的建设
+CCD2_MissionsTasks/MM_HelpingTheCity_JewelMeal_Stage2,Complete the construction of the grocery market,完成食品市场的建设
+CCD2_MissionsTasks/MM_HelpingTheCity_Taxi_Finish,Complete the construction of the taxi depot,完成出租车站的建设
+CCD2_MissionsTasks/MM_HelpingTheCity_Sawmill_Stage3,Complete stage 3 of the sawmill construction,完成锯木厂的第三阶段建设
+CCD2_MissionsTasks/MM_FamilyBusiness_Tasks_13,Drive into the paint shop and repaint the car,开进喷漆车间，给车重新喷漆
+CCD2_MissionsTasks/UT_AutoShifterState3,"While holding the brake {InputAction::IA_Brake}, shift into D using {InputAction::IA_ShiftDown} and {InputAction::IA_ShiftUp}",踩住刹车 {InputAction::IA_Brake}，用 {InputAction::IA_ShiftDown} 和 {InputAction::IA_ShiftUp} 换入 D 挡
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_7,"Close ""Messages"" by double-pressing the back button or {InputAction::IA_UIBack}",连按两次返回键或 {InputAction::IA_UIBack}，关闭「消息」
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_3_1,"Close the app using the Exit button or {InputAction::IA_UIBack}, and close the phone using {InputAction::IA_UIBack} or {InputAction::IA_TelephoneToggle}",用退出按钮或 {InputAction::IA_UIBack} 关闭 App，再用 {InputAction::IA_UIBack} 或 {InputAction::IA_TelephoneToggle} 收起手机
+CCD2_MissionsTasks/MM_ArrivalInPortoValana_Tasks_3,Refuel your car at the gas station,在加油站给车加油
+CCD2_MissionsTasks/MM_AutodromeSnake_TaskDescription_1,Maneuvering through obstacles,绕桩穿越障碍
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_7_1,"Click ""View on Map"" on any task",在任意任务上点击「在地图上查看」
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_1,Click on the sofa,点击沙发
+CCD2_MissionsTasks/MM_Autodrome_Tasks_StartMoving,Start moving,起步
+CCD2_MissionsTasks/MM_ArrivalInPortoValana_Tasks_1,"Start moving by pressing {InputAction::IA_Accelerator}, use {InputAction::IA_Steering} to steer",按 {InputAction::IA_Accelerator} 起步，用 {InputAction::IA_Steering} 控制方向
+CCD2_MissionsTasks/MM_ArrivalInPortoValana_TaskDescription_2,Start by learning the basic car controls,先从基本的驾驶操作学起
+CCD2_MissionsTasks/MM_Exam_Time,Time remaining: {MissionCounter::Timer::IntToTimeMMSS},剩余时间：{MissionCounter::Timer::IntToTimeMMSS}
+CCD2_MissionsTasks/MM_TangentRoutes_Tasks_3,Leave the car in the guest parking area,把车停在访客停车区
+CCD2_MissionsTasks/MM_AutodromeHill_Tasks_1,Stop on the incline,在坡道上停车
+CCD2_MissionsTasks/MM_TangentRoutes_Tasks_1,Stop near Uncle and turn off the engine,在叔叔附近停车并熄火
+CCD2_MissionsTasks/MM_Autodrome_Tasks_StopLineStopping,Stop before the STOP line,在停止线前停车
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_16,Reply to your uncle's message,回复叔叔的消息
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_2,Rest until 8:00 AM,休息到上午 8:00
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_7_0,"Open the ""Planner"" app",打开「规划」App
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_10,"Open the ""Messages"" app and see what your uncle wrote",打开「消息」App，看看叔叔说了什么
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_4,Open the smartphone by pressing {InputAction::IA_TelephoneToggle},按{InputAction::IA_TelephoneToggle}拿出手机
+CCD2_MissionsTasks/MM_TangentRoutes_TaskDescription_7,That was a great rest! Though you're breaking all the rules right now...,休息得真不错！不过你现在可是在乱闯规则……
+CCD2_MissionsTasks/MM_ArrivalInPortoValana_Tasks_5,Repair your car at the service station,在服务站修车
+CCD2_MissionsTasks/MM_Exam_Points,Errors: {MissionCounter::PointsCurr}/{MissionCounter::PointsMax},扣分：{MissionCounter::PointsCurr}/{MissionCounter::PointsMax}
+CCD2_MissionsTasks/MM_FamilyBusiness_TaskDescription_2,Transport all ordered goods from the shops to the paint shop,把所有订购的货物从各店铺运到喷漆店
+CCD2_MissionsTasks/MM_FamilyBusiness_ChangeTrackedRoute,Switch routes with key {InputAction::IA_NextTracked},按{InputAction::IA_NextTracked}切换路线
+CCD2_MissionsTasks/MM_arrivalInPortoValana_AlternativeTask2,Smoothly release the clutch {InputAction::IA_Clutch} while pressing {InputAction::IA_Accelerator} to start moving,缓缓松开离合器{InputAction::IA_Clutch}，同时踩下{InputAction::IA_Accelerator}起步
+CCD2_MissionsTasks/MM_TangentRoutes_Tasks_14,Leave the bar in your car by pressing the Exit button or {InputAction::IA_UIBack} ,按退出按钮或{InputAction::IA_UIBack}开车离开酒吧
+CCD2_MissionsTasks/MM_FamilyBusiness_Tasks_14,Leave the paint shop,离开喷漆店
+CCD2_MissionsTasks/MM_arrivalInPortoValana_AlternativeTask1,"Fully depress the brake {InputAction::IA_Brake} and the clutch {InputAction::IA_Clutch}, then shift into 1st gear using {InputAction::IA_ShiftUp} ",踩到底刹车{InputAction::IA_Brake}和离合器{InputAction::IA_Clutch}，然后用{InputAction::IA_ShiftUp}挂入 1 挡
+CCD2_MissionsTasks/MM_HelpingTheCity_Tasks_2,Help complete the construction of the garage cooperative.,帮忙建好车库合作社。
+CCD2_MissionsTasks/MM_FirstKilometers_TaskDescription_1,"After the long journey, you need some good rest",一路奔波下来，你得好好歇一歇
+CCD2_MissionsTasks/UT_LookLeft,Look left by holding {InputAction::IA_LookAtLeft},按住{InputAction::IA_LookAtLeft}向左看
+CCD2_MissionsTasks/UT_LookRight,Look right by holding {InputAction::IA_LookAtRight},按住{InputAction::IA_LookAtRight}向右看
+CCD2_MissionsTasks/MM_TangentRoutes_TaskDescription_5,Decide how you're getting home,想好怎么回家
+CCD2_MissionsTasks/MM_ArrivalInPortoValana_Tasks_9,Park in the garage,把车停进车库
+CCD2_MissionsTasks/UT_SafetyBelt,Fasten your seatbelt by pressing {InputAction::IA_SafetyBelt},按{InputAction::IA_SafetyBelt}系好安全带
+CCD2_MissionsTasks/MM_TangentRoutes_TaskDescription_3,Spend the evening at the bar with your uncle. You can grab a drink together or just have a snack.,和叔叔在酒吧度过这一晚。可以一起喝一杯，也可以吃点东西。
+CCD2_MissionsTasks/MM_AutodromeSequenceExercises_Tasks_1,Follow the road markings to the next exercise,顺着路面标线前往下一个科目
+CCD2_MissionsTasks/MM_ArrivalInPortoValana_Tasks_12,Continue driving through the city,继续开车穿过城市
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_12,Plot your own route to any location in the city <StyleTasksLight>[Double-click]</>,自己规划一条通往城里任意地点的路线<StyleTasksLight>[Double-click]</>
+CCD2_MissionsTasks/MM_AutodromeTurn_TaskDescription_1,U-turn in a confined space,在狭窄空间内掉头
+CCD2_MissionsTasks/MM_TangentRoutes_Tasks_5,Make your choice,做出你的选择
+CCD2_MissionsTasks/MM_FamilyBusiness_Tasks_2,You are now parked in the loading zone. Pick up<StyleBacklightQuestDisc>the highlighted</>resources from the sawmill,你已经停在装载区了。从锯木厂取走<StyleBacklightQuestDisc>高亮的</>物资
+CCD2_MissionsTasks/MM_AutodromeParallelPark_Tasks_1,Follow the markings to perform parallel reverse parking,按照标线完成侧方位倒车入库
+CCD2_MissionsTasks/MM_AutodromeBox_Tasks_1,Follow the markings to reverse park into the bay,按照标线倒车入库
+CCD2_MissionsTasks/MM_AutodromeTurn_Tasks_1,Follow the markings to perform a U-turn,按照标线完成掉头
+CCD2_MissionsTasks/MM_AutodromeHill_Tasks_3,Release the parking brake and continue moving,松开手刹，继续行驶
+CCD2_MissionsTasks/MM_FirstKilometers_TaskDescription_6,You should reply to your uncle's messages,记得回复叔叔的消息
+CCD2_MissionsTasks/MM_FirstKilometers_TaskDescription_3,"Also, all tasks are synced to the navigator. It displays not only tasks but many other game objects as well ",另外，所有任务都会同步到导航上。它显示的不只是任务，还有许多其他游戏目标
+CCD2_MissionsTasks/MM_FirstKilometers_TutorMINIMAP,"Use {InputAction::IA_TelephoneToggle} to take out or put away your phone. When the phone is stowed, it can be set to either Navigator mode or Mini mode. Switch between these modes using {InputAction::IA_NavigatorToggle}.",按{InputAction::IA_TelephoneToggle}拿出或收起手机。手机收起后，可以切换成导航模式或迷你模式，按{InputAction::IA_NavigatorToggle}在两种模式间切换。
+CCD2_MissionsTasks/MM_FamilyBusiness_TaskDescription_5,"Now that the workshop is open, you can collect your reward. Time to give the old Folk a fresh new look",车间开张了，去领你的奖励吧。该给这台老 Folk 换个新面貌了
+CCD2_MissionsTasks/MM_AutodromeHill_TaskDescription_1,Starting on an incline without rolling backward,在坡道上起步且不溜车
+CCD2_MissionsTasks/MM_FirstKilometers_Tasks_13,Delete the route by <StyleTasksLight>[Double-clicking]</> on the destination waypoint,在终点航路点上<StyleTasksLight>[Double-clicking]</>，删除这条路线
+CCD2_MissionsTasks/MM_FamilyBusiness_Timer,Complete within the time limit: {MissionCounter::Timer::IntToTimeMMSS},在限时内完成：{MissionCounter::Timer::IntToTimeMMSS}
+CCD2_MissionsTasks/MM_AutodromeHill_Tasks_2,Engage the parking brake,拉起手刹
+CCD2_MissionsTasks/UT_ParkingBrakeSet,Engage the parking brake using {InputAction::IA_ParkingBrake},用{InputAction::IA_ParkingBrake}拉起手刹
+CCD2_MissionsTasks/MM_TangentRoutes_TaskDescription_4,Great time! Ready to move on to new achievements,玩得真不错！准备好去解锁新的成就吧
+CCD2_MissionsText/Exam_Parking_Mistakes,Parking errors made: {Mistakes},停车失误次数：{Mistakes}
+CCD2_MissionsText/MM_Exam_TimeLeft,The test time has run out.,考试时间到了。
+CCD2_MissionsText/Exam_Leaved,You have gone off-route.,你偏离路线了。
+CCD2_MissionsText/MM_Exam_Fines,You have made too many mistakes.,你的失误太多了。
+CCD2_MissionsText/Exam_Destination,Follow the route as instructed by the inspector.,按考官指示的路线行驶。
+CCD2_MissionsText/MM_Exam_IncorrectParking,The inspector didn't like how you parked.,考官对你的停车方式不太满意。
+CCD2_MissionsText/Rout_RoundaboutExit_5,Take the 5th exit at the roundabout.,在环岛走第 5 个出口。
+CCD2_MissionsText/MM_Exam,"Pass the test to obtain a work license.
+Follow the inspector's instructions and obey traffic rules.","通过考试即可取得货运执照。
+按考官的指示操作，并遵守交通规则。"
+CCD2_MissionsText/MM_Exam_Name,Test,考试
+CCD2_MissionsText/Exam_Parking_CrossedBounds,lane marking violation,压车道标线
+CCD2_MissionsText/Exam_Parking_NoParkingBrake,parking brake not engaged,未拉手刹
+CCD2_MissionsText/Exam_Parking_NoGearboxParking,transmission not set to park,未挂驻车挡
+CCD2_MissionsText/Exam_Parking_NotHitParkingLine,parked outside the designated area,停车超出指定区域
+CCD2_RuleMessages/DrunkDrivingViolation,Driving under the influence,酒后驾驶
+CCD2_RuleMessages/AutodromMistakes_TimeOut,Time's up,时间到
+CCD2_RuleMessages/ConusCrash,You hit a boundary marker,撞到了界标
+CCD2_RuleMessages/AutodromMistakes_LeaveExercise,Driving outside the exercise boundaries,驶出科目区域
+CCD2_RuleMessages/MovingWithoutLights,Headlights are off,未开大灯
+CCD2_RuleMessages/AutodromMistakes_MovementBackwards,Reversing,倒车
+CCD2_RuleMessages/MoveBackwardOnBusStop,Reversing at a public transport stop,在公交站点倒车
+CCD2_RuleMessages/MoveBackwardInTunnel,Reversing in a tunnel,在隧道内倒车
+CCD2_RuleMessages/MoveBackwardOnHighway,Reversing on a highway,在高速公路上倒车
+CCD2_RuleMessages/MoveBackwardOnBridge,Reversing on a bridge,在桥上倒车
+CCD2_RuleMessages/MoveBackwardOnCrosswalk,Reversing on a pedestrian crossing,在人行横道上倒车
+CCD2_RuleMessages/MoveBackwardOnOverpass,Reversing on an overpass,在立交桥上倒车
+CCD2_RuleMessages/MoveBackwardOnSkyway,Reversing on a ramp,在匝道上倒车
+CCD2_RuleMessages/HittingPedestrianLane,Driving on the sidewalk,在人行道上行驶
+CCD2_RuleMessages/AutodromMistakes_EngineOff,Engine stalled,发动机熄火
+CCD2_RuleMessages/AutodromMistakes_OverMistakes,3 or more errors committed,失误达到 3 次或以上
+CCD2_RuleMessages/AutodromMistakes_Other,Other violations,其他违规
+CCD2_RuleMessages/TelephoneWhileDriving,Using a mobile phone,开车时使用手机
+CCD2_RuleMessages/AutodromMistakes_HandBrakeOn,Use of the parking brake,使用了手刹
+CCD2_RuleMessages/PedestrianBump,Running into a pedestrian,撞到行人
+CCD2_RuleMessages/AutodromMistakes_CrossMarking,Driving over road markings,压道路标线行驶
+CCD2_RuleMessages/AutodromMistakes_LightsOff,Improper use of external lighting,灯光使用不当
+CCD2_RuleMessages/DeniedStopping,Violation of parking and stopping rules,违反停车规定
+CCD2_RuleMessages/MarkingsAndSignsViolation,Disregard of traffic signs or road markings,无视交通标志或道路标线
+CCD2_RuleMessages/NoTurningLightEnteringRoundabout,Turn signal not used when entering the roundabout,进入环岛时未打转向灯
+CCD2_RuleMessages/ShiftLaneWrongTurnSignal,The {turningLight} turn signal is not activated when changing lanes,变道时未打{turningLight}转向灯
+CCD2_RuleMessages/WrongTurnSignalOnInter,The {turningLight} turn signal is not activated when approaching or passing an intersection,接近或通过路口时未打{turningLight}转向灯
+CCD2_RuleMessages/WrongTurningLightLeavingRoundabout,The {turningLight} turn signal is not activated when exiting a roundabout,驶出环岛时未打{turningLight}转向灯
+CCD2_RuleMessages/WrongTurnSignalBeforeMove,The {turningLight} turn signal is not activated before starting to drive,起步前未打{turningLight}转向灯
+CCD2_RuleMessages/AutodromMistakes_NotCompletedRequirements_AnalogText,Exercise requirements not met,未达到科目要求
+CCD2_RuleMessages/AutodromMistakes_NotCompletedRequirements,Exercise conditions or requirements not met,未满足科目条件或要求
+CCD2_RuleMessages/AutodromMistakes_SafetyBelt,Seatbelt not fastened,未系安全带
+CCD2_RuleMessages/SafetyBeltViolation,Seatbelt not fastened,未系安全带
+CCD2_RuleMessages/WrongMovementDirectionOnRoundabout,Driving in the wrong direction at the roundabout,在环岛内逆行
+CCD2_RuleMessages/AmbiguousTurnSignalWhileTransit,Ambiguous turn signal at the intersection,路口转向灯含糊不清
+CCD2_RuleMessages/TransitSideChoiceViolation,Incorrect starting position for the maneuver,操作起始位置不对
+CCD2_RuleMessages/AutodromMistakes_MovementBackwardsOnHill,Rolling back on an incline,在坡道上溜车
+CCD2_RuleMessages/ExerciseSucess,Great job! You have completed the exercise,干得漂亮！你已完成这个科目
+CCD2_RuleMessages/AutodromMistaker_STOPLine,Crossing the STOP line,越过停止线
+CCD2_RuleMessages/NotStoppedOnStopline,Crossing the STOP line,越过停止线
+CCD2_RuleMessages/CrossedDoubleSolidMarking,Crossing a solid line,压实线
+CCD2_RuleMessages/CrossingSingleSolidMarking,Crossing a solid line,压实线
+CCD2_RuleMessages/AutodromMistakes_DoubleActivateGear,Re-engaging the reverse gear,重新挂入倒挡
+CCD2_RuleMessages/SetParkingBrake,Engage the parking brake,拉起手刹
+CCD2_RuleMessages/Overspeed_1kmh,Speeding {speed},超速{speed}
+CCD2_RuleMessages/Overspeed_20kmh,Speeding {speed} by more than 20 km/h,超速{speed}，已超过 20 公里/小时
+CCD2_RuleMessages/Overspeed_40kmh,Speeding {speed} by more than 40 km/h,超速{speed}，已超过 40 公里/小时
+CCD2_RuleMessages/Overspeed_70kmh,Speeding {speed} by more than 70 km/h,超速{speed}，已超过 70 公里/小时
+CCD2_RuleMessages/NotAllowedDirection,Driving in a prohibited direction,逆向行驶
+CCD2_RuleMessages/LeavingIntersectionOnWrongSignal,Running a red light,闯红灯
+CCD2_RuleMessages/TurnBackOnRoundaboutEntry,U-turn is prohibited at a roundabout,环岛内禁止掉头
+CCD2_RuleMessages/PedestrianCrash,Hitting a pedestrian,撞到行人
+CCD2_RuleMessages/AutodromMistakes_CollisionObstacle,Collision occurred,发生碰撞
+CCD2_RuleMessages/DTPCrash,Collision with a car,与车辆相撞
+CCD2_RuleMessages/ObstacleCrash,Collision with an object,撞到障碍物
+CCD2_RuleMessages/ExerciseFailed,Exercise failed. Try again!,科目未通过，再试一次！
+CCD2_RuleMessages/TurningLight_Left,left,左
+CCD2_RuleMessages/TurningLight_Right,right,右
+CCD2_TodoList/MM_FirstKilometers_Description,[Placeholder],[Placeholder]
+CCD2_TodoList/MM_HelphingTheCity_UsedCarMarket_PastSummary,"Thanks to you, the used car market is now open in the city. Now anyone can buy a car there – and yes, that includes you.",多亏了你，城里的二手车市场开张了。现在谁都能来这儿买车——没错，也包括你。
+CCD2_TodoList/SM_AutodromeBox_Name,Garage parking,倒车入库
+CCD2_TodoList/MM_SoberStart_PastSummary,There's no room for chance in the bar. Every decision has its weight and determines the consequences,酒吧里没有侥幸可言。每个决定都有分量，也都会带来后果。
+CCD2_TodoList/MM_SoberStart_Task,Your uncle is waiting at the garage cooperative. He wants to keep his promise and invites you to the bar,你叔叔在车库合作社等你。他要兑现承诺，请你去酒吧坐坐。
+CCD2_TodoList/MM_ArrivalInPortoValanta_PastSummary,"Your journey to Porto Valanta has begun. You made it to the city with your uncle, and now you have your own garage and a car!",你的瓦兰塔港之旅开始了。你跟着叔叔来到了这座城市，如今有了自己的车库，还有一辆车！
+CCD2_TodoList/SM_AutodromeSequenceExercises_Description,Includes sequential completion of all exercises. Tests your driving skills.,需要按顺序完成全部科目，考查你的驾驶水平。
+CCD2_TodoList/MM_ArrivalInPortoValanta_Task,This is it – the beginning of a new life! Get settled into your new place in the city,就是现在——新生活的开始！在城里的新住处安顿下来吧。
+CCD2_TodoList/MM_PickupBuyback_Completed,"You've acquired another one of your uncle's cars. At this rate, you'll have a whole collection soon!",你又收下了一辆叔叔的车。照这个势头，用不了多久你就能凑齐一整套了！
+CCD2_TodoList/MM_FamilyBusiness_PastSummary,"You helped your uncle, earning the trust of the city's residents",你帮了叔叔的忙，赢得了城里居民的信任。
+CCD2_TodoList/MM_HelpingTheCity_PastSummary,You’ve done so much to help this city grow and thrive. It’s starting to feel like home.,你为这座城市的成长和繁荣出了不少力，这里渐渐有了家的味道。
+CCD2_TodoList/MM_HelphingTheCity_UsedCarMarket_Description,"Garages have always been a place of power, where legends were born and iron horses were brought back to life behind closed doors. Construction will turn it into a modern used car market. A place where every car has a story to tell.",车库历来都是个有分量的地方，传奇在这里诞生，老爷车在紧闭的门后重获新生。这项工程会把它改造成一座现代化的二手车市场——每辆车都有自己的故事。
+CCD2_TodoList/SM_AutodromeHill_Name,Hill start,坡道起步
+CCD2_TodoList/SM_AutodromeSnake_Task,"Drive between the cones, following the designated path. Stop at the stop line, engage the parking brake, and shift into P or neutral.",沿指定路线在锥桶之间穿行。在停止线前停车，拉起手刹，挂入 P 挡或空挡。
+CCD2_TodoList/MM_PickupBuyback_Description,Your uncle's pickup truck would be perfect for cargo deliveries and city development. It's on sale – now’s the time to buy it.,叔叔的皮卡很适合用来送货和搞城市建设。现在正打折——该把它拿下了。
+CCD2_TodoList/MM_HelpingTheCity_Task,Uncle Bruno asked you to stop by the sawmill; he wants to tell you about his friends who need help. Go and check it out,布鲁诺叔叔让你去一趟锯木厂，他想跟你说说几个需要帮忙的朋友。去看看吧。
+CCD2_TodoList/MM_HelpingTheCity_OfferDescription,"Uncle Bruno suggested stopping by the sawmill, where he'll tell you about his friends and who needs help. You should drop by and see what you can do",布鲁诺叔叔让你去锯木厂找他，他会跟你说说几个需要帮忙的朋友。过去看看你能帮上什么。
+CCD2_TodoList/MM_ArrivalInPortoValanta_Description,Uncle Bruno agreed to help you get settled in the city. Now you need to find out exactly what you'll be doing,布鲁诺叔叔答应帮你在城里安顿下来。接下来，你得弄清楚自己具体要做些什么。
+CCD2_TodoList/MM_FamilyBusiness_OfferDescription,Uncle asked for help at the Sawmill. You'd better not keep him waiting and get there quickly,叔叔在锯木厂叫你帮忙。别让他久等，赶紧过去吧。
+CCD2_TodoList/MM_HelphingTheCity_OldTownTaxi_PastSummary,"Life in this city is picking up speed thanks to you, now, the residents can use the taxi service",多亏有你，这座城市的生活节奏快了起来，现在居民们也能打车出行了。
+CCD2_TodoList/SM_AutodromeHill_Task,"Drive up the hill and stop on the incline using the parking brake. Then continue driving without rolling back. Stop at the stop line, engage the parking brake, and shift into P or neutral.",把车开上坡，用手刹停在斜坡上。然后起步前进，注意别溜车。在停止线前停车，拉起手刹，挂入 P 挡或空挡。
+CCD2_TodoList/MM_HelphingTheCity_TheFoundersJewel2_Description,Launching marketplaces will create new hubs for residents and entrepreneurs alike. Help get the markets ready for opening,市场开起来，能为居民和商家添上新的聚集地。帮忙把市场张罗好，准备开张吧。
+CCD2_TodoList/MM_HelphingTheCity_TheFoundersJewel_Description,Launching marketplaces will create new hubs for residents and entrepreneurs alike. Help get the markets ready for opening,市场开起来，能为居民和商家添上新的聚集地。帮忙把市场张罗好，准备开张吧。
+CCD2_TodoList/SM_Atacker_OfferDescription,"They're filming the second part of the movie here – or at least that's what they’re trying to convince you. The producer wants you to drive your own car into the pavilion, or find a way to score three ""goals"" into the ""net"" against the clock. If you want to keep chasing that star, pull up next to the producer's car. [Backlog]",他们说要在这儿拍电影的第二部——至少他们是这么想让你相信的。制片人想让你开着自己的车冲进展馆，要么就在限定时间里设法把三个「球」打进「网」。要是你还想追着那位明星跑，就把车停到制片人的车旁边。[Backlog]
+CCD2_TodoList/SM_AutodromeSnake_Name,Slalom,绕桩
+CCD2_TodoList/MM_HelphingTheCity_SawmillGreatIdea_PastSummary_Stage2,The sawmill is almost complete. It's already good enough to help the city and put some money in your pocket.,锯木厂快完工了。现在它已经能给城市帮上忙，也能让你赚点钱了。
+CCD2_TodoList/MM_LicenseToWork_Header,Cargo transport license,货运执照
+CCD2_TodoList/MM_LicenseToWork_OfferDescription,The license grants you access to transport all cargo types and take on city construction projects,有了这张执照，你就能运输各类货物，还能承接城市建设项目。
+CCD2_TodoList/SM_AutodromeParallelPark_Name,Parallel parking,侧方停车
+CCD2_TodoList/MM_FirstKilometers_Header,First Kilometers,最初的里程
+CCD2_TodoList/MM_SoberStart_OfferDescription,A trip to the bar with your uncle is a great opportunity to chat and relax,和叔叔去趟酒吧，正是聊天放松的好机会。
+CCD2_TodoList/MM_LicenseToWork_PastSummary,"Getting the license was an unusual experience and a real challenge, but now you can do much more than before.",考执照是段不寻常的经历，也是个不小的挑战，但现在你能做的事比从前多多了。
+CCD2_TodoList/MM_HelphingTheCity_SawmillGreatIdea_Description,"By helping local businesses, you're also growing your joint venture with your uncle. Get the sawmill running to finally turn a profit!",帮衬当地生意，也是在把你和叔叔的合伙买卖做大。让锯木厂转起来，总算能赚钱了！
+CCD2_TodoList/MM_HelphingTheCity_SawmillGreatIdea_Task,"By helping local businesses, you're also growing your joint venture with your uncle. Upgrade the sawmill to finally turn a profit!",帮衬当地生意，也是在把你和叔叔的合伙买卖做大。升级锯木厂，总算能赚钱了！
+CCD2_TodoList/MM_HelphingTheCity_TheFoundersJewel_Task,Help get the Clothing Market ready for opening,帮服装市场做好开业准备
+CCD2_TodoList/MM_HelphingTheCity_UsedCarMarket_Task,Help get the Garage Cooperative ready for opening,帮车库合作社做好开业准备
+CCD2_TodoList/MM_HelphingTheCity_TheFoundersJewel2_Task,Help get the Grocery Market ready for opening,帮食品市场做好开业准备
+CCD2_TodoList/MM_HelpingTheCity_Header,Helping the City,助力城市
+CCD2_TodoList/MM_HelphingTheCity_TheFoundersJewel_Header,Helping the City. Founder's Pearls. Clothing Market I,助力城市。创始人之珠。服装市场 I
+CCD2_TodoList/MM_HelphingTheCity_TheFoundersJewel_Header2,Helping the City. Founder's Pearls. Clothing Market II,助力城市。创始人之珠。服装市场 II
+CCD2_TodoList/MM_HelphingTheCity_TheFoundersJewel2_Header,Helping the City. Founder's Pearls. Grocery Market I,助力城市。创始人之珠。食品市场 I
+CCD2_TodoList/MM_HelphingTheCity_TheFoundersJewel2_Header2,Helping the City. Founder's Pearls. Grocery Market II,助力城市。创始人之珠。食品市场 II
+CCD2_TodoList/MM_HelpingTheCity_Sawmill_Stage1_Header,Helping the City. Sawmill is a Great Idea I,助力城市。锯木厂是个好主意 I
+CCD2_TodoList/MM_HelpingTheCity_Sawmill_Stage2_Header,Helping the City. Sawmill is a Great Idea II,助力城市。锯木厂是个好主意 II
+CCD2_TodoList/MM_HelpingTheCity_Sawmill_Stage3_Header,Helping the City. Sawmill is a Great Idea III,助力城市。锯木厂是个好主意 III
+CCD2_TodoList/MM_HelphingTheCity_SawmillGreatIdea_Header,Helping the City. Sawmill is a Great Idea!,助力城市。锯木厂是个好主意！
+CCD2_TodoList/MM_HelphingTheCity_UsedCarMarket_Header,Helping the City. Used Car Market,助力城市。二手车市场
+CCD2_TodoList/MM_HelphingTheCity_OldTownTaxi_Header,Helping the City. Old Town Taxi,助力城市。老城出租车
+CCD2_TodoList/MM_HelphingTheCity_OldTownTaxi_Description,It's time to prepare the taxi fleet for opening — the old town is lacking public transport,该让出租车队开张了——老城区缺公共交通
+CCD2_TodoList/MM_HelphingTheCity_OldTownTaxi_Task,It's time to get the taxi depot ready for opening – the old town needs more public transport,该让出租车站做好开业准备了——老城区需要更多公共交通
+CCD2_TodoList/SM_AutodromeSequenceExercises_Task,"Complete the following exercises in sequence: Slalom, Hill Start, U-Turn, Garage parking, and Parallel Parking. Perform exercises in order, stopping at the stop lines between them.",依次完成以下科目：绕桩、坡道起步、掉头、倒车入库、侧方停车。按顺序操作，在每个科目之间的停止线前停车。
+CCD2_TodoList/MM_ArrivalInPortoValanta_Header,Arrival in Porto Valanta,抵达瓦兰塔港
+CCD2_TodoList/SM_AutodromeBox_Task,"Reverse park into the bay and engage the parking brake. Then, release the parking brake and drive to the right, towards the exercise exit. Stop at the stop line, engage the parking brake, and shift into P or neutral.",倒车入库并拉起手刹。然后松开手刹，向右行驶，驶向科目出口。在停止线前停车，拉起手刹，挂入 P 挡或空挡。
+CCD2_TodoList/MM_HelphingTheCity_SawmillGreatIdea_PastSummary,You've finished all the work on the sawmill. Great job!,锯木厂的活儿你全干完了。干得漂亮！
+CCD2_TodoList/MM_PickupBuyback_Title,Workhorse,主力
+CCD2_TodoList/SM_AutodromeTurn_Name,U-Turn,掉头
+CCD2_TodoList/MM_HelphingTheCity_TheFoundersJewel2_PastSummary,"With your help, the Pearl of Porto-Valant has shone brighter than ever",在你的帮助下，瓦兰塔港之珠比以往任何时候都更耀眼
+CCD2_TodoList/MM_FamilyBusiness_Header,Family Business,家族生意
+CCD2_TodoList/MM_HelphingTheCity_TheFoundersJewel_PastSummary,"Soon, with your help, the Pearl of Porto-Valant will shine brighter than ever",很快，在你的帮助下，瓦兰塔港之珠就会比以往任何时候都更耀眼
+CCD2_TodoList/SM_AutodromeParallelPark_Task,"Follow the markings to perform a parallel reverse park. Stop in the parking zone and engage the parking brake. Then release the parking brake and drive to the stop line. Stop at the stop line, engage the parking brake, and shift into P or neutral.",按地面标线完成侧方停车。停进停车区并拉起手刹。然后松开手刹，行驶至停止线。在停止线前停车，拉起手刹，挂入 P 挡或空挡。
+CCD2_TodoList/SM_AutodromeTurn_Task,"Perform a U-turn in a confined space using reverse gear in the minimum number of moves. Stop at the stop line, engage the parking brake, and shift into P or neutral.",在狭窄空间内借助倒挡完成掉头，来回次数越少越好。在停止线前停车，拉起手刹，挂入 P 挡或空挡。
+CCD2_TodoList/MM_FamilyBusiness_Task,"Judging by your uncle's look and the cargo crates standing next to him, there's a lot of work to be done today",看你叔叔的表情，再看他旁边那些货箱，今天的活儿可不少
+CCD2_TodoList/MM_HelphingTheCity_SawmillGreatIdea_PastSummary_Stage1,Now you and your uncle are the proud owners of a small but fully operational business. The best is yet to come!,现在，你和叔叔有了一份不大却已正常运转的生意，是值得骄傲的老板了。好戏还在后头！
+CCD2_TodoList/MM_SoberStart_Header,Sober Reckoning,清醒的清算
+CCD2_TodoList/SM_AutodromeParallelPark_Description,The exercise simulates parking between two vehicles along a road.,本科目模拟在路边两车之间停车。
+CCD2_TodoList/SM_AutodromeHill_Description,This exercise tests your ability to start on an incline without rolling backward.,这个科目考查你在坡道上起步而不溜车的能力。
+CCD2_TodoList/SM_AutodromeSnake_Description,This exercise tests your ability to maneuver between obstacles.,这个科目考查你在障碍物之间穿行的能力。
+CCD2_TodoList/SM_AutodromeBox_Description,The exercise tests your ability to reverse park into a garage or bay.,本科目考查你将车倒入车库或车位的能力。
+CCD2_TodoList/SM_AutodromeTurn_Description,This exercise tests your ability to turn around on a narrow road.,这个科目考查你在窄路上掉头的能力。
+CCD2_TodoList/SM_AutodromeSequenceExercises_Name,Exercise chain,连续科目
+CCD2_TodoList/MM_LicenseToWork_Task,"To truly help the city, you need to get your own license. Drive to the police station and pass the test to get your work license",想真正帮到这座城市，你得先拿到自己的执照。开车去警察局，通过考试拿下货运执照
+CCD2_Transactions/CarWashCancel,Car Wash Refund,洗车退款
+CCD2_Transactions/MissionReward,Mission Reward,任务奖励
+CCD2_Transactions/GasStation,Refueling Payment,加油支付
+CCD2_Transactions/Coffe,Coffee Payment,咖啡支付
+CCD2_Transactions/CarWash,Car Wash Payment,洗车支付
+CCD2_Transactions/SawmillIncome,Sawmill Revenue,锯木厂收入
+CCD2_Transactions/BuyCar,Car Purchase,购车
+CCD2_Transactions/Evacuator,Tow Truck,拖车
+CCD2_Transactions/Evacuation,Towing,拖走
+Education/TradeAndConstruction_Description_4,"<img id=""Device_Mouse""/><StyleActionAliases>[RightMouseButton]</>: instantly move a resource to any available space in your car.
+<img id=""Device_Mouse""/><StyleActionAliases>[LeftMouseButton]</>, {InputAction::IA_UIEnter}: drag and drop a resource between the merchant’s window and your car. 
+<img id=""Device_Mouse""/><StyleActionAliases>[MouseWheel]</>: rotate the item to change its orientation.","<img id=""Device_Mouse""/><StyleActionAliases>[RightMouseButton]</>：把资源直接放进车里任意空位。
+<img id=""Device_Mouse""/><StyleActionAliases>[LeftMouseButton]</>、{InputAction::IA_UIEnter}：在商家窗口和你的车之间拖放资源。
+<img id=""Device_Mouse""/><StyleActionAliases>[MouseWheel]</>：转动物品调整摆放方向。"
+Education/TradeAndConstruction_OwnWareHouse_SelectionName,Warehouse,仓库
+Education/EndEarlyAccess_Description_8,,Discord
+Education/EndEarlyAccess_Description_6,,Facebook
+Education/CarControl_Description_8_1,"P - Parking mode.
+N - Neutral gear.
+R - Reverse gear.
+D - Drive mode.","P——驻车模式。
+N——空挡。
+R——倒挡。
+D——前进挡。"
+Education/CarControl_Description_10_1,"N - neutral gear.
+R - reverse gear, for moving backwards.
+1-2 - lower gears, used for starting from a standstill.
+3-4 - intermediate gears, suitable for city driving.
+5-6 - higher gears, designed for highway driving at a constant high speed.","N——空挡。
+R——倒挡，用于向后行驶。
+1-2——低挡，用于起步。
+3-4——中间挡，适合市区行驶。
+5-6——高挡，适合在高速公路上保持高速巡航。"
+Education/EndEarlyAccess_Description_3,,Telegram
+Education/EndEarlyAccess_Description_5,,VK
+Education/EndEarlyAccess_Description_7,,X
+Education/CarControl_Description_4,Manual and Automatic Transmission:,手动挡与自动挡：
+Education/CarControl_Description_7,Automatic:,自动挡：
+Education/PoliceStation_ExercisesAndTests_SelectionName,Driving Circuit,驾驶训练场
+Education/CarWash_SectionName,Car Wash,洗车
+Education/BarAndDrunkDriving_SectionName,Bar and Driving Under the Influence,酒吧与酒后驾驶
+Education/PoliceStation_LicenseAndWork_Description,"Without licenses, some jobs in Porto Valanta will remain unavailable to you. For example, without a cargo transport license, you won't be able to work effectively in the city, as many merchants will refuse to do business with you.
+
+To obtain a license, you must pass a test at the police station – it’s a tough challenge, even for experienced drivers.","没有执照，瓦兰塔港的一些工作你就接不了。比如没有货运执照，你在城里就很难干活，因为很多商家不愿意跟你做生意。
+
+要拿到执照，你得在警察局通过考试——哪怕是老司机，这也是个硬骨头。"
+Education/SafeDriving_SectionName,Safe Driving,安全驾驶
+Education/CarRepair_Description,"In the Early Access version, damage mechanics are temporarily disabled. Full service station functionality will be implemented in future updates.
+
+Thanks for your support!","抢先体验阶段，损伤机制暂时关闭。完整的维修站功能会在后续更新中加入。
+
+感谢你的支持！"
+Education/CarWash_Description,"The game features a dirt system: about once a day, your car gets covered in dirt if you drive around the city. Driving on dirt roads will cause your vehicle to get dirty much faster.
+Wash your car on time — otherwise, the paint shop will charge you double for pre-painting cleaning.","游戏里有一套脏污系统：只要你在城里开车，差不多每天车身就会沾上一层灰。走土路会让车脏得更快。
+记得及时洗车，否则到喷漆店时，喷漆前的清洁费要收你双倍。"
+Education/Garage_Description,"The game features an fatigue system: you can rest in your garage to restore your stamina and continue playing.
+
+Your stamina depletes throughout the in-game day – keep this in mind when planning your activities.
+
+As you progress, you will receive tips on new mechanics available in the garage.","游戏里有一套疲劳系统：你可以在车库休息，恢复体力后接着玩。
+
+体力会在游戏中的一天里慢慢消耗——安排行程时记着这点。
+
+随着进度推进，你会陆续收到车库新功能的提示。"
+Education/Fines_Description_1,The game features a traffic violation penalty system.,游戏里有一套交通违规处罚系统。
+Education/BarAndDrunkDriving_Description,"At any point in the game, you can visit ""rest areas."" In the Early Access version, this is the bar.
+
+In the bar, you can have a drink to activate ""Driving Under the Influence"" mode. This mode gives you a firsthand experience of how dangerous it is to drive under the influence: your steering becomes imprecise and reactions are slowed.
+
+Drinking alcohol in the game carries serious penalties:","游戏中的任何时候，你都可以去「休息区」。在抢先体验版里，这指的就是酒吧。
+
+在酒吧喝上一杯，就能开启「酒后驾驶」模式。这个模式让你亲身感受酒驾有多危险：方向变得不听使唤，反应也变慢了。
+
+游戏里饮酒会招来严重处罚："
+Education/Painting_Description,"At the paint shop, you can customize your car's appearance: choose a custom shade manually or select one of our pre-made presets.
+
+The painting cost is calculated automatically and depends on your chosen color option, as well as the car's cleanliness — if the car is dirty, pre-painting preparation will be more expensive.","在喷漆车间，你可以给爱车换个外观：手动调一个自定义色，或直接选一款现成的预设。
+
+喷漆费用会自动计算，取决于你选的配色方案，也和车身洁净度有关——车要是脏了，喷漆前的准备工作就更贵。"
+Education/PoliceStation_Description,"At the police station, you can pay your fines. This can also be done via the ""Fines"" app on your smartphone.
+
+Additionally, you can:","在警察局，你可以缴清罚款。也可以用手机上的「罚单」App 来交。
+
+此外，你还能："
+Education/EndEarlyAccess_Description_10,"Your feedback matters to us!
+If you have ideas on how to improve the game, or any specific suggestions and requests, please reach out to us on any of the platforms listed below. We'll be sure to review all your proposals.
+
+Thanks again for supporting the game in Early Access!
+
+Good luck on the roads, drivers!","你的反馈对我们很重要！
+如果你对怎么把游戏做得更好有想法，或有什么具体的建议和需求，欢迎通过下面列出的任意平台联系我们。你的每一条建议我们都会认真看。
+
+再次感谢你在抢先体验阶段支持本作！
+
+祝各位司机一路顺风！"
+Education/CarControl_Description_16,"Turn on high beam headlights {InputAction::IA_HighBeam}
+Use windshield wipers {InputAction::IA_FrontWindshieldWiper}
+Use rear wipers {InputAction::IA_BackWindshieldWiper}
+Use hazard lights {InputAction::IA_HazardLight}
+Use sun visor {InputAction::IA_DriverSunVisor}
+Turn your head to the left {InputAction::IA_LookAtLeft} and to the right {InputAction::IA_LookAtRight}","打开远光灯 {InputAction::IA_HighBeam}
+使用雨刮器 {InputAction::IA_FrontWindshieldWiper}
+使用后雨刮器 {InputAction::IA_BackWindshieldWiper}
+打开双闪 {InputAction::IA_HazardLight}
+放下遮阳板 {InputAction::IA_DriverSunVisor}
+向左看 {InputAction::IA_LookAtLeft}，向右看 {InputAction::IA_LookAtRight}"
+Education/Telephone_Description_4,Your smartphone includes a variety of useful apps:,你的手机里有各种实用的 App：
+Education/Fines_Description_3,"While driving, you may be fined for a traffic violation.
+
+When a violation occurs, a corresponding notification will appear on the right side of the screen.","开车途中，你可能因交通违规被开罚单。
+
+一旦发生违规，屏幕右侧会弹出相应提示。"
+Education/CarControl_Description_17,"You can customize your keybindings in the ""Controls"" section of the Settings menu.
+Don't forget to use all the car's features whenever necessary – it will help you get a better playing experience.","你可以在设置菜单的「操作」一栏里自定义按键。
+该用车上功能的时候别忘了用——这会让你玩得更顺手。"
+Education/BuyCar_Description,"You can purchase cars at the used vehicle market. Please note that selling vehicles is currently unavailable in this version.
+
+The vehicle trading system will be expanded in future updates.","你可以在二手车市场买车。注意，本版本暂时还不能卖车。
+
+车辆交易系统会在后续更新中进一步完善。"
+Education/Garage_SectionName,Garage,车库
+Education/CarControl_Description_11,Driving:,驾驶：
+Education/Fines_Description_5,"To view details or pay your fines, visit the Police Station or use the ""Fines"" App on your smartphone.
+
+The list of fines is always displayed in chronological order.
+
+To pay a fine, press the ""Pay” button.","想查看明细或缴纳罚款，可前往警察局，或用手机上的「罚单」App。
+
+罚单列表始终按时间先后排列。
+
+要交罚款，点「缴纳」按钮即可。"
+Education/CarControl_Description_12,"Press {InputAction::IA_Accelerator} to accelerate. 
+Press {InputAction::IA_Brake} to stop. 
+Use {InputAction::IA_Steering} to turn.","按 {InputAction::IA_Accelerator} 加速。
+按 {InputAction::IA_Brake} 刹车。
+用 {InputAction::IA_Steering} 转向。"
+Education/SafeDriving_Description,"Welcome to City Car Driving 2.0! This is a game about safe driving, where you can hone your skills without any risk to yourself or others.",欢迎来到《城市汽车驾驶 2.0》！这是一款讲安全驾驶的游戏，你可以在这里磨练车技，又不必担心给自己或他人带来风险。
+Education/CarControl_Description_13,Additional Functions:,其他功能：
+Education/Telephone_Diary_SelectionName,Planner,日程
+Education/Telephone_Diary_Description,"Planner – one of your primary tools, where all your active tasks are managed.",日程——你最常用的工具之一，所有进行中的任务都在这里管理。
+Education/Fines_Description_7,"If you pay the fine within 3 days of receiving it, you will get a 15% discount.
+
+Information about the available discount is displayed in the ""Fines"" app and at the police station.","收到罚单后 3 天内缴纳，可享 15% 的折扣。
+
+能打几折，会在「罚单」App 和警察局里显示。"
+Education/Fines_Description_9,"If a fine is not paid for more than a week, the debt will be automatically deducted from your account.
+
+You can view information on overdue fines and pay them either at the Police Station or via the ""Fines"" App.
+
+Overdue fines are marked with an exclamation mark in the app.","罚款逾期超过一周仍未缴纳，欠款会自动从你的账户里扣除。
+
+你可以在警察局或通过「罚单」App 查看逾期罚单并缴纳。
+
+逾期的罚单会在 App 里用感叹号标出。"
+Education/CarControl_Description_10,"While holding the brake {InputAction::IA_Clutch}, select a gear using the {InputAction::IA_ShiftDown} and {InputAction::IA_ShiftUp} keys. ",踩住离合 {InputAction::IA_Clutch}，用 {InputAction::IA_ShiftDown} 和 {InputAction::IA_ShiftUp} 键挂挡。
+Education/CarControl_Description_8,"While holding the brake {InputAction::IA_Brake}, use the {InputAction::IA_ShiftDown} key to downshift and the {InputAction::IA_ShiftUp} key to upshift.",踩住刹车 {InputAction::IA_Brake}，用 {InputAction::IA_ShiftDown} 键降挡，用 {InputAction::IA_ShiftUp} 键升挡。
+Education/TradeAndConstruction_Construction_Description_1,Each new stage unlocks various bonuses:,每解锁一个新阶段，都会带来各种加成：
+Education/Telephone_Diary_Description_1,"The ""Track"" button displays the task tracker to your main screen, helping you navigate to your objective.
+The ""View on Map"" button shows the task's starting point in the navigator.","点「追踪」按钮，主屏幕上会显示任务追踪器，帮你导航到目标。
+点「在地图上查看」按钮，导航里会标出任务的起点。"
+Education/EndEarlyAccess_SelectionName,End of Early Access,抢先体验结束
+Education/BarAndDrunkDriving_Description_1,"A heavy monetary fine;
+Revocation of your work licenses.","高额罚款；
+吊销你的货运执照。"
+Education/PoliceStation_LicenseAndWork_SelectionName,License and Work,执照与工作
+Education/BarAndDrunkDriving_Description_2,License revocation blocks some game features until you retake the test at the police station to restore them.,执照被吊销后，部分游戏功能会被锁定，直到你在警察局重新通过考试才能恢复。
+Education/CarControl_Description_9,Manual:,手动挡：
+Education/Missions_SectionName,Missions,任务
+Education/PoliceStation_ExercisesAndTests_Description,"Training exercises are available at the driving circuit. You can complete them at any time to improve your performance.
+Be careful while performing these tasks: do not hit the cones and try to act without errors to avoid penalty points.","驾驶训练场里有训练科目，你随时都能去练，提升自己的驾驶水平。
+做这些科目时小心点：别撞翻锥桶，尽量不出错，免得被扣分。"
+Education/Telephone_Navigator_SelectionName,Navigator,导航
+Education/Telephone_Navigator_Description,Navigator — a map of Porto Valanta featuring marked activities.,导航——一张瓦兰塔港地图，上面标着各类活动。
+Education/Telephone_Description_3,Press the {InputAction:: IA_NavigatorToggle} and {InputAction::IA_TelephoneToggle} keys to change the smartphone display mode: from full screen to hidden state.,按 {InputAction:: IA_NavigatorToggle} 和 {InputAction::IA_TelephoneToggle} 键，可切换手机的显示模式：在全屏和隐藏之间切换。
+Education/SafeDriving_Description_1,"Violating traffic regulations will trigger error notifications.
+Each violation will incur a fine that must be paid.
+Under no circumstances should you hit pedestrians! In this game, doing so can result in the lockout of various gameplay features.","违反交通规则会触发错误提示。
+每次违规都会产生一笔必须缴纳的罚款。
+无论如何都不要撞到行人！在本作里，撞人会导致多项玩法功能被锁定。"
+Education/TradeAndConstruction_Construction_Description_2,"New items in the merchant's assortment;
+Visual upgrades and city transformations;
+Gameplay advantages and assistance for your progression.","商家货架上的新商品；
+视觉升级与城市面貌焕新；
+助你推进进度的玩法优势与便利。"
+Education/PoliceStation_Description_1,"Track your license status;
+Start a test to obtain a selected license.","查看你的执照状态；
+开始考试以考取选定的执照。"
+Education/ParkingSpaces_SelectionName,Parking Spots,停车位
+Education/CarControl_Description_3,"To start driving, you must:",想要开车上路，你需要：
+Education/BackgroundMissions_Description,"As you progress through the game, you will encounter missions that span the entire gameplay. They don't require your constant involvement. You can track them at any time and complete them as you progress. However, in most cases, failing to complete such missions blocks further story progression.",随着游戏推进，你会遇到一些贯穿整个流程的任务。它们不需要你时刻盯着，你可以随时追踪，并在推进过程中逐步完成。不过多数情况下，没完成这类任务会卡住后续剧情。
+Education/CarControl_Description_5,"The starting car is set to automatic transmission by default.
+You can switch to manual transmission in the Main Menu settings.","起步车默认是自动挡。
+你可以在主菜单设置里切换到手动挡。"
+Education/CarControl_Description_2,Preparation for Start:,起步准备：
+Education/EndEarlyAccess_Description_1,"Congratulations! You have completed the first chapter of your adventures in Porto Valanta.
+At this stage, while the game is in Early Access, the storyline is temporarily on hold. We will definitely continue the story in future updates.
+You can continue playing in free mode and pursue any activities you like.","恭喜！你已经完成了瓦兰塔港冒险的第一章。
+目前游戏还处于抢先体验阶段，主线剧情暂时告一段落，我们一定会在后续更新里把故事讲下去。
+你可以继续以自由模式游玩，想做什么都行。"
+Education/Painting_SectionName,Painting,喷漆
+Education/PoliceStation_SectionName,Police Station,警察局
+Education/Fines_Description_2,Receiving a Fine:,收到罚款：
+Education/TradeAndConstruction_Description_1,"By visiting various merchants (they unlock as you progress through the story and obtain licenses), you can buy and sell resources.",去找各类商人（他们会随着剧情推进、你拿到执照后陆续解锁），就能买卖各种资源。
+Education/TradeAndConstruction_Description_5,"Once you have arranged your resources between your car's inventory and the merchant's stock, confirm the exchange to finalize the deal. If you exit the trade menu before confirming, your changes will not be saved.",在车辆库存和商家库存之间分配好资源后，确认交换即可完成交易。如果没确认就退出交易菜单，改动不会保存。
+Education/SafeDriving_Description_2,"Try to avoid committing major traffic violations. Good luck on the road, and enjoy the game!",尽量别犯严重的交通违规。祝你一路顺风，玩得开心！
+Education/Telephone_Navigator_Description_1,"When you click<img id=""Device_Mouse""/><StyleActionAliases>[LeftMouseButton]</>, {InputAction::IA_UIEnter} on an object, you can learn more about what awaits you at this location.","用<img id=""Device_Mouse""/><StyleActionAliases>[LeftMouseButton]</>、{InputAction::IA_UIEnter} 点击某个目标，就能了解这个地点会有什么在等着你。"
+Education/Missions_Description,"Keep in mind that the city is a living world. Before you head out, check your route in your Navigator or Planner.
+
+Also, remember that the game has a living economy – by completing tasks, you earn money that can be spent on vehicle maintenance, purchasing cars, paying fines, and engaging in full-scale trading. The economic functionality will expand significantly in the future.","记住，这座城市是一个鲜活的世界。出发前，先在导航或行程规划里查好路线。
+
+另外别忘了，游戏里有一套运转中的经济系统——完成任务能赚钱，赚来的钱可以用来保养车辆、买车、交罚款，还能做大宗交易。经济玩法以后会大幅扩展。"
+Education/BuyCar_SelectionName,Purchasing Cars,购买车辆
+Education/ParkingSpaces_Description,"You can store your purchased cars in parking lots.
+
+At the beginning of the game, only the taxi depot parking lot is available to you.
+
+As you progress, many more vehicle storage locations will open up across the city, including new garages with additional parking slots.","买来的车可以停在停车场里。
+
+游戏刚开始时，你只能用出租车站的停车场。
+
+随着进度推进，城里会陆续开放更多停车点，包括车位更多的新车库。"
+Education/CarControl_Description,"Fasten seatbelt {InputAction::IA_SafetyBelt}
+Start the engine, hold {InputAction::IA_Ignition}
+Turn on the low beam headlights by double-pressing {InputAction::IA_LowBeam}
+Release the parking brake {InputAction::IA_ParkingBrake}
+Turn on the {InputAction::IA_LeftTurnLight} and {InputAction::IA_RightTurnLight} turn signals.","系好安全带 {InputAction::IA_SafetyBelt}
+启动发动机，按住 {InputAction::IA_Ignition}
+双击 {InputAction::IA_LowBeam} 打开近光灯
+松开手刹 {InputAction::IA_ParkingBrake}
+打开 {InputAction::IA_LeftTurnLight} 和 {InputAction::IA_RightTurnLight} 转向灯。"
+Education/Fines_Description_4,Viewing and Paying:,查看与缴纳：
+Education/Fines_Description_8,Late Payment:,逾期缴纳：
+Education/FuelConsumptionAndType_SectionName,FUEL CONSUMPTION AND TYPES,油耗与燃油类型
+Education/CarRepair_SectionName,Car Repair,汽车维修
+Education/Fines_Description_6,Early Payment Discount:,提前缴纳折扣：
+Education/TradeAndConstruction_Description_2,"On the left is your vehicle's cargo capacity.
+On the right is the merchant's assortment.","左边是你的车辆载货空间。
+右边是商家的货品。"
+Education/EndEarlyAccess_Description_2,"Follow the news
+All future updates are announced on our social networks:","关注资讯
+今后所有更新都会在我们的社交平台发布："
+Education/Telephone_SectionName,Smartphone,手机
+Education/Telephone_Description_1,Your smartphone is your primary tool for interacting with the game. Important information is displayed at the top of the screen:,手机是你和游戏互动的主要工具。重要信息都显示在屏幕顶部：
+Education/Telephone_Messenger_SelectionName,Messages ,消息
+Education/Telephone_Messenger_Description,"Messages – here you can read and reply to messages. Don't forget to check this app, otherwise you might get stuck in your playthrough for a long time.",消息——你可以在这里查看和回复消息。记得常来看看，不然剧情可能会卡住很久。
+Education/TradeAndConstruction_Construction_SelectionName,Construction,建造
+Education/EndEarlyAccess_Description_9,You can also find this information on the game's store page.,你也可以在游戏的商店页面找到这些信息。
+Education/TradeAndConstruction_OwnWarehouse_Description,"Your garage now features a storage system. Here, you can keep resources that you decide not to sell or want to save for later.",你的车库现在有了仓储功能。在这里可以存放暂时不卖、或想留着以后用的资源。
+Education/TradeAndConstruction_SectionName,Trade,交易
+Education/FuelConsumptionAndType_Description,"Every car in the game has its own fuel consumption rate and fuel type: currently, diesel and gasoline are available.
+
+When visiting a gas station, be sure to match your car's fuel type to the correct pump. Note that different cars may have varying fuel types and filler neck locations.
+
+Refueling hints are provided for convenience. By following them, you'll quickly master the mechanic and won't run out of fuel on the road.","游戏里每辆车都有各自的油耗和燃油类型：目前提供柴油和汽油两种。
+
+到加油站时，一定要按车辆的燃油类型选对油枪。注意，不同的车燃油类型和加油口位置可能各不相同。
+
+加油时会有提示，照着做就能很快上手，不至于半路没油。"
+Education/TradeAndConstruction_Construcrion_Description,"At the very top of some merchants' menus, you may notice a construction progress bar. It shows how many more resources the merchant needs. By fully meeting these resource requirements, you advance the merchant to the next stage, helping them with construction.
+Each stage grants various bonuses that transform the city or help you in your gameplay in the future.","在某些商家菜单的最上方，你可能会看到一条建造进度条，它显示商家还差多少资源。把这些资源需求凑齐，就能帮商家完成建造，推进到下一阶段。
+每个阶段都会带来各种加成，有的会改变城市面貌，有的会在日后的游玩中帮到你。"
+Education/Telephone_Description_2,"On the left is the notification icon. When you receive an SMS or have an update, a number and a pulse appear on this icon.
+Next to the icon is your balance, the amount of money you currently have.
+In the middle is the current time.
+Immediately after the time is the icon tracking your traffic violations.
+The battery icon reflects your energy level: the lower the battery, the less energy you have.","左边是通知图标。当你收到短信或有更新时，图标上会出现一个数字并闪动。
+图标旁边是你的余额，也就是你当前的金额。
+中间是当前时间。
+时间右边紧挨着的是记录你交通违规的图标。
+电池图标反映你的精力：电量越低，精力就越少。"
+Education/CarControl_SelectionName,Vehicle Controls,车辆操作
+Education/CarControl_Description_1,"Car control is the core of the safe driving game.
+Learn the basics here. ","车辆操作是安全驾驶玩法的核心。
+先在这里学好基础。"
+Education/TradeAndConstruction_Description_3,Trade management: ,交易管理：
+Education/BackgroundMissions_SelectionName,Background Missions,支线任务
+Education/CarControl_Description_6,How to shift gears:,如何换挡：
+Education/Fines_SectionName,Fines,罚款
+Education/Telephone_Evacuation_SelectionName,Tow Truck,拖车
+Education/Telephone_Evacuation_Description,"Evacuation is a call for assistance that helps you get out of a difficult situation. When you call a tow truck, you’ll be instantly moved to a garage where the vehicle’s basic functionality will be restored.",拖车是一项求助服务，能帮你摆脱困境。叫来拖车后，你会立刻被送到车库，车辆的基本功能也会在那里恢复。
+MissionCues/Prologue_RadioPresenterMale_Radio_0001,"... with all the recent news about that massive wave of investment in tourism, we've decided to dedicate today's episode of ""Piastres, Two Bottles of Rum, and Archaeology"" to the history of our wonderful city!",……最近旅游业涌入大笔投资，相关新闻满天飞，所以我们决定把今天这期《金币、两瓶朗姆酒和考古学》献给我们这座美妙城市的历史！
+MissionCues/Prologue_RadioPresenterFemale_Radio_0001,I'd be thrilled to share the story of the city we all love!,我太乐意讲讲这座我们都热爱的城市的故事了！
+MissionCues/FamilyBusiness_UncleBruno_Cutscene_Sawmill_0001,"Oh, there you are! Just in time – I have a rush order here, and I'm completely tied up, so I can't deliver it myself. It's just the thing for your first job.",哦，你来啦！来得正好——我这儿有个加急订单，实在脱不开身，没法自己去送。拿它当你的第一份活儿正合适。
+MissionCues/Prologue_UncleBruno_AutoService_FA_0006,"And now it's yours too, nephew. Consider it a belated birthday gift.",现在它也归你了，侄子。就当是一份迟来的生日礼物吧。
+MissionCues/SoberStart_UncleBruno_way_FA_0007,And what do I love just as much as cars?,那你知道有什么是我和汽车一样喜欢的吗？
+MissionCues/Prologue_UncleBruno_Cutscene_0016,"Oh, right... Here's the plan – we'll move some stuff over tomorrow. Then, we'll celebrate your arrival and the start of a new era for my... uh... our business.",哦，对了……计划是这样——我们明天搬点东西过来。然后好好庆祝你的到来，也庆祝我……呃……我们生意的新纪元正式开始。
+MissionCues/Prologue_UncleBruno_CarWash_Positive_FA_0001,A car should always be sparkling clean. Off to a good start.,车就该一直锃亮干净。这开头不错。
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0006,"Oh, and if you see my pickup there – don't be surprised. I had to sell it to settle some debts.",哦对了，要是你在那儿看见我的皮卡，别意外。我为了还债，不得不把它卖了。
+MissionCues/Prologue_UncleBruno_AutoService_FA_0014,The nearest service station is after the bridge. It's the building with a large “Fast Drive“ sign on the roof.,最近的维修站过了桥就到。就是屋顶上挂着大大的「Fast Drive」招牌的那栋楼。
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0012,It would be great if you could stop by and help them finish the renovation. Getting the market up and running will breathe life into the city and draw in even more tourists.,要是你能顺路过去帮他们把翻修收尾，那就太好了。市场一旦开张运转，就能给这座城市注入活力，吸引来更多游客。
+MissionCues/Prologue_UncleBruno_Negative_Route_FA_0004,Be more careful.,下次小心点。
+MissionCues/SoberStart_UncleBruno_way_FA_0010,Maybe one day I'll build my own yacht!,说不定哪天我也能造一艘自己的游艇！
+MissionCues/Prologue_RadioPresenterFemale_Radio_0002,"Back in the far-off 18th century, when the world had begun its march toward progress, the mariner and privateer Armand de Valant founded a settlement on the Mediterranean coast.",时间回到遥远的 18 世纪，世界刚刚迈开走向进步的脚步，水手兼私掠者阿尔芒·德·瓦朗在地中海沿岸建起了一座聚居地。
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0003,Every moment was filled with pure celebration and anticipation.,那一刻满是纯粹的欢庆与期待。
+MissionCues/Prologue_UncleBruno_CarWash_Negative_FA_0001,People in this city don't go for dirty cars – you're not out on the backroads anymore!,这座城里的人可看不上脏兮兮的车——你已经不在乡下小路上跑了！
+MissionCues/Prologue_UncleBruno_Cutscene_0008,"Back in the day, let's just say I didn't exactly worry about speed limits...",想当年，这么说吧，我可没太把限速放在眼里……
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0010,"In return, he promised to set aside some parking spaces for us. We'd better do this right away, before he changes his mind.",作为回报，他答应给我们留几个停车位。趁他还没改主意，咱们最好马上把这事办了。
+MissionCues/Prologue_UncleBruno_Cutscene_0007,"There it is, the Folk… It's been sitting here so long, it's practically a museum piece... My very first car!",就是它了，那台 Folk……在这儿停了这么久，都快成博物馆藏品了……我的第一辆车！
+MissionCues/FamilyBusiness_UncleBruno_Cutscene_Sawmill_0004,"All goods are already paid for. You just need to pick them up and bring them to the “CarLook"" paint shop.",货款都已经付清了。你只要去把货取回来，送到「CarLook」喷漆店就行。
+MissionCues/Prologue_UncleBruno_AutoService_Positive_FA_0003,"Always pay attention to the small stuff and replace all consumables on time. Otherwise, you'll end up paying more, much more.",多留意那些小细节，所有易损件都要按时更换。不然你迟早要花更多钱，多得多。
+MissionCues/Prologue_UncleBruno_AutoService_Positive_FA_0005,Pull out <StyleDialogueLight>to the right</> and stay in the right lane – the turn is coming up soon.,往<StyleDialogueLight>右边</>开出去，保持在最右车道——马上就要转弯了。
+MissionCues/Prologue_UncleBruno_AutoService_Negative_FA_0002,Let's hit the car wash.,咱们去洗个车吧。
+MissionCues/Prologue_UncleBruno_AutoService_Positive_FA_0004,Let's hit the car wash. I'll tell you how to get there.,咱们去洗个车吧。我来告诉你怎么走。
+MissionCues/Prologue_UncleBruno_AutoService_FA_0009,Let's see what's on the radio.,看看广播里放什么。
+MissionCues/Prologue_UncleBruno_Garage_FA_0001,"Keep going <StyleDialogueLight>straight</>. The blue door on the right is your garage. Hold on, I'll get the door for you.",继续<StyleDialogueLight>直行</>。右边那扇蓝色的门就是你的车库。等下，我去给你开门。
+MissionCues/Prologue_UncleBruno_AutoService_FA_0011,"My sawmill is just ahead at the intersection, but don't stop, keep heading into the city. Now you'll know the way for tomorrow.",我的锯木厂就在前面的路口，不过别停，继续往城里开。这样明天你就知道路怎么走了。
+MissionCues/WorkingLicense_ExamInspector_Straight_Route_0001,Go <StyleDialogueLight>straight</>,<StyleDialogueLight>直行</>
+MissionCues/WorkingLicense_ExamInspector_StraightRoundabout_Route_0014,Go <StyleDialogueLight>straight</> at the roundabout,在环岛<StyleDialogueLight>直行</>
+MissionCues/Prologue_UncleBruno_AutoService_FA_0013,The engine's overheated! Looks like we're out of coolant. Must be a leaky hose somewhere.,发动机过热了！冷却液好像没了。准是哪根管子漏了。
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0002,"First, let's get our business going and take the sawmill to the next level. Then, we need to help some of my buddies. Every one of them has their own business around here.",首先，咱们先把生意做起来，让锯木厂更上一层楼。然后，还得帮帮我那几个老伙计。他们每个人在这一带都有自己的营生。
+MissionCues/FamilyBussiness_UncleBruno_Cutscene_Sawmill_NoLicense_0001,"You need a hauling license for this kind of work in the city. You can use mine for today, but don't drag your feet on getting your own.",在城里干这种活儿，得有货运执照。今天你先用我的，但自己的执照可别拖着不办。
+MissionCues/Prologue_UncleBruno_Arrivall_FA_0005,Let's go. Show me what you've learned since we last met.,走吧。让我看看上次分别后你长进了多少。
+MissionCues/Prologue_UncleBruno_Route_FA_0001,Go <StyleDialogueLight>straight</>.,<StyleDialogueLight>直行</>。
+MissionCues/Prologue_UncleBruno_AutoService_FA_0001,"Long before I even started racing, I'd rebuilt this Folk at least twenty times, every single part. I'm telling you, you won't find a better car in the whole county.",早在我开始赛车之前，这台 Folk 我就里里外外重装过至少二十回，每个零件都没落下。跟你说，这一带你再找不出比它更好的车了。
+MissionCues/Prologue_UncleBruno_Cutscene_0003,"I knew it from your very first call – you're just like me back in the day, dreaming of escaping to the big city.",你头一回给我打电话，我就看出来了——你跟当年的我一个样，一心想着逃去大城市。
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_Negative_0001,"You'd better not drive, call a driver... Me? I'll just walk later...",你最好别开车，叫个代驾吧……我？我待会儿走回去就行……
+MissionCues/Prologue_UncleBruno_Garage_Positive_FA_0001,"Go on, pull in. Don't be shy. We made it.",来吧，开进去。别不好意思。咱们到了。
+MissionCues/Prologue_UncleBruno_AutoService_FA_0015,Merge into the right lane now. I'll tell you when to turn <StyleDialogueLight>right</>.,现在并到右车道。该<StyleDialogueLight>右转</>的时候我会提醒你。
+MissionCues/Prologue_UncleBruno_Route_FA_0013,"Keep going <StyleDialogueLight>straight</> here, then it's an immediate <StyleDialogueLight>right</>.",在这儿继续<StyleDialogueLight>直行</>，然后马上<StyleDialogueLight>右转</>。
+MissionCues/Prologue_UncleBruno_GasStation_Negative_FA_0001,"Should've filled up. It's always better when you don't have to worry about an empty tank. Alright, we should have enough to make it to the city.",刚才真该把油加满。不用惦记着油箱见底，心里总归踏实些。算了，开到城里应该是够了。
+MissionCues/SoberStart_UncleBruno_way_FA_0006,"So, your license is yanked, your contract is shredded, and you still have bills to pay.","就这样，执照被吊销，合同被撕了,账单却还得照付。"
+MissionCues/SoberStart_UncleBruno_way_FA_0003,"The truth is, life is a funny and unpredictable thing. When I got my racing license and signed with a team, I was sure I was set for life!",说实话，人生这东西既有趣又难料。当年我拿到赛车执照、跟车队签了约，满以为这辈子稳了！
+MissionCues/Prologue_RadioPresenterFemale_Radio_0003,"By the 19th century, the settlement had blossomed into a bustling trade city, with a style reminiscent of Orleans.",到了 19 世纪，这座聚居地已经发展成一座繁华的贸易城市，处处透着几分奥尔良的味道。
+MissionCues/Prologue_UncleBruno_Garage_FA_0003,As we agreed – you'll start working. Here are the garage keys and a shiny new smartphone.,就照咱们说好的——你这就开始干活。车库钥匙给你，还有一部崭新的手机。
+MissionCues/Prologue_UncleBruno_Cutscene_0012,"I'll tell you the story sometime. But for now, let's hit the road and talk about the here and now!",这故事改天再跟你讲。眼下，咱们先上路，聊聊当下的正事！
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0004,"As the starting lights blinked on one by one, the world went still. Time itself seemed to slow down.",发车信号灯一盏接一盏亮起，整个世界仿佛凝固了。连时间本身都好像慢了下来。
+MissionCues/Prologue_UncleBruno_Cutscene_0017,"It's a far cry from your grandma's little shop in Vélez-Blanco, but I'm sure we can make it work.",这跟你奶奶在贝莱斯-布兰科的小铺子差得远了，不过我相信咱们能把它做起来。
+MissionCues/SoberStart_UncleBruno_way_FA_0008,Ships!,船！
+MissionCues/Prologue_UncleBruno_AutoService_FA_0003,"A ship... Yeah, just like the Ship of Theseus. You know the myth?",一艘船……对，就像忒修斯之船那样。你听过这个传说吗？
+MissionCues/Prologue_UncleBruno_CarWash_Negative_FA_0002,"Alright, let's head to the garage.",好了，咱们去车库吧。
+MissionCues/FamilyBussiness_UncleBruno_Cutscene_Sawmill_HasLicense_0001,"You already have your hauling license, so there won't be any problems.",你已经有货运执照了，所以不会有什么麻烦。
+MissionCues/Prologue_UncleBruno_AutoService_Positive_FA_0002,"But if you get lazy with maintenance, expect the engine to seize or the brakes to fail.",可你要是懒得保养，那就等着发动机抱死、刹车失灵吧。
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0005,Maybe you'll even spot a car you like for yourself.,说不定你还能给自己相中一辆喜欢的车。
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0003,There's a garage complex down by the bridge at the city entrance. The guy in charge is my former colleague.,城市入口的桥那边有一片车库园区。管事的是我以前的同事。
+MissionCues/Prologue_UncleBruno_Route_FA_0006,Turn <StyleDialogueLight>left</> at the intersection.,在路口<StyleDialogueLight>左转</>。
+MissionCues/Prologue_UncleBruno_Route_FA_0003,Turn <StyleDialogueLight>right</> at the intersection.,在路口<StyleDialogueLight>右转</>。
+MissionCues/WorkingLicense_ExamInspector_SecondExitRoundabout_Route_0018,Take the <StyleDialogueLight>second exit</> at the roundabout,在环岛走<StyleDialogueLight>第二个出口</>
+MissionCues/WorkingLicense_ExamInspector_FirstExitRoundabout_Route_0017,Take the <StyleDialogueLight>first exit</> at the roundabout,在环岛走<StyleDialogueLight>第一个出口</>
+MissionCues/WorkingLicense_ExamInspector_FifthExitRoundabout_Route_0021,Take the <StyleDialogueLight>fifth exit</> at the roundabout,在环岛走<StyleDialogueLight>第五个出口</>
+MissionCues/WorkingLicense_ExamInspector_ThirdExitRoundabout_Route_0019,Take the <StyleDialogueLight>third exit</> at the roundabout,在环岛走<StyleDialogueLight>第三个出口</>
+MissionCues/WorkingLicense_ExamInspector_FourthExitRoundabout_Route_0020,Take the <StyleDialogueLight>fourth exit</> at the roundabout,在环岛走<StyleDialogueLight>第四个出口</>
+MissionCues/WorkingLicense_ExamInspector_SixthExitRoundabout_Route_0022,Take the <StyleDialogueLight>sixth exit</> at the roundabout,在环岛走<StyleDialogueLight>第六个出口</>
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0007,"On that track, even the smallest mistake could be very costly. Lorenzo was flawless, but I didn't let him relax for a second, attacking every lap and waiting.",在那条赛道上，哪怕一丁点失误都可能代价惨重。洛伦佐发挥得无可挑剔，可我一刻也没给他喘息，每一圈都在紧逼、伺机而动。
+MissionCues/SoberStart_UncleBruno_way_FA_0002,"I bet you're asking yourself, ""Why a sawmill, of all things?""",我猜你心里在嘀咕：“好端端的，怎么偏偏挑了个锯木厂？”
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0011,"I hope there'll be a place for motorsport in this city eventually, so I can watch you race from the stands!",真希望这座城市将来能有赛车的一席之地，那样我就能坐在看台上看你比赛了！
+MissionCues/Prologue_UncleBruno_AutoService_FA_0007,"I hope it serves you as well as that ship served Theseus. Congratulations, captain!",愿它陪你走得长远，就像那艘船陪着忒修斯一样。恭喜你，船长！
+MissionCues/Prologue_UncleBruno_Cutscene_0010,"Look at that! My photos are still here! You weren't even born yet, and I was young and full of life.",快看！我的照片还挂在这儿呢！那会儿你还没出世，我也正年轻，浑身是劲。
+MissionCues/WorkingLicense_ExamInspector_Start_0001,Start moving. Pull out onto the road and turn <StyleDialogueLight>right</>.,出发吧。把车开上路，然后<StyleDialogueLight>右转</>。
+MissionCues/Prologue_UncleBruno_AutoService_FA_0008,"Heads up once we hit the tunnel – that's the city limit, and there are cameras everywhere.",进隧道之前留点神——那就是城市边界，里面到处是摄像头。
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0007,I didn't want to tell you right away and have you worrying.,我没想第一时间告诉你，怕你跟着操心。
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0006,No way. The greatest race of my life had just begun.,没门。我这辈子最精彩的一场比赛才刚刚开始。
+MissionCues/Prologue_UncleBruno_Negative_Route_FA_0002,You didn't quite make it...,你差了那么一点……
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0008,"But first, help out with the taxi depot. The owner is Galvaji – we used to chat quite often back when I lived nearby.",不过先去帮帮出租车站那边。老板叫加尔瓦吉——以前我住附近时，我们常聊天。
+MissionCues/SoberStart_UncleBruno_way_FA_0005,"But let your ego get the better of you, get a little too reckless on the track, and the judges are bound to take notice.",可一旦你得意忘形，在赛道上稍微浪一点，裁判准会盯上你。
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0011,"And then there's the ""Pearl of Porto Valanta"" – that's the market you heard about on the radio. It’s currently split into two sections, each with its own owner.",再就是“瓦兰塔港的明珠”——你在广播里听到的那个市场。它眼下分成两块，各有各的老板。
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0013,"And of course, the sooner we get the sawmill up and running, the better. Because this isn't just a one-off payday – this is our long-term income.",当然，锯木厂越早开工越好。这可不是一次性的进账——它是我们长期的收入来源。
+MissionCues/Prologue_UncleBruno_Arrivall_Negative_FA_0001,"Well, we're going to rack up some fines today... Alright, not many cameras out here in the sticks. Let's go.",得，今天咱们怕是要吃几张罚单了……还好，这种偏僻地方摄像头不多。走吧。
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0005,"The lights went out, I hesitated for a moment, and that was all it took for Lorenzo to pull ahead by the first turn... You think I gave up?!",灯一灭，我愣了那么一下，洛伦佐就趁机在第一个弯抢到了前头……你以为我会就此认输？！
+MissionCues/Prologue_UncleBruno_AutoService_FA_0010,"They're on there all day long, calling for people to help build the city. Well, dear nephew, that's exactly what we're going to do.",他们整天在台上喊话，号召大家一起来建设这座城市。好啦，亲爱的侄子，这正是咱们要干的事。
+MissionCues/Prologue_UncleBruno_CarWash_Positive_FA_0003,Last thing on the list: showing you your new digs.,清单上最后一件事：带你去看看你的新窝。
+MissionCues/FamilyBusiness_UncleBruno_Cutscene_Sawmill_0005,"A local artist opened the place. In just a couple of years, he's managed to turn several buildings in our city into total masterpieces with his murals.",这地方是位本地艺术家开的。短短几年，他就用壁画把城里好几栋楼变成了不折不扣的杰作。
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0012,That was a great time. We'll have to do it again sometime!,那段日子真痛快。改天咱们一定再来一回！
+MissionCues/Prologue_UncleBruno_Garage_FA_0002,"Live here for the time being. Get some sleep tonight, and drop by my place tomorrow morning.",你先在这儿住下。今晚好好睡一觉，明早到我家来一趟。
+MissionCues/Prologue_RadioPresenterMale_Radio_0002,"I'm handing it over to my charming co-host. Stay tuned, it's going to be interesting!",接下来交给我那位迷人的搭档。锁定我们，精彩还在后头！
+MissionCues/Prologue_UncleBruno_Route_FA_0005,Turn <StyleDialogueLight>left</>.,<StyleDialogueLight>左转</>。
+MissionCues/Prologue_UncleBruno_Route_FA_0002,Turn <StyleDialogueLight>right</>.,<StyleDialogueLight>右转</>。
+MissionCues/WorkingLicense_ExamInspector_TurnLeft_Route_0002,Turn <StyleDialogueLight>left</>.,<StyleDialogueLight>左转</>。
+MissionCues/WorkingLicense_ExamInspector_TurnLeftRoundabout_Route_0015,Turn <StyleDialogueLight>left</> at the roundabout,在环岛<StyleDialogueLight>左转</>
+MissionCues/WorkingLicense_ExamInspector_TurnRight_Route_0003,Turn <StyleDialogueLight>right</>,<StyleDialogueLight>右转</>
+MissionCues/WorkingLicense_ExamInspector_TurnRightRoundabout_Route_0016,Turn <StyleDialogueLight>right</> at the roundabout,在环岛<StyleDialogueLight>右转</>
+MissionCues/WorkingLicense_ExamInspector_TurnLeftUncontrolledIntersection _Route_0008,Turn <StyleDialogueLight>left</> at the unsignalized intersection,在无信号灯路口<StyleDialogueLight>左转</>
+MissionCues/WorkingLicense_ExamInspector_TurnRightUncontrolledIntersection _Route_0009,Turn <StyleDialogueLight>right</> at the unsignalized intersection,在无信号灯路口<StyleDialogueLight>右转</>
+MissionCues/WorkingLicense_ExamInspector_TurnLeftIntersection _Route_0004,Turn <StyleDialogueLight>left</> at the intersection,在路口<StyleDialogueLight>左转</>
+MissionCues/WorkingLicense_ExamInspector_TurnRightIntersection _Route_0005,Turn <StyleDialogueLight>right</> at the intersection,在路口<StyleDialogueLight>右转</>
+MissionCues/WorkingLicense_ExamInspector_TurnLeftControlledIntersection _Route_0006,Turn <StyleDialogueLight>left</> at the signalized intersection,在有信号灯路口<StyleDialogueLight>左转</>
+MissionCues/WorkingLicense_ExamInspector_TurnRightControlledIntersection _Route_0007,Turn <StyleDialogueLight>right</> at the signalized intersection,在有信号灯路口<StyleDialogueLight>右转</>
+MissionCues/Prologue_UncleBruno_CarWash_FA_0001,Turn <StyleDialogueLight>right</> here and pull up to the first bay. The gates will open right after payment. It's on me.,在这儿<StyleDialogueLight>右转</>，开到第一个车位。付完款闸门就会打开。算我的。
+MissionCues/Prologue_UncleBruno_AutoService_FA_0016,"Turn here, take an open bay.",在这儿拐进去，找个空位停下。
+MissionCues/Prologue_UncleBruno_Cutscene_0006,"Come on, let's dust off that old beauty.",来吧，咱们把这位昔日的老美人擦拭一新。
+MissionCues/Prologue_UncleBruno_AutoService_Positive_FA_0001,"As long as you take care of your car and keep it tuned up, it'll stay loyal and never let you down.",只要你好好爱护、勤加保养这辆车，它就会一直忠心耿耿，绝不会掉链子。
+MissionCues/Prologue_UncleBruno_Arrivall_FA_0003,I remember teaching you how to drive when you were just a kid.,我还记得你小时候，是我手把手教你开车的。
+MissionCues/Prologue_RadioPresenterFemale_Radio_0007,Porto Valanta welcomes anyone ready to lend a hand in shaping its future!,只要你愿意出一份力，参与塑造它的未来，瓦兰塔港随时欢迎你！
+MissionCues/Prologue_UncleBruno_Arrivall_FA_0001,Porto Valanta... Almost there. Time to give the old man a break.,瓦兰塔港……快到了。也该让我这老家伙歇口气了。
+MissionCues/Prologue_UncleBruno_GasStation_FA_0001,"After a whole night on the road, the tank's almost empty. Let's swing by a gas station on the way.",在路上跑了一整夜，油箱也快见底了。咱们顺路去趟加油站吧。
+MissionCues/Prologue_UncleBruno_Route_FA_0007,Turn <StyleDialogueLight>left</> after the intersection.,过了路口<StyleDialogueLight>左转</>。
+MissionCues/Prologue_UncleBruno_Route_FA_0004,Turn <StyleDialogueLight>right</> after the intersection.,过了路口<StyleDialogueLight>右转</>。
+MissionCues/Prologue_UncleBruno_AutoService_FA_0004,"After Theseus came back from his travels, every single plank in his ship was replaced over time. So here's the question – is it still the same ship, or not?",忒修斯远行归来后，船上的每一块木板都被陆续换了个遍。那么问题来了——它还算不算原来那艘船？
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0008,"Final lap... long straight before the last turn... Wait, is that tire smoke?! He messed up his braking!",最后一圈……最后一弯前那段长直道……等等，那是轮胎冒的烟吗？！他刹车搞砸了！
+MissionCues/Prologue_UncleBruno_AutoService_FA_0002,"That's why I just can't bring myself to sell it. Behind this wheel, I feel like the captain of an old ship...",所以我才下不了狠心把它卖掉。握着这方向盘，我觉得自己就像一艘老船的船长……
+MissionCues/SoberStart_UncleBruno_way_FA_0011,Speed up before I get too lost in my daydreams.,趁我还没彻底陷进白日梦里，赶紧加速吧。
+MissionCues/WorkingLicense_ExamInspector_Finish_0001,Go through the intersection and park your car.,穿过路口，然后停车。
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0001,Glad you're on board with the idea of helping this city grow!,很高兴你愿意一起帮这座城市发展起来！
+MissionCues/Prologue_UncleBruno_Route_FA_0009,Turn around at the intersection.,在路口掉头。
+MissionCues/Prologue_UncleBruno_Route_FA_0011,Turn around before the intersection.,在路口前掉头。
+MissionCues/Prologue_UncleBruno_Route_FA_0010,Turn around after the intersection.,过了路口再掉头。
+MissionCues/Prologue_UncleBruno_Route_FA_0008,"Turn around, we're going the wrong way.",掉头，我们走错路了。
+MissionCues/WorkingLicense_ExamInspector_UturnOutsideIntersection_Route_0012,Turn around outside the intersection,在路口外掉头
+MissionCues/WorkingLicense_ExamInspector_UturnAtIntersection_Route_0010,Turn around at the intersection,在路口掉头
+MissionCues/WorkingLicense_ExamInspector_UturnRoundabout_Route_0013,Go round the roundabout,绕行环岛
+MissionCues/WorkingLicense_ExamInspector_UturnFrontIntersection_Route_0011,Turn around before the intersection,在路口前掉头
+MissionCues/Prologue_RadioPresenterFemale_Radio_0006,"New districts are springing up, resort areas and business centers are under construction, and our historical landmarks are being beautified.",新城区一片片冒出来，度假区和商务中心正在兴建，历史地标也在翻新美化。
+MissionCues/Prologue_UncleBruno_Negative_Route_FA_0001,Turn around and start over.,掉头，重新来过。
+MissionCues/SoberStart_UncleBruno_way_FA_0004,"The roar of the engines, the speed, the rush, the smell of burning rubber...",发动机的轰鸣、速度、那股冲劲、橡胶烧灼的气味……
+MissionCues/Prologue_UncleBruno_Arrivall_FA_0002,Take the wheel. Hope you haven't forgotten which one's the gas pedal?,你来开。没忘了哪个是油门吧？
+MissionCues/Prologue_UncleBruno_Negative_Route_FA_0005,Slow down!,减速！
+MissionCues/Prologue_UncleBruno_Route_FA_0012,Back up.,倒车。
+MissionCues/FamilyBusiness_UncleBruno_Cutscene_Sawmill_0002,"Let's get loaded up. The route is simple: first the bookstore, then the printing house. I've already prepared the list of everything we need.",咱们装货吧。路线很简单：先去书店，再去印刷厂。该带的东西我都列好清单了。
+MissionCues/Prologue_UncleBruno_CarWash_Positive_FA_0002,"Now, follow the signs out of the bay, then turn <StyleDialogueLight>left</> onto the road.",现在，跟着路标驶出洗车区，然后向<StyleDialogueLight>左</>转上路。
+MissionCues/Prologue_RadioPresenterFemale_Radio_0005,"Today, our city is experiencing its renaissance as people rediscover its vast potential.",如今人们重新发现了这座城市的巨大潜力，它正迎来复兴。
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0010,"My heart was pounding. Standing there on top of the podium with that trophy, I watched the most beautiful sunset over the sea through tears of joy.",我的心怦怦直跳。站在领奖台最高处，捧着奖杯，我噙着喜悦的泪水，望着海上最美的那场日落。
+MissionCues/Prologue_RadioPresenterFemale_Radio_0004,The market was the heart of its economic activity. This vibrant jewel has survived to this day.,市场曾是这里经济的命脉。这颗充满活力的明珠一直留存到今天。
+MissionCues/SoberStart_UncleBruno_way_FA_0012,"I'm sitting here thinking... The city is taking shape, and there's plenty of work. That means the sawmill will do well too, especially now that there are two of us. So, let's head to the bar and celebrate!",我坐在这儿琢磨……城市正在成形，活儿多得是。这么说来，锯木厂的生意也差不了，何况现在咱们俩一起干。走，去酒吧庆祝一下！
+MissionCues/Prologue_UncleBruno_Cutscene_0001,It's been ages since I last set foot in Costa Montana…,我已经好久没踏上科斯塔蒙塔纳这片土地了……
+MissionCues/Prologue_UncleBruno_AutoService_Negative_FA_0003,We're turning soon.,我们马上要转弯了。
+MissionCues/Prologue_UncleBruno_Cutscene_0015,"Look at that, we’re in luck today – no traffic at the entrance... Now, where was I? ",瞧瞧，今天运气不错——入口处没堵车……我刚说到哪儿了？
+MissionCues/FamilyBusiness_UncleBruno_Cutscene_Sawmill_0007,I've sent the list and the coordinates to your phone. And say hi from me!,清单和坐标我都发到你手机上了。替我跟他问个好！
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0002,"Sponsors, reporters, packed stands... and the best drivers from all over the world lining up on the grid.",赞助商、记者、挤得满满的看台……还有来自世界各地最顶尖的车手在发车格上一字排开。
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0009,"The old man still can't finish the renovations. Only the finishing touches are left, maybe a few minor things, find out for yourself.",那老头的翻修还是没收尾。就剩点扫尾的活儿了，可能还有些零碎小事，你自己去看看吧。
+MissionCues/Prologue_UncleBruno_AutoService_FA_0005,My Folk is just like that. Even the engine's been replaced in it. But it's still my old friend...,我这辆Folk就是这样。连发动机都换过了。可它到底还是我的老伙计……
+MissionCues/SoberStart_UncleBruno_way_FA_0001_01,"So, let's head off to Toucher!",那么，咱们出发去「Toucher」吧！
+MissionCues/Prologue_UncleBruno_Cutscene_0014,"Still, we have to celebrate this! I'm taking you to the Toucher bar – it's the hottest spot in the city.",不管怎么说，这都值得庆祝一下！我带你去「Toucher」酒吧——城里最火的地方。
+MissionCues/Prologue_UncleBruno_Cutscene_0005,"Not exactly a joyride, but it was a small price to pay for a fresh start...",算不上什么兜风，但为了重新开始，这点代价不算什么……
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_Positive_0001,"You go on ahead, I'm going to take a little walk through the city.",你先走吧，我想在城里随便逛逛。
+MissionCues/Prologue_UncleBruno_Arrivall_FA_0004,You could barely reach the pedals – it was hilarious. You nearly ran over your aunt! And look at you now... ready to earn your own money.,那会儿你脚都够不着踏板——可把人笑坏了。你差点撞上你姑妈！再看看你现在……都能自己挣钱了。
+MissionCues/Prologue_UncleBruno_Negative_Route_FA_0003,You’ve broken the rules.,你违规了。
+MissionCues/Prologue_UncleBruno_AutoService_FA_0012,Are you keeping an eye on the dashboard?,你有盯着仪表盘看吗？
+MissionCues/SoberStart_UncleBruno_way_FA_0001,You really helped me out with this order! I remember promising to take you to the hottest spot in the city.,这趟活儿多亏了你！我记得答应过带你去城里最火的地方。
+MissionCues/Prologue_UncleBruno_Garage_Negative_FA_0001,"Hey, you drove past the garage! Turn back around. Don't worry, you'll find your way around in no time.",嘿，你把车库开过头了！掉头回来。别急，你很快就能摸熟路。
+MissionCues/Prologue_UncleBruno_AutoService_Negative_FA_0001,"You missed the service station! Fine, you'll fix it on your own dime later.",你错过了维修站！行吧，回头自己掏钱修。
+MissionCues/HelpingTheCity_UncleBruno_Cutscene_begin_0004,"They restore and sell cars, but business has been slow for them lately. Drop off some lumber for them, and see if they need anything else while you're there.",他们修车也卖车，只是最近生意冷清。给他们卸点木材，顺便看看还缺不缺别的。
+MissionCues/Prologue_UncleBruno_GasStation_FA_0002,"You're running on diesel, the tank's on the right... Wherever we go, it's on me.",你这车烧柴油，油箱口在右边……不管去哪儿，都算我的。
+MissionCues/Prologue_UncleBruno_Garage_FA_0004,I'm sure you'll settle in just fine. I'm really glad we caught up. See you.,我相信你一定能安顿好。能聚一聚我真的很高兴。回头见。
+MissionCues/Prologue_UncleBruno_GasStation_Positive_FA_0001,Good thing we fueled up. It's always a smoother ride with a full tank. Let's keep moving.,幸好加满了油。油箱满着开起来总是更顺。咱们接着走吧。
+MissionCues/Prologue_UncleBruno_Cutscene_0002,"So, dear nephew, getting tired of that country life too?",那么，亲爱的侄子，你也厌倦乡下那日子了？
+MissionCues/Prologue_UncleBruno_Cutscene_0009,"It's more than just a hunk of junk, nephew. Hop in!",它可不只是一堆破铜烂铁，侄子。上车！
+MissionCues/Prologue_UncleBruno_Cutscene_0011,This was one of my last races before I lost my license...,这是我吊销驾照前最后几场比赛之一……
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0009,"I took my one and only shot and passed him right at the finish line, with the roar of the crowd ringing in my ears!",我使出唯一的机会，正好在终点线把他超了过去，人群的欢呼在我耳边炸开！
+MissionCues/Prologue_UncleBruno_Cutscene_0013,"I've opened up a sawmill in the next city over! But it's a lot to handle on my own. And honestly, it's a bold move, running a business like this on the Mediterranean coast.",我在隔壁城市开了家锯木厂！可光靠我一个人忙不过来。说实话，在地中海沿岸做这么一门生意，挺冒险的。
+MissionCues/SoberStart_UncleBruno_way_FA_0009,"Ever since I was a kid, I've been hooked on sailboats, pirates, and adventure. That's why I headed to Porto Valanta, closer to the sea, and ended up buying that old sawmill.",打小我就迷帆船、海盗和冒险。所以我才去了离海更近的瓦兰塔港，最后买下了那座旧锯木厂。
+MissionCues/FamilyBusiness_UncleBruno_Cutscene_Sawmill_0006,"I've already set everything up with him – he'll be expecting you. If you help him get the shop ready, he'll fix up your Folk.",我都跟他安排妥当了——他会等着你。你帮他把店准备好，他就帮你修好那辆Folk。
+MissionCues/Prologue_UncleBruno_Cutscene_0004,I left my pickup back in Porto Valanta on purpose and took the bus here. ,我特意把皮卡留在了瓦兰塔港，坐巴士过来的。
+MissionCues/SoberStart_UncleBruno_Cutscene_Bar_0001,"...I still remember one race, the season finale on a sun-drenched coast just like this one.",……我还记得有一场比赛，赛季的收官战，就在这样一片阳光灿烂的海岸上。
+MissionMessages/HelpingTheCity_UncleBruno_0002,"Excellent, nephew! I'll be transferring your share of the profits to you. I’ll need your help again before long",干得漂亮，侄子！我这就把你那份利润转给你。用不了多久还得请你帮忙。
+MissionMessages/Prologue_UncleBruno_0003,"Alright, I'll be waiting.",好，我等着你。
+MissionMessages/HelpingTheCitySawmill3_UncleBruno_0001,"My dear nephew! We’ll be done with the construction soon, and my dream will come true. I’ll send you the list of supplies",我亲爱的侄子！锯木厂的活儿快收尾了，我的梦想就要实现了。我把物资清单发给你。
+MissionMessages/HelpingTheCityOldTownTaxi_TaxiOwner_0001,"I knew I was right about you! We're finally launching a taxi service in the city. We have a couple of empty parking spots right across from your garage. If you get a few more cars, you can park them there whenever you like",我就知道没看错你！城里的出租车服务终于要开张了。你车库正对面还空着几个车位，要是你再添几辆车，随时都能停在那儿。
+MissionMessages/Prologue_UncleBruno_0004,"If something happens on the road, you can always use the Tow Truck service in your phone.",路上要是出了状况，随时都能用手机里的拖车服务。
+MissionMessages/HelpingTheCityTheFoundersJewelMeal_MarketOwnerMeal_0001,Hello. My name is Matteo. You have a reputation as a reliable contractor. The Pearl of Porto Valanta would like to offer you cooperation in the restoration of the grocery market.,你好，我叫马泰奥。听说你是个靠谱的承包商。瓦兰塔港之珠想请你一起来修复食品市场。
+MissionMessages/SoberStart_UncleBruno_0001,"I was told you’ve already finished. Come by the garage cooperative (just near the bridge) — I’m relaxing here with a friend, reminiscing about the old days. Pick me up, and let’s go to “Toucher” to celebrate your first run!",听说你这边已经忙完了。来车库合作社找我吧（就在桥边）——我正和一个老朋友在这儿叙旧呢。接上我，咱们去「Toucher」酒吧，好好庆祝你头一趟活儿！
+MissionMessages/HelpingTheCityTheFoundersJewelMeal2_MarketOwnerMeal_0001,"We don’t usually hire... private contractors, but you’ve done a surprisingly good job. Being a part of restoring the Pearl of Porto Valanta is a reward in itself, but we will compensate you for your expenses nonetheless.",我们一般不雇……私人承包商，不过你干得出乎意料地好。能参与修复瓦兰塔港之珠，本身就是一种荣耀，但你的开销我们照样会补给你。
+MissionMessages/HelpingTheCityTheFoundersJewelMeal_MarketOwnerMeal_0002,"We've checked the lists, all the materials are here. Quite surprising... Well, the payment has been transferred in full. There's a new order for material delivery",清单我们核对过了，材料全都到齐。真没想到……好了，款项已经全额转过去了。还有一笔新的材料配送订单。
+MissionMessages/HelpingTheCitySawmill3_UncleBruno_0002,"We did it! Finally, our sawmill is running at full capacity and bringing in a solid profit",我们做到了！锯木厂终于满负荷运转，利润相当可观。
+MissionMessages/ReplyPlayer_Ok_0002,"Ok, I'll stop by.",好，我会过去一趟。
+MissionMessages/ReplyPlayer_Ok_0001,Ok.,好的。
+MissionMessages/Prologue_UncleBruno_0001,Getting settled in? Head over to my sawmill – got a job for you.,安顿得怎么样了？到我的锯木厂来一趟——有活儿要交给你。
+MissionMessages/HelpingTheCityTheFoundersJewelWear2_MarketOwnerWear_0001,"Great job, partner! Thanks to your help, the Pearl of Porto Valanta has regained its former glory",干得漂亮，伙伴！多亏了你帮忙，瓦兰塔港之珠重现了往日的辉煌。
+MissionMessages/SoberStart_UncleBruno_0002,"That was a great time! I hope you didn't drive! Check your fines and license status, just in case. You never know.",今天可真痛快！但愿你没自己开车！保险起见，查一下你的罚单和驾照状态吧，谁说得准呢。
+MissionMessages/HelpingTheCitySawmill2_UncleBruno_0002,"Great! We’re one step closer to finishing the sawmill work, and our income has increased ",太好了！锯木厂的活儿又往前推进了一步，收入也涨了。
+MissionMessages/HelpingTheCityUsedCarMarket_Claudio_NoPickup_0001,"Great! You're way faster than our contractor. We have a brand new Eclauto in stock, but it costs a fortune – only worth it if you’ve got money to burn. Too bad we already sold your uncle's Groberolf, I would've given it to you at a discount",太棒了！你比我们那个承包商快多了。我们刚进了一辆全新的 Eclauto，不过价格不菲——除非你钱多得没处花，否则真不划算。可惜你叔叔那辆 Groberolf 我们已经卖了，不然还能给你打个折。
+MissionMessages/HelpingTheCitySawmill2_UncleBruno_0001,Nephew! Bring some more materials over to the sawmill; it’s time to expand,侄子！再往锯木厂运些材料过来，该扩建了。
+MissionMessages/HelpingTheCity_UncleBruno_0001,"When you have a free moment – swing by the sawmill, I'll tell you about my friends, some of them will need our help",等你得空——到锯木厂来坐坐，我跟你说说我那帮朋友，他们当中有几个正需要咱们搭把手。
+MissionMessages/HelpingTheCityUsedCarMarket_Claudio_HasPickup_0001,"Hi! Your uncle's Groberolf is back with us. It was a bit too big for the previous owner, but I think it'll be just right for your work. I'll hold onto it for you and even give you a discount. Stop by!",你好！你叔叔那辆 Groberolf 又回到我们这儿了。上一任车主嫌它太大，但我觉得用来干你的活儿正合适。我帮你留着，还能给你打个折。来看看吧！
+MissionMessages/PickupBuyback_Claudio_0001,"Hi! Your uncle's Groberolf is back with us. It was a bit too big for the previous owner, but I think it'll be just right for your work. I'll hold onto it for you and even give you a discount. Stop by!",你好！你叔叔那辆 Groberolf 又回到我们这儿了。上一任车主嫌它太大，但我觉得用来干你的活儿正合适。我帮你留着，还能给你打个折。来看看吧！
+MissionMessages/HelpingTheCityUsedCarMarket_Claudio_0001,"Hi! This is Claudio, I run the garage cooperative at the city entrance. Bruno gave me your number. Any chance you could help us finish the construction?",你好！我是克劳迪奥，在城市入口经营车库合作社。布鲁诺把你的号码给了我。能不能帮我们把工程收个尾？
+MissionMessages/HelpingTheCityTheFoundersJewelWear_MarketOwnerWear_0001,Greetings. Our mutual friends gave me your number – they say you've been a big help to them. I'd like to invite you to take part in the reconstruction of the clothing market for a good reward,你好。咱们共同的朋友把你的号码给了我——他们说你帮了他们大忙。我想请你参与服装市场的重建，报酬丰厚。
+MissionMessages/HelpingTheCityTheFoundersJewelWear_MarketOwnerWear_0002,"It's a pleasure to deal with a reliable partner. Here is your payment. I look forward to our future cooperation, as our work here is not yet finished",和靠谱的伙伴打交道真省心。这是给你的报酬。这边的活儿还没完，期待往后继续合作。
+MissionMessages/FamilyBussiness_Color12_0001,"Thanks for helping out, Bruno didn't have the time. As I promised him, we'll get your car looking brand new again – get rid of the rust and repaint it in any color you like.",谢谢你帮忙，布鲁诺实在抽不开身。我答应过他，会让你的车焕然一新——除掉锈迹，再喷成你喜欢的任何颜色。
+MissionMessages/Prologue_UncleBruno_0002,"Though, you could stop by the station first to take the test. Maybe get some practice at the circuit in the Old Town beforehand.",不过，你可以先去车站考个证。也可以提前去老城的驾驶训练场练练手。
+PlayerCars/UlgaresFolk_TransmissionType,,自动
+PlayerCars/HangugEclauto_TransmissionType,,自动
+PlayerCars/HangugEclauto_FuelType,,柴油
+PlayerCars/UlgaresFolk_FuelType,,柴油
+PlayerCars/UlgaresGroberolf_FuelType,,柴油
+PlayerCars/HangugEclauto_WheelDriveType,,前驱
+PlayerCars/UlgaresFolk_WheelDriveType,,前驱
+PlayerCars/UlgaresGroberolf_WheelDriveType,,全驱
+PlayerCars/HangugEclauto_Name,,Hangug Eclauto
+PlayerCars/UlgaresGroberolf_TransmissionType,,手动
+PlayerCars/UlgaresGroberolf_Type,,皮卡
+PlayerCars/HangugEclauto_Type,,轿车
+PlayerCars/UlgaresFolk_Type,,轿车
+PlayerCars/UlgaresFolk_Name,,Ulgares Folk
+PlayerCars/UlgaresGroberolf_Name,,Ulgares Groberolf
+PlayerMistakes/Car_Crash,Accident,事故
+PlayerMistakes/Time_Out,Time's up,时间到
+PlayerMistakes/Engine_Off,Engine off,发动机已熄火
+PlayerMistakes/Lights_Off,Headlights are off,近光灯未开
+PlayerMistakes/Mistakes,Mistakes made,失误次数
+PlayerMistakes/Hit_Traffic_Cone,Obstacle hit,撞到障碍物
+PlayerMistakes/Car_Disabled,Engine stalled,发动机熄火
+PlayerMistakes/Violation_Rules,Traffic violation,交通违规
+PlayerMistakes/No_ParkingBrake,Parking brake not engaged.,未拉手刹。
+PlayerMistakes/Didnt_Stop_On_the_hill,Failed to stop on an incline,未能在坡道上停住
+PlayerMistakes/Didnt_Use_Turn_Signal,Incorrect turn signal,转向灯使用错误
+PlayerMistakes/Safety_Belt,Seatbelt unfastened,未系安全带
+PlayerMistakes/Belt_Off,Unfastened seatbelt,未系安全带
+PlayerMistakes/Back_Speed,Rolling back,车辆后溜
+PlayerMistakes/Leave_Exercise,Exercise abandoned,放弃科目
+PlayerMistakes/HandBrake_On,Parking brake engaged,手刹已拉起
+PlayerMistakes/Bump_WIth_Object,Collision with an object,撞到物体
+Rewards/Title_NewCarToSale,Available for purchase,可供购买
+Rewards/Title_RemoveLicense,License revocation,吊销驾照
+Rewards/Title_NewMission,New mission,新任务
+Rewards/Title_NewPlace,New location,新地点
+Rewards/Title_RegularIncomes,Passive income,被动收入
+ST_CCD2_Jurisprudence/LicenseAgreement,"1. General Provisions
+1.1.    This License Agreement is to be concluded between a natural person or a legal entity (hereinafter - the User) and the Limited Liability Company “Forward Development” (hereinafter - the Company) for the use of the software “City Car Driving 2.0. Home Edition” software (hereinafter - the Program or Software). This Agreement shall enter into force on the date when the User expresses consent to the terms hereof in the manner prescribed by Clause 1.5 of the Agreement.
+1.2.    The Company has all necessary authorizations to conclude and execute this Agreement with the User.         
+1.3.    The User under this Agreement is provided the Software together with the software installation media as well as technical and /or operational documentation in printed or electronic form.       
+1.4.    This Agreement applies both to the program as a whole and to its individual components, including, but not limited to, the design elements (graphics, software design layout, etc.), text, graphics, images, video, music, sounds, as well as, additions, updates, software ""patches"", if any.
+1.5.    The User of the Program hereby acknowledges that he has read, understood, accepted and agrees to abide by this agreement in full, without any reservations or exceptions. Any User is considered as such from the moment of installation (start-up), playback, and/or performance of other actions connected with the use of the Program until the termination of the parties' obligations on the grounds specified in this Agreement and set forth by the legislation of the Russian Federation. In case of disagreement with any of the provisions of this Agreement, the User undertakes not to use the Company’s Software and/or separate portions thereof       
+1.6. The User hereby acknowledges that he has the technical information necessary to run and use the software, including information about the requirements for hardware and software. The User also confirms that he has the necessary technical facilities to use the software provided.   
+1.7.  The User acknowledges and understands that the graphics, audio and / or video material included in the Software may, under  particular circumstances, cause the exacerbation of nervous disorders in individuals suffering from such disorders, including neuropsychiatric diseases. The User acknowledges that he does not suffer from such disorders, or undertakes not to use the Company's Software.     
+1.8. User undertakes not to use the Program for a prolonged period of time, if such use may result in damage to his physical health.
+
+2.  Granted License
+2.1.    The User is granted the right to use the Software under a simple (non-exclusive) license under this Agreement, as well as accompanying technical and/or operational documentation attached to the Program. The right to use the Program includes its use for its intended purpose, for which reproduction of the Program, including in the Russian Federation and CIS countries, is limited to its installation, copying and running, as well as the creation of a backup copy in accordance with par. 2 of clause 1 of Art. 1280 of the Civil Code of the Russian Federation.        
+
+3.  Terms of Use
+3.1.    The User may use only one copy of the Program in strict accordance with the terms of this Agreement and the instructions provided in the technical and/or operational documentation. 
+3.2.    The User has the right to use the Program exclusively for the acquisition of driving skills.
+3.3.    The User shall not:
+3.3.1.  sell, license, sublicense, lease, rent, transfer the Program to any third party without the written consent of the Company.  
+3.3.2.  translate it into other languages, modify, decompile, dismantle, disassemble the Program into its individual components, alter the Program, carry out the reverse engineering of the Program, modify, disassemble, decrypt or perform other actions with the object code and source text of the Software with the purpose of, including, inter alia, obtaining information on the implementation of the algorithms used in the software product.    
+3.3.3.  use any copies of the Software, including archival or backup copies, for any purpose other than to replace the legally owned copy of the Program in cases where a copy of the Program is lost, destroyed or becomes unusable.  
+3.3.4. combine or distribute in compilations or other similar options of distribution.  
+3.3.5. use any copies of the Software, including archival or backup copies, for commercial, professional or other purposes intended for making a profit/benefit.
+ 3.3.6. to promote actions aimed at violation of the restrictions and prohibitions imposed by the Agreement.
+3.3.7.  otherwise violate the rules of law, including international law.
+3.4. Failure to comply with the prohibitions provided for in this Agreement shall result in immediate and automatic termination of this license agreement, and may result in criminal and civil liability.
+
+4.  Technical Support
+4.1.    The Company provides technical support services to the User on issues related to the use of the Software.
+4.2.    Technical support is provided in the form of oral and/or written advice, by means of Skype, phone, e-mail or other software and hardware.
+4.3.    Additional conditions for the provision of technical support services may be stipulated in technical, operational or other documentation accompanying the Program.
+4.4.    In order to provide technical support services, the Company may ask the User to provide standard personal details, including name, company name (if applicable), address, phone number and email address. Processing of such data is necessary for the execution of this Agreement by the Company. 
+4.5. The Company independently and unilaterally determines its specialist (specialists) to provide technical support services. Oral consultation is possible only in the hours from 09:00 am to 06:00 pm (Novosibirsk time) on the Company’s business days, unless stipulated otherwise in the technical, operational or other documentation.         
+
+5.  Intellectual Property Rights
+5.1.    The Program, including the object code and source text, as well as its components, including design elements, text, graphics, images, video, databases, music, sounds and other objects are subject to the exclusive rights of the copyright holder. 
+5.2.    Use of the Program and its components is only possible under the conditions provided in this Agreement. No objects listed in Sec. 5.1 of this Agreement may be used for personal or commercial purposes without the prior written permission of the Company.   
+
+6.  Disclaimer of Warranties
+6.1.    The User uses the Software at its own risk. The Software and any accompanying technical and/or operational documentation is provided by the Company “as is”.
+ 6.2.    The Company does not provide any express or implied warranty of the followings: that the program complies / will comply with the requirements of the User; that the program will run continuously, quickly, reliably and without errors; that the results that can be obtained using the Program will be accurate and reliable, and can be used for any purpose or in any capacity (for example, to establish and/or confirm any facts); that the quality of the information obtained using the Program will meet the User’s expectations .
+
+7.  Limitation of Liability
+7.1.    The Company assumes no liability for any direct and/or indirect consequences of any use or inability to use the Software and/or damages (including actual damages, lost profits) caused to the User and/or third parties as a result of any use, non-use or inability to use the Program or its individual components and/or functions, including due to possible errors or failures in the Program.   
+7.2.    In all circumstances, the liability of the Company shall, in accordance with Article 15 of the Civil Code of the Russian Federation, be limited to the total amount of funds received by the Company from the User for providing the Software.   
+7.3. If while who using the program the User discovers a flaw or programming error, he shall immediately notify the Company thereof, indicating the specific actions performed by the user immediately prior to such detection.  In the event of the User’s failure to comply with the duties specified in this paragraph and/or the User’s use in his own  purposes, including for profit, and disclosure of the existence or nature of the manifestations of the error to third parties (hereinafter - the unlawful use of a programming error), this license agreement shall be deemed terminated from the date of such misuse of software errors, and the User can be held liable under civil and criminal legislation of the Russian Federation.     
+
+8.  Final Provisions
+8.1.    This Agreement shall enter into force on the date of its signing and is valid until the expiry of 5 years from the date of the last update of the Program. 
+8.2.    Remuneration under this Agreement shall be the value of the right to use the Software as defined by the Company and shall be payable by the User in accordance with the procedure defined by the Company.
+8.3.    This Agreement shall be governed by and construed in accordance with e Russian legislation. Issues not regulated by this Agreement, shall be settled in accordance with Russian legislation. All possible disputes arising from relations governed by this Agreement shall be resolved in accordance with the applicable legislation of the Russian Federation, according to the norms of Russian law, in the court with jurisdiction over the Company’s location.
+8.4.    If, for whatever reason, one or more provisions of this Agreement is held invalid or unenforceable, this does not affect the validity or enforceability of the remaining provisions of the Agreement.
+8.5.    Any information on the financial, economic or other activities of one party, which was provided to the other party or which became known to it in connection with the preparation or execution of this Agreement, shall be treated as confidential (“Confidential Information”) and shall not be disclosed or transferred to third parties.  
+8.6. This Agreement shall cease to have effect if the User violates the conditions and restrictions provided for in the Agreement. In the event of termination of the Agreement, the User shall immediately cease use of the Software and destroy all copies of the Program that he has, as well as accompanying documentation.
+8.7. Unless this Agreement expressly provides otherwise n, the Company may unilaterally, in out of court manner, stipulate any condition of the Agreement (rule of conduct) regulating the relations between the parties of the Agreement in the given situation that has arisen. The condition of the Agreement so stipulated will be binding upon the parties to the Agreement as if it had been originally envisaged by the Agreement or as if the parties had subsequently concluded the required additional agreement to this Agreement.    
+
+9. This License Agreement is drawn up in English.
+10. On all issues related to the Program provided, the User has the right to contact the customer support service of the Company, whose contact information is supplied in the relevant section of the Program, and/or technical, operational documentation. 
+11. On all legal issues, the User has the right to contact the Company at the address: 47/2, Lineynaya street, Novosibirsk, Russian Federation, 630105, e-mail address: 
+online-support@forward-development.ru
+","1. 总则
+1.1.    本许可协议由自然人或法人（以下简称“用户”）与有限责任公司“Forward Development”（以下简称“公司”）就“City Car Driving 2.0 家庭版”软件（以下简称“本程序”或“本软件”）的使用而订立。本协议自用户按第1.5条规定的方式表示接受本协议条款之日起生效。
+1.2.    公司拥有与用户订立并履行本协议所需的全部授权。         
+1.3.    根据本协议，公司向用户提供本软件，以及软件安装介质和印刷版或电子版的技术和/或操作文档。       
+1.4.    本协议既适用于本程序整体，也适用于其各个组成部分，包括但不限于设计元素（图形、软件设计布局等）、文本、图形、图像、视频、音乐、声音，以及附加内容、更新和软件“补丁”（如有）。
+1.5.    用户在此确认，已阅读、理解、接受并同意完全遵守本协议，不附带任何保留或例外。自安装（启动）、运行和/或实施与使用本程序有关的其他行为之时起，直至双方义务依本协议规定及俄罗斯联邦法律所列理由终止为止，任何人均视为本协议项下的用户。如不同意本协议任何条款，用户承诺不使用公司的软件和/或其任何部分。       
+1.6.    用户在此确认，已掌握运行和使用本软件所需的技术信息，包括硬件和软件要求方面的信息。用户还确认，具备使用所提供软件所需的技术条件。   
+1.7.    用户知悉并理解，本软件所含的图形、音频和/或视频材料，在特定情形下可能加重患有神经系统疾病（含神经精神类疾病）人士的病情。用户确认自己并无此类疾病，否则承诺不使用公司的软件。     
+1.8.    若长时间使用本程序可能损害自身身体健康，用户承诺不会如此使用。
+
+2.  授予的许可
+2.1.    根据本协议及本程序随附的技术和/或操作文档，公司授予用户一项普通（非排他）许可，以使用本软件。使用本程序的权利包括按其预定用途使用；为此，对本程序的复制（含在俄罗斯联邦及独联体国家境内）仅限于安装、复制和运行，以及依俄罗斯联邦民法典第1280条第1款第2项制作一份备份。        
+
+3.  使用条款
+3.1.    用户只能严格按照本协议条款以及技术和/或操作文档中的说明，使用本程序的一份副本。 
+3.2.    用户有权仅将本程序用于学习驾驶技能。
+3.3.    用户不得：
+3.3.1.  未经公司书面同意，向任何第三方出售、许可、再许可、出租、租赁或转让本程序。  
+3.3.2.  将本程序翻译成其他语言，对其修改、反编译、拆分、反汇编为各个组件，更改本程序，对其逆向工程，或对本软件的目标代码和源代码进行修改、反汇编、解密或其他操作，目的包括但不限于获取本软件所用算法的实现信息。    
+3.3.3.  在本程序副本丢失、损毁或无法使用时，将本软件的任何副本（含存档或备份副本）用于替换合法持有副本以外的任何用途。  
+3.3.4.  将本软件并入或以合集等类似方式分发。  
+3.3.5.  将本软件的任何副本（含存档或备份副本）用于商业、专业或其他以营利/获益为目的的用途。
+ 3.3.6.  推动旨在违反本协议所设限制和禁令的行为。
+3.3.7.  以其他方式违反包括国际法在内的法律规定。
+3.4.    违反本协议规定的禁令将导致本许可协议立即自动终止，并可能引发刑事和民事责任。
+
+4.  技术支持
+4.1.    公司就软件使用相关问题为用户提供技术支持服务。
+4.2.    技术支持以口头和/或书面建议的形式，通过 Skype、电话、电子邮件或其他软硬件方式提供。
+4.3.    提供技术支持服务的附加条件，可在本程序随附的技术、操作或其他文档中另行规定。
+4.4.    为提供技术支持服务，公司可能要求用户提供标准的个人信息，包括姓名、公司名称（如适用）、地址、电话和电子邮件地址。处理这些数据是公司履行本协议所必需的。 
+4.5.    公司自行单方决定由哪位（哪些）专家提供技术支持服务。除技术、操作或其他文档另有规定外，口头咨询仅在公司工作日的上午9:00至下午6:00（新西伯利亚时间）提供。         
+
+5.  知识产权
+5.1.    本程序（含目标代码和源代码）及其组件，包括设计元素、文本、图形、图像、视频、数据库、音乐、声音及其他对象，均归著作权人专有。
+5.2.    只有在本协议规定的条件下才能使用本程序及其组件。未经公司事先书面许可，本协议第5.1条所列的任何对象均不得用于个人或商业目的。   
+
+6.  免责声明
+6.1.    用户使用本软件的风险由其自行承担。本软件及任何随附的技术和/或操作文档，均由公司“按现状”提供。
+ 6.2.    公司不对以下事项作任何明示或默示保证：本程序符合或将符合用户的要求；本程序将连续、快速、可靠且无差错地运行；使用本程序所得结果将准确可靠，并可用于任何目的或场合（例如确立和/或证实任何事实）；使用本程序所得信息的质量将达到用户的预期。
+
+7.  责任限制
+7.1.    对于使用或无法使用本软件所致的任何直接和/或间接后果，以及因任何使用、不使用或无法使用本程序或其各组件和/或功能（包括因本程序可能存在的差错或故障）而给用户和/或第三方造成的损害（含实际损失、利润损失），公司概不承担责任。   
+7.2.    在任何情况下，依俄罗斯联邦民法典第15条，公司的责任均以其因提供本软件而从用户处收取的款项总额为限。   
+7.3.    用户在使用本程序时若发现缺陷或程序错误，应立即通知公司，并说明发现前所执行的具体操作。用户若未履行本款义务，和/或将其用于自身目的（包括营利），以及向第三方透露该错误的存在或表现性质（以下简称“非法利用程序错误”），则本许可协议自该滥用之日起视为终止，用户还可能依俄罗斯联邦民事和刑事法律承担责任。     
+
+8.  最终条款
+8.1.    本协议自签署之日起生效，有效期至本程序最后一次更新之日起满5年为止。 
+8.2.    本协议项下的报酬为公司确定的软件使用权价值，由用户按公司规定的程序支付。
+8.3.    本协议受俄罗斯法律管辖并据其解释。本协议未规定的事项，依俄罗斯法律解决。因本协议所辖关系产生的一切争议，均依俄罗斯联邦适用法律、按俄罗斯法律规范，由对公司所在地有管辖权的法院解决。
+8.4.    若本协议的一项或多项条款因任何原因被认定无效或不可执行，并不影响其余条款的有效性或可执行性。
+8.5.    一方向另一方提供、或另一方在筹备或履行本协议过程中获知的有关任一方财务、经济或其他活动的任何信息，均视为机密（“机密信息”），不得向第三方披露或转交。  
+8.6.    用户若违反本协议规定的条件和限制，本协议即告失效。本协议终止时，用户应立即停止使用本软件，并销毁其持有的本程序所有副本及随附文档。
+8.7.    除本协议另有明确规定外，针对已发生的特定情形，公司可通过庭外方式单方规定调整协议双方关系的任何协议条件（行为规则）。如此规定的协议条件对双方具有约束力，如同本协议自始作此约定，或双方其后已就本协议订立所需的补充协议一样。    
+
+9. 本许可协议以英文书就。
+10. 就所提供程序的一切问题，用户有权联系公司客户支持服务，其联系方式见本程序和/或技术、操作文档的相关部分。 
+11. 就一切法律问题，用户有权按以下地址联系公司：47/2, Lineynaya street, Novosibirsk, Russian Federation, 630105，电子邮件地址：
+online-support@forward-development.ru
+"
+ST_CCD2_Jurisprudence/LicenseAgreement_Title,License Agreement,许可协议
+ST_Credits/Credits_2DArtist,2D Artist,2D 美术
+ST_Credits/Credits_3DArtists,3D Artist,3D 美术
+ST_Credits/Credits_SHIZAProject,SHIZA Project (Voicing),SHIZA 项目（配音）
+ST_Credits/Credits_CommunityManager,Community Manager,社区运营
+ST_Credits/Credits_UI/UX,,UI/UX
+ST_Credits/Credits_VFX,,VFX
+ST_Credits/Credits_AlexanderRudakov,Alexander Rudakov,亚历山大·鲁达科夫
+ST_Credits/Credits_AnastasiyaMatrosova,Anastasia Matrosova,阿纳斯塔西娅·马特罗索娃
+ST_Credits/Credits_AnastasiaMogilevskaya,Anastasia Mogilevskaya,阿纳斯塔西娅·莫吉列夫斯卡娅
+ST_Credits/Credits_AndreyPopelnukha,Andrey Popelnukha (UI),安德烈·波佩尔努哈（UI）
+ST_Credits/Credits_AntonKulish,Anton Kulish,安东·库利什
+ST_Credits/Credits_ArtemVoronin,Artem Voronin,阿尔乔姆·沃罗宁
+ST_Credits/Credits_ProjectArchitect/LeadProgrammer,Project Architect / Lead Programmer,项目架构师 / 首席程序员
+ST_Credits/Credits_AudioProgrammer,Audio Programmer,音频程序员
+ST_Credits/Credits_LeadQA,Lead QA,首席测试
+ST_Credits/Credits_LeadLevelDesigner,Lead Level Designer,首席关卡设计师
+ST_Credits/Credits_LeadArtDesigner,Lead Artist,首席美术
+ST_Credits/Credits_GDandNarrative,GAME DESIGN & NARRATIVE,游戏设计与叙事
+ST_Credits/Credits_GameDesign,Game Design,游戏设计
+ST_Credits/Credits_GeneralManager,CEO,首席执行官
+ST_Credits/Credits_DaniilStepanov,Daniil Stepanov,丹尼尔·斯捷潘诺夫
+ST_Credits/Credits_DariaGulyaeva,Darya Gulyaeva,达里娅·古利亚耶娃
+ST_Credits/Credits_DaryaGulyaeva3D,Darya Gulyaeva (3d models),达里娅·古利亚耶娃（3D 模型）
+ST_Credits/Credits_DenisDavydenko,Denis Davydenko,丹尼斯·达维登科
+ST_Credits/Credits_DenisKvashnev,Denis Kvashnev,丹尼斯·克瓦什涅夫
+ST_Credits/Credits_EnvironmentDesign,Environment Design,场景设计
+ST_Credits/Credits_LevelDesign,LEVEL DESIGN,关卡设计
+ST_Credits/Credits_SoundDesigner,Sound Designer,音效设计师
+ST_Credits/Credits_LevelDesigners,Level Designers,关卡设计师
+ST_Credits/Credits_DmitryGreshnyh,Dmitry Greshnyh,德米特里·格列什内赫
+ST_Credits/Credits_DmitryPolovnikov,Dmitry Polovnikov,德米特里·波洛夫尼科夫
+ST_Credits/Credits_DmitryProkopyev,Dmitry Prokopyev,德米特里·普罗科皮耶夫
+ST_Credits/Credits_EvgenyGubanov,Evgeny Gubanov,叶夫根尼·古巴诺夫
+ST_Credits/Credits_EvgenyKudryavtsev,Evgeny Kudryavtsev,叶夫根尼·库德里亚夫采夫
+ST_Credits/Credits_EkaterinaNovoselceva,Ekaterina Novoseltseva,叶卡捷琳娜·诺沃塞利采娃
+ST_Credits/Credits_AUDIO,AUDIO,音频
+ST_Credits/Credits_TrafficAIandRulesControl,Traffic AI and Rules Control,交通 AI 与规则控制
+ST_Credits/Creits_IvanVazhev,Ivan Vazhev,伊万·瓦热夫
+ST_Credits/Credits_GameplayLogic,Gameplay Logic,玩法逻辑
+ST_Credits/Credits_IlyaOrlov,Ilya Orlov,伊利亚·奥尔洛夫
+ST_Credits/Credits_IlyaRepin,Ilya Repin,伊利亚·列宾
+ST_Credits/Credits_IlyaSolovjev,Ilya Solovjev,伊利亚·索洛维约夫
+ST_Credits/Credits_QAULITYASSURANCE,QAULITY ASSURANCE,质量保证
+ST_Credits/Credits_KirillDolzhenkov,Kirill Dolzhenkov,基里尔·多尔任科夫
+ST_Credits/Credits_KonstantinTrofimov,Konstantin Trofimov,康斯坦丁·特罗菲莫夫
+ST_Credits/Credits_ConceptArt,Concept Artist,概念美术
+ST_Credits/Credits_KseniaRuzhnikova,Ksenia Ruzhnikova,克谢尼娅·鲁日尼科娃
+ST_Credits/Credits_LuizaInauri,Luiza Inauri,路易莎·伊瑙里
+ST_Credits/Credits_MARKETINGCOMMUNITY&PLAYERSUPPORT,"MARKETING, COMMUNITY & PLAYER SUPPORT",市场、社区与玩家支持
+ST_Credits/Credits_MaximNepomnyashchij,Maxim Nepomnyashchiy,马克西姆·涅波姆尼亚希
+ST_Credits/Credits_MaximNikiforov,Maxim Nikiforov,马克西姆·尼基福罗夫
+ST_Credits/Credits_MaximParamonov,Maxim Paramonov (3d animations & Motion Capture),马克西姆·帕拉莫诺夫（3D 动画与动作捕捉）
+ST_Credits/Credits_MatveyKobjakov,Matvey Kobjakov (3d models),马特维·科布贾科夫（3D 模型）
+ST_Credits/Credits_ProjectManager,Project Manager,项目经理
+ST_Credits/Credits_MikhailGurko,Mikhail Gurko,米哈伊尔·古尔科
+ST_Credits/Credits_MainMenuMusic,Main Menu Music,主菜单音乐
+ST_Credits/Credits_NarrativeDesign,Narrative Design,叙事设计
+ST_Credits/Credits_NataliaGubina,Natalia Gubina,娜塔莉亚·古比娜
+ST_Credits/Credits_NikitaBzhitskikh,Nikita Bzhitskikh,尼基塔·布日茨基赫
+ST_Credits/Credits_NinaPonomareva,"Nina Ponomareva (UI, Art)",尼娜·波诺马列娃（UI、美术）
+ST_Credits/Credits_SPECIALTHANKSTO,SPECIAL THANKS TO,特别鸣谢
+ST_Credits/Credits_OlegLukashevich,Oleg Lukashevich,奥列格·卢卡舍维奇
+ST_Credits/Credits_PROGRAMMING&DEVELOPMENT,PROGRAMMING & DEVELOPMENT,编程与开发
+ST_Credits/Credits_PavelKozhinov,Pavel Kozhinov,帕维尔·科日诺夫
+ST_Credits/Credits_NPCAnimation,NPC Animation,NPC 动画
+ST_Credits/Credits_GamingDevicesLogic,Gaming Devices Logic,游戏设备逻辑
+ST_Credits/Credits_Programmers,Programmers,程序员
+ST_Credits/Credits_UI/UXEngineer,UI/UX Engineer,UI/UX 工程师
+ST_Credits/Credits_Management,LEADERSHIP,团队负责人
+ST_Credits/Credts_SaranaTsyrenzhapova,Sarana Tsyrenzhapova,萨拉娜·齐伦扎波娃
+ST_Credits/Credits_SergeyDudkin,Sergey Dudkin (3d models),谢尔盖·杜德金（3D 模型）
+ST_Credits/Credits_WeatherSystem,Weather System,天气系统
+ST_Credits/Credits_SystemAnalyst,System Analyst,系统分析师
+ST_Credits/Credits_SofiaLapina,Sofia Lapina (Motion Capture Actress)  ,索菲亚·拉皮娜（动作捕捉演员）
+ST_Credits/Credits_Marketing&Communications,Marketing & Communications,市场与传播
+ST_Credits/Credits_QA,QA,质量保证
+ST_Credits/Credits_TechnicalSupport,Technical Support,技术支持
+ST_Credits/Credits_StepanKukharev,Stepan Kukharev (UI. Art),斯捷潘·库哈列夫（UI、美术）
+ST_Credits/Credits_TechnicalDesigner,Technical Designer,技术设计师
+ST_Credits/Credits_UlyanaStyazhkina,Ulyana Styazhkina,乌里扬娜·斯佳日金娜
+ST_Credits/Credits_ARTDESIGN,ART,美术
+Telephone/Violation_DiscountPercent,,-{Discount}%
+Telephone/Wallet_ApplicationName,,CentPay
+Telephone/Messanger_Contacts_PaintShopOwner,,Color12
+Telephone/Messanger_Contacts_Producer,,DD
+Telephone/Evacuation_MessageForPlayerFromUncle,"[Well, you really messed that up... No worries, I'm willing to service my old car for free]",[这回你可真是搞砸了……不过别担心，我那辆老车我愿意免费帮你修。]
+Telephone/Violation_DaysLeft,"{Days} {Days}|plural(one=day ago,other=days ago)","{Days}{Days}|plural(one=天前,other=天前)"
+Telephone/Diary_MissionStartTime,,{Hours}:{Minutes}
+Telephone/UI_Car,Car,车辆
+Telephone/MapLegend_ObjectDescription_CarWash,The car wash allows you to clean your vehicle. Don't neglect it!,洗车点可以帮你把车洗干净。别偷懒不洗哦！
+Telephone/Album_ApplicationName,Album,相册
+Telephone/Trunk_ApplicationName,Trunk,后备箱
+Telephone/Wallet_Balance,Balance,余额
+Telephone/Messanger_Contacts_MarketOwner,Beatrice,比阿特丽斯
+Telephone/Violation_WeekAgo,More than a week ago,一周多以前
+Telephone/Evacuation_UnavailableCurrentTime,You cannot use the tow truck at this moment,现在还不能叫拖车
+Telephone/Delivery_NoOneOrder,No orders available at the moment,暂时没有可接的订单
+Telephone/MapLegend_ObjectDescription_PoliceStation,"At the Old Town police station, you can obtain a cargo delivery license, pay fines, and hone your driving skills.",在老城区警察局，你可以办理货运执照、缴纳罚款，还能练习驾驶技术。
+Telephone/Delivery_ActiveOrders,In progress,进行中
+Telephone/MapLegend_ObjectDescription_GarageCooperative,This community of car enthusiasts trades spare parts and used vehicles. ,这群车迷在这里交易配件和二手车。
+Telephone/Delivery_GoBack,Return,返回
+Telephone/Delivery_TakeOrder,Accept order,接单
+Telephone/MapLegend_ObjectDescription_BazarA,"The second part of the Pearl of Porto Valanta; unlike its first half, this section has always been dedicated to groceries. ",瓦兰塔港之珠的第二部分；和前半部分不同，这一带一直以食品杂货为主。
+Telephone/MapLegend_ObjectDescription_HardwareStore,"The second location in Old Town, after the Warehouse, where you can purchase most construction resources. ",老城区里继仓库之后第二处能买到大部分建材的地方。
+Telephone/Violation_Yesterday,Yesterday,昨天
+Telephone/Delivery_Warning,"Are you sure?
+Total cost:","确定吗？
+总费用："
+Telephone/Diary_NoCompletedTasks,No completed tasks,没有已完成的任务
+Telephone/Messanger_Contacts_TaxiCompanyOwner,Galvaji,加尔瓦吉
+Telephone/MapLegend_ObjectDescription_Autodrome,The city’s driving circuit is located on the grounds of the Old Town Warehouse. Here you can hone your driving skills.,本市的驾驶训练场就在老城仓库的场地里。你可以在这里磨练驾驶技术。
+Telephone/Delivery_TimeToUpdateOffers,Offers refresh in:,委托刷新倒计时：
+Telephone/Delivery_ApplicationName,Delivery,送货
+Telephone/Delivery_Header,Delivery,送货
+Telephone/Notification_NewTODO,New task available,有新任务
+Telephone/Diary_TimeRange_AlwaysEnable,Always available,随时可接
+Telephone/Diary_TimeRange,Available from {StartTime} to {EndTime},{StartTime}至{EndTime}可接
+Telephone/Messanger_Contacts_Uncle,Uncle Bruno,布鲁诺叔叔
+Telephone/Diary_Header,Planner,日程
+Telephone/Tasks_ApplicationName,Planner,日程
+Telephone/Diary_Completed,Completed,已完成
+Telephone/Delivery_ListCompletedOrders,Completed,已完成
+Telephone/Delivery_OrderNumber,Order No.,订单号
+Telephone/UI_Close,Close,关闭
+Telephone/MapLegend_ObjectDescription_CityWarehouse,Here you can find absolutely every resource available in Old Town's shops.,老城商店里有的资源，这里应有尽有。
+Telephone/MapLegend_ObjectDescription_Parking,You can store your cars here.,你可以把车停放在这里。
+Telephone/Wallet_History,"Payment
+history","付款
+记录"
+Telephone/Camera_ApplicationName,Camera,相机
+Telephone/Messanger_Contacts_GarageOwner,Claudio,克劳迪奥
+Telephone/MapLegend_ObjectDescription_PrintingHouse,"Paints, inks, and various designs – Old Town's Print Shop is always ready to provide something unique to every customer. ",颜料、墨水和各式图案——老城的印刷厂总能为每位顾客拿出点独到的东西。
+Telephone/MapLegend_ObjectDescription_BookStore,"Beyond books, you'll find stationery here; otherwise, it's better to trade with the print shop.",除了书，这里还有文具；其他东西还是去印刷厂换更划算。
+Telephone/MapLegend_ObjectDescription_BarToucher,The city's finest and trendiest establishment. Offering regular events and the best relaxation experience.,全城最高档、最时髦的去处。常有活动，放松体验一流。
+Telephone/Radio_AudioFiles,Media Library,媒体库
+Telephone/Evacuation_ArrivalPlace,Destination,目的地
+Telephone/Diary_Additional,Missions,任务委托
+Telephone/MapLegend_ObjectDescription_BuyCar,Feel free to stop by to trade or check out new cars.,欢迎随时来看看，交易或选购新车都行。
+Telephone/Messanger_Contacts_Mayor,Mayor,市长
+Telephone/Map_ApplicationName,Navigator,导航
+Telephone/Navigator_Header,Navigator,导航
+Telephone/Evacuation_FuelPrice,Additional fuel charge,额外燃油费
+Telephone/Wallet_Violations,Violations,违规记录
+Telephone/Settings_ApplicationName,Settings,设置
+Telephone/MapLegend_ObjectDescription_GasStation,Don't forget to refuel your car on time; the gas station will be a great help.,别忘了按时给车加油，加油站能帮上大忙。
+Telephone/MapLegend_ObjectDescription_ButcherShop,"A small butcher shop that, nevertheless, frequently uses courier services.  ",一家不起眼的肉铺，不过常叫快递跑腿。
+Telephone/MapLegend_ObjectDescription_BarPoseidon,A small bar at the intersection of Old Town's center and a typical residential neighborhood.,一家小酒吧，坐落在老城中心与一片寻常住宅区的交界处。
+Telephone/Radio_NothingPlaying,Nothing is playing,暂无播放
+Telephone/Notification_NewMessage,New message from:,新消息来自：
+Telephone/Radio_UpdateStationskList,Refresh station list,刷新电台列表
+Telephone/Radio_UpdateTrackList,Refresh track list,刷新曲目列表
+Telephone/MapLegend_ObjectDescription_Furniture,"One of Old Town's first modern buildings. Apparently, on an industrial scale, the city needs furniture as much as timber, so the factory trades various goods on the side.",老城最早的现代建筑之一。看来论工业产能，这座城市对家具的需求不亚于木材，于是工厂顺带也做起了各种货品的买卖。
+Telephone/Radio_OnlineRadio,Online radio,网络电台
+Telephone/Violations_PayFines,Pay,支付
+Telephone/Delivery_PayDebt,Pay debt,偿还欠款
+Telephone/MapLegend_ObjectDescription_Sawmill,"Your uncle's primary business, and now yours as well – the sawmill. It provides Porto Valanta with fresh timber. ",你叔叔的主业，如今也成了你的——锯木厂。它为瓦兰塔港源源不断地供应新鲜木材。
+Telephone/Delivery_CancelAllOrders,Cancel all orders,取消所有订单
+Telephone/Delivery_CancelOrder,Cancel order,取消订单
+Telephone/MapLegend_ObjectDescription_BazarB,"The first part of the “Pearl of Porto Valanta“; before the industrial revolution, it was a hub for ship supplies. ",“瓦兰塔港之珠”的第一站；工业革命以前，这里曾是船舶补给的集散地。
+Telephone/Messanger_ContactWriting,Typing,正在输入
+Telephone/Weather_ApplicationName,Weather,天气
+Telephone/Weather_NotAvailable,The weather is currently unavailable,暂时无法获取天气信息
+Telephone/Delivery_OfferList,Offers,优惠
+Telephone/MapLegend_ObjectDescription_CarLook,"The workshop of an anonymous artist who prefers to go by “Color12“. As a creator, he might not be the most brilliant, but as a craftsman, you'll hardly find anyone better in the city. ",一位匿名艺术家的车间，他喜欢自称「Color12」。论创意他算不上顶尖，但论手艺，全城几乎找不出第二个比他更好的人。
+Telephone/MapLegend_ObjectDescription_Taxi,The enterprise owned by an old friend of your Uncle. You can leave your cars in the parking lot here.,你叔叔的一位老朋友经营的店。你可以把车停在这里的停车场。
+Telephone/Profile_ApplicationName,Profile,个人资料
+Telephone/Radio_ApplicationName,Radio,收音机
+Telephone/Radio_Radio,Radio,收音机
+Telephone/Radio_RadioPortoValanto,Porto-Valanta Radio,瓦兰塔港广播电台
+Telephone/Evacuation_ArrivalPlace_RepairStation,Service station,维修站
+Telephone/MapLegend_ObjectDescription_RepairStation,The service station offers vehicle repair and maintenance services.,维修站提供车辆维修和保养服务。
+Telephone/Messages_ApplicationName,Messages,消息
+Telephone/Diary_NoAvailableTasks,No tasks listed,暂无任务
+Telephone/Radio_StationsPath,The station list is empty. You can add your stations to the file at: {path},电台列表为空。你可以把电台添加到这个文件里：{path}
+Telephone/Radio_AudioFilesPath,The track list is empty. You can add your music to the file at: {path},曲目列表为空。你可以把音乐添加到这个文件里：{path}
+Telephone/Taxi_ApplicationName,Taxi,出租车
+Telephone/Radio_CurrentStation,Current station: {Station name},当前电台：{Station name}
+Telephone/Diary_Current,Current,当前
+Telephone/Radio_CurrentTrack,Current track: {Track name},当前曲目：{Track name}
+Telephone/Delivery_Debt,You have an outstanding debt of: ,你有一笔未还清的欠款：
+Telephone/Messanger_Contacts_Sheriff,Sheriff,警长
+Telephone/Violations_ApplicationName,Fines,罚单
+Telephone/Violations_Header,Fines,罚单
+Telephone/Evacuation_Header,Tow Truck,拖车
+Telephone/Evacuation_Evacuate,Towing,拖车
+Telephone/MapLegend_ObjectDescription_Garage,This is your home – a place to rest and attend to other household matters.,这是你的家——一个休息、料理日常杂事的地方。
+UI/UI_Percent,,%
+UI/UI_Ellipsis,,...
+UI/UI_PerLitre,/ liter,/ 升
+UI/UI_PerDay,/ day,/ 天
+UI/GasStation_OneLitre,1L =,1升=
+UI/UI_Vehicle_EnableABS,,ABS
+UI/MainMenu_Auto,,自动
+UI/MainMenu_Autors,,Autors
+UI/Bar_Header,,酒吧
+UI/Exercise_Execution_Start,,练习开始前：
+UI/Vehicle_DisplayText_Browse,,浏览
+UI/CarPaint_Name,,Car Look
+UI/CarWash_Name,,Cleany
+UI/Vehicle_CurrentTrack,,CurrentTrack
+UI/Vehicle_AutoGear_D,,D
+UI/MainMenuAliasingMethod_DLAA,,DLAA
+UI/UI_Vehicle_EnableTCS,,ESP
+UI/RepairStation_Name,,Fast Drive
+UI/UI_Vehicle_H-Pattern_Type,H-Shifter,H 挡变速杆
+UI/UI_HUD,,HUD
+UI/Vehicle_Elantra_WelcomeText,,Hangug Eclauto
+UI/Vehicle_FullName_HangugEclauto,,Hangug Eclauto
+UI/Vehicle_DisplayText_Info,,信息
+UI/Vehicle_DisplayText_Mix,,混合
+UI/Vehicle_AutoGear_N,,N
+UI/Vehicle_AutoGear_P,,P
+UI/GasStation_Name,,Pure Petrol
+UI/Vehicle_AutoGear_R,,R
+UI/Vehicle_DisplayText_Repeat,,重复
+UI/Vehicle_DisplayText_Scan,,扫描
+UI/Vehicle_DisplayText_Jackie,,TP:-JACKIE-
+UI/Vehicle_DisplayText_Title,,标题
+UI/BarToucher_Title,,Toucher
+UI/Vehicle_FullName_UlgaresFolk,,Ulgares Folk
+UI/Vehicle_FullName_UlgaresGroberolf,,Ulgares Groberolf
+UI/Vehicle_Groberolf_WelcomeText,,Ulgares Groberolf
+UI/UI_FinishedMission,[Mission completed],[任务完成]
+UI/ResourseInteraction_InteractionDescription,[Enter the Loading/Unloading zone to interact with cargo transport],[进入装卸区即可操作货运]
+UI/PoliceStation_CantStartExercise,[Cannot start task. Finish the mission first.],[无法开始科目。请先完成当前任务。]
+UI/MissionFinishWidget_WithoutMistakes,"[Congratulations, you completed it without errors!]",[恭喜，你零失误完成了！]
+UI/GasStation_Refuel,[Hold] Refuel,[长按] 加油
+UI/UI_GeneralCounter,,{CurrentCount}/{TargetCount}
+UI/GasStation_StatusRefueling,,{CurrentLitre}/{PlaceTank}
+UI/FinishWidget_MistakesCount,,{CurrentStart}/{MaxStart}
+UI/Time_HoursVerb,"{Hours} {Hours}|plural(one=hour,other=hours)","{Hours}{Hours}|plural(one=小时,other=小时)"
+UI/UI_MoneyFormat,,{Money}
+UI/UI_IncomeValue,,{Value}
+UI/Time_DaysAgo,{n} days ago,{n}天前
+UI/UI_Celsius,,°C
+UI/UI_Vehicle_HazardLight,Hazard lights,双闪
+UI/FinishWidget_Crush,Accident,事故
+UI/Autodrome_Title,Driving circuit,驾驶训练场
+UI/Autodrom_Exercises,Driving circuit exercises,驾驶训练场科目
+UI/MainMenu_Settings_Transmission_Auto,Automatic,自动
+UI/MainMenuAliasingMethod_Auto,Automatic,自动
+UI/Encyclopedia_Button_Car,Vehicles,车辆
+UI/UI_Vehicles,Vehicles,车辆
+UI/Inventory_Player,Car,车辆
+UI/Vehicle,Car,车辆
+UI/CarWash_Service,Car Wash,洗车
+UI/Settings_AutoDetection,Auto detect,自动检测
+UI/UI_Vehicle_TurnLight_AutoShutdown,Turn signal auto-cancel,转向灯自动回位
+UI/MainMenu_SettingsAutors,Credits,制作人员
+UI/UI_AutoSave,Autosave,自动存档
+UI/UI_Active,Active,启用
+UI/UI_Input_ForceFeedback_Native,Hardware,硬件
+UI/UI_DeviceSettings,Hardware limits of the device,设备硬件上限
+UI/Atelier_Title,Atelier,工坊
+UI/MainMenu_SettingsAudio,Audio,音频
+UI/CarTrunk,Trunk,后备箱
+UI/Vehicle_CarTrunk,Trunk,后备箱
+UI/MainMenu_BasicGrafficSettings,Basic settings,基本设置
+UI/CarPaint_BaseLayer,Base layer,底漆层
+UI/GasStation_FuelTankFull,Tank is full,油箱已加满
+UI/MainMenuAliasingMethod_Balanced,Balance,均衡
+UI/UI_Balance,Balance,均衡
+UI/BarPoseidon_Title,“Poseidon“ Bar,“波塞冬”酒吧
+UI/Vehicle_Benzine,Gasoline,汽油
+UI/MainMenu_settingDrawDistance_Low,Near,近
+UI/CarWash_BoxTitle,Garage parking,车库停车位
+UI/Time_MoreThanAWeekAgo,More than a week ago,一周前以上
+UI/Shipping_ConstructionBonuses,Construction bonuses,建造奖励
+UI/CCD2_LoadingScreen_8,Be careful when transporting oversized cargo! Monitor the cargo securing in the vehicle; don't let it fall.,运输超大货物时务必小心！注意车上货物是否固定牢靠，别让它掉下来。
+UI/Shipping_ItemName_Paper,Paper,纸张
+UI/UI_QuickLoad,Quick load,快速读取
+UI/UI_QuickSave,Quick save,快速存档
+UI/UI_ToMainMenu,Main menu,主菜单
+UI/CCD2_LoadingScreen_3,Speed cameras are installed throughout the city. Observe speed limits as indicated by road signs to avoid fines and accidents,全城都装有测速摄像头。按路牌标示的限速行驶，避免罚款和事故
+UI/UI_UnavailableSaveGame_General,"Currently, saving is not available.",当前无法存档。
+UI/ControlSystem_Description_Timer,"Every exercise features a timer that starts as soon as the exercise begins.
+If time runs out, you lose one star, but the exercise will continue.","每个科目都有计时器，科目一开始就计时。
+时间用尽会扣掉一颗星，但科目仍会继续。"
+UI/UI_InCar,In the car,在车内
+UI/CCD2_LoadingScreen_5,In crowded recreational areas – be prepared to stop at any moment.,在人多的休闲区，随时做好停车准备。
+UI/InteractiveObject_Locked,Interaction is currently impossible,当前无法互动
+UI/ControlSystem_Description_Stars_2,"You start each exercise with 3 stars, but they are deducted for mistakes or when time runs out.",每个科目开始时有 3 颗星，出错或超时都会扣星。
+UI/MainMenu_Windowed,Windowed,窗口模式
+UI/MainMenu_WindowedFull,Borderless fullscreen,无边框全屏
+UI/RepairStation_ExitEarlyAccess,"In early access, car repair is unavailable.",抢先体验阶段暂不支持车辆维修。
+UI/RepairStation_RepairEarlyAccess,"In Early Access, car repair is unavailable. Click ""Repair All"" to progress further in the story.",抢先体验阶段暂不支持车辆维修。点击“全部修复”继续推进剧情。
+UI/CarPaint_NotEnoughMoneyAmount,You are missing: ,你还差：
+UI/UI_Navigation_ArrowUp,Up,向上
+UI/UI_Return,Return,返回
+UI/Garage_Leave,Return to vehicle,返回车辆
+UI/PauseMenu_ReturnToMenu,Return to Menu,返回菜单
+UI/PoliceStation_ReturnToPoliceStation,Return to station,返回警局
+UI/UI_ReturnToSelection,Return to selection,返回选择
+UI/UI_ResumeGame,Return to game,返回游戏
+UI/MainMenu_SettingsVsync,V-Sync,垂直同步
+UI/Shipping_UnitWeight,Unit weight,单位重量
+UI/BazarClothing_Title,Clothing Market,服装市场
+UI/InteractiveObject_DrunkDenied,Interaction while intoxicated is impossible,醉酒时无法互动
+UI/InteractiveObject_TelephoneDenied,Interaction is impossible while you are using the phone,使用手机时无法互动
+UI/UI_CarInteract,Vehicle interaction,车辆交互
+UI/UI_UIInteract,Interface interaction,界面操作
+UI/UI_Vehicle_LookAtLeft,Look left,向左看
+UI/UI_Vehicle_LookAtRight,Look right,向右看
+UI/MainMenu_Settings_On,On,开
+UI/UI_RadioPlayToggleBind,Enable/Disable Radio,开启/关闭收音机
+UI/UI_Navigation_ArrowLeft,Left,左
+UI/UI_Input_ForceFeedback_SpeedInfluence,Speed influence,速度影响
+UI/UI_Navigation_ArrowDown,Down,下
+UI/MainMenu_WarningEpilepsy_Title,Warning: Risk of epileptic seizures.,警告：可能诱发癫痫。
+UI/UI_InGameInteract,In-game interaction,游戏内交互
+UI/UI_UnAvailableSaveGame,You cannot create a save during a mission. The game saves automatically.,任务进行中无法手动存档，游戏会自动保存。
+UI/MissionFinishWidget_DrunkDriving,Driving under the influence,酒后驾驶
+UI/Fines_Message_2,"Use the ""Fines” App or visit the police station to make a payment and get the necessary information.",用「罚单」App 或前往警察局缴费，并了解相关信息。
+UI/UI_Navigation_ArrowRight,Right,右
+UI/UI_Time,Time,时间
+UI/Vehicle_Timer,Time,时间
+UI/Delivery_TimeViolation,Time for order No. {DeliveryName} has expired. Debt - {DeliveryDebt},订单 {DeliveryName} 已超时，欠款 {DeliveryDebt}
+UI/UI_Garage_TimeWakeUp,Wake-up time,起床时间
+UI/Exercise_Time,Exercise time,科目用时
+UI/UI_All,All,全部
+UI/ControlSystem_Description,All exercises are monitored by the control system. It tracks the completion time and any mistakes made.,所有科目都由监控系统记录，包括完成用时和出现的失误。
+UI/UI_Total,Total,合计
+UI/CarWash_ThankYouForChoosingUs,Have a great day! Thanks for choosing us!,祝你一天愉快，感谢惠顾！
+UI/CarWash_MessageIncorrentPosition,Face the brushes,正对刷子
+UI/Time_Yesterday,Yesterday,昨天
+UI/FinishWidget_DrunkDriving_PlayerHaveLicense,"You have driven under the influence – this is a gross violation of traffic rules.
+Never do this in real life! It can ruin your life and the lives of others.
+You have been fined in Porto Valanta, and your work license is revoked.
+Retake the driving test to regain the trust of the city's residents.","你酒后驾车——这是严重的交通违规。
+现实中千万别这么做！它会毁掉你和他人的人生。
+你已在瓦兰塔港被罚款，货运执照也被吊销。
+重新参加驾驶考试，重新赢得本市居民的信任。"
+UI/FinishWidget_DrunkDriving_PlayerDontHaveLicense,"You have driven under the influence – this is a gross violation of traffic rules.
+Never do this in real life! It can ruin your life and the lives of others.
+You have been fined in Porto Valanta. Change your driving style to regain the trust of the city's residents.","你酒后驾车——这是严重的交通违规。
+现实中千万别这么做！它会毁掉你和他人的人生。
+你已在瓦兰塔港被罚款。改正你的驾驶方式，重新赢得本市居民的信任。"
+UI/FinishWIdget_PedestrianHit_PlayerDontHaveLicense,"You have committed a gross violation — you hit a pedestrian. 
+Never do this in real life! It can ruin your life and the lives of others. 
+You have been fined in Porto Valanta. Change your driving style to regain the trust of the city's residents.","你犯了严重违规——撞到了行人。 
+现实中千万别这么做！它会毁掉你和他人的人生。 
+你已在瓦兰塔港被罚款。改正你的驾驶方式，重新赢得本市居民的信任。"
+UI/MissionPunishment_PedestrianHit_Description,You have committed a gross violation — you hit a pedestrian. Never do this in real life! It can ruin your life and the lives of others. You have been fined in Porto Valanta. Change your driving style to regain the trust of the city's residents.,你犯了严重违规——撞到了行人。现实中千万别这么做！它会毁掉你和他人的人生。你已在瓦兰塔港被罚款。改正你的驾驶方式，重新赢得本市居民的信任。
+UI/FinishWIdget_PedestrianHit_PlayerHaveLicense,"You have committed a gross violation of traffic rules — you hit a pedestrian.
+Never do this in real life! It can ruin your life and the lives of others.
+You have been fined in Porto Valanta, and your work license is revoked.
+Retake the driving test to regain the trust of the city's residents.","你严重违反了交通规则——撞到了行人。
+现实中千万别这么做！它会毁掉你和他人的人生。
+你已在瓦兰塔港被罚款，货运执照也被吊销。
+重新参加驾驶考试，重新赢得本市居民的信任。"
+UI/Encyclopedia_NotKnownSection,You haven't unlocked the training section yet,你还没有解锁训练板块
+UI/PoliceStation_LicensesHeader,You can obtain a license after successfully passing the driving test.,通过驾驶考试后即可取得驾照。
+UI/UI_YouAbortedMission,You have canceled the mission,你已取消任务
+UI/MissionFinishWidget_Rewards,You received:,你获得了：
+UI/Bar_InfoTaxi,You are drunk — please take a taxi home. Your vehicle will be sent to the garage by morning,你喝醉了——请打车回家。你的车明早会送回车库。
+UI/MissionStart_AnotherMissionActive,You are too busy to start this mission,你手头太忙，无法开始这个任务
+UI/FinishWidget_SleepDriving_PlayerDontHaveLicense,"You fell asleep at the wheel and put the city's residents at risk!
+Never do this in real life! It can ruin your life and the lives of others.
+In Porto Valanta, you are being towed home and you have been fined to cover the tow truck services.
+Change your driving style to regain the trust of the city's residents.","你开车睡着了，把本市居民置于危险之中！
+现实中千万别这么做！它会毁掉你和他人的人生。
+在瓦兰塔港，你被拖车送回了家，还需支付拖车费用的罚款。
+改正你的驾驶方式，重新赢得本市居民的信任。"
+UI/BuyCar_SelectCar,Select vehicle,选择车辆
+UI/BuyCar_SelectGarageDescription,Choose a garage,选择车库
+UI/PoliceStation_InteractionDescription,"Select a section using the buttons at the bottom right:
+-You can complete driving circuit exercises
+-Test your skills in challenges
+-Pay fines
+-View your driver's licenses","用右下角的按钮选择对应板块：
+-完成驾驶训练场科目
+-在挑战中检验你的技术
+-缴纳罚款
+-查看你的驾照"
+UI/UI_Journal_Hint,"Select a mission from the list to display its description, view it on the map, and add it to tracked missions.",从列表中选择一个任务，即可查看任务说明、在地图上定位，并加入追踪任务。
+UI/Autodrom_PleaseSelectExercise,Select an exercise from the list to view statistics,从列表中选择一个科目以查看数据
+UI/Garage_ChangeCar,Vehicle selection,选择车辆
+UI/Garage_Storage_UnloadAll,Unload all,全部卸下
+UI/Vehicle_Departure,Exit,下车
+UI/MainMenu_Settings_Off,Off,关
+UI/Vehicle_ServiceOff,Off,关
+UI/Tasks_CheckingCar_LowBeam,Turn off low beam headlights {InputAction::IA_LowBeam},关闭近光灯 {InputAction::IA_LowBeam}
+UI/Vehicle_Execution_TurnOffLights,Turn off headlights,关闭大灯
+UI/Bar_InfoDrink,Drinking will cause intoxication,饮酒会导致醉酒
+UI/Bar_Drink,Drink,喝
+UI/CarWash_ButtonCoffe,Drink coffee,喝咖啡
+UI/MissionFinishWidget_Passed,Completed,已完成
+UI/UI_ExercisesCompleted,Exercises completed,已完成的科目
+UI/UI_Input_ForceFeedback_HighEngineRPM,High engine RPM,发动机高转速
+UI/MainMenuAliasingMethod_High,High,高
+UI/MainMenu_Settings_Hight,High,高
+UI/MainMenu_Exit,Exit,退出
+UI/UI_Vehicle_LowBeam,Parking lights/Low beams,示廓灯/近光灯
+UI/UI_Vehicle_Accelerator,Throttle,油门
+UI/UI_Settings_Display_Gamma,Gamma,伽马
+UI/Garage_Title,Garage,车库
+UI/UI_Garages,Garages,车库
+UI/GarageCooperative_Title,Garage Cooperative,车库合作社
+UI/Gamepad,Gamepad,游戏手柄
+UI/MainMenu_SettingGenerationTraffic,Traffic generation,交通生成
+UI/MainMenu_SettingsGraphics,Graphics,画面
+UI/MainMenu_UIVolume,UI volume,界面音量
+UI/MainMenu_EngineVolume,Engine volume,发动机音量
+UI/MainMenu_DialogueVolume,Dialogue volume,对话音量
+UI/MainMenu_MusicVolume,Music volume,音乐音量
+UI/MainMenu_LocationPointsSounds,Environmental objects volume,环境物体音量
+UI/MainMenu_AmbientSounds,Environment volume,环境音量
+UI/MainMenu_SuspentionsVolume,Suspension volume,悬挂音量
+UI/MainMenu_RadioVolume,Radio volume,收音机音量
+UI/MainMenu_TrafficSounds,Traffic volume,交通音量
+UI/MainMenu_TiresVolume,Tire volume,轮胎音量
+UI/MainMenu_HandlesVolume,Control elements volume,操控部件音量
+UI/MainMenu_EffectsVolume,Effects volume,音效音量
+UI/Vehicle_LoadCapacity,Payload capacity,载重量
+UI/CCD2_LoadingScreen_6,Even on empty but scenic stretches of road – stay focused.,哪怕是在空旷又风景宜人的路段，也要集中注意力。
+UI/MainMenu_settingDrawDistance_Hight,Far,远
+UI/UI_Vehicle_HighBeam,High beams,远光灯
+UI/MainMenu_SettingsDrawDistance,Draw distance,绘制距离
+UI/UI_Input_KeyBindConflict,This key is already assigned to an action: {ActionName},该按键已绑定到操作：{ActionName}
+UI/Delivery_MustToDeliverArrivalPoint,This cargo must be delivered to — {CorrectArrivalPoint},这批货物必须送到——{CorrectArrivalPoint}
+UI/RepairStation_DetailsOfEngine,Engine,发动机
+UI/Vehicle_Engine,Engine,发动机
+UI/UI_Navigation_Action,Action,操作
+UI/UI_Input_ActionNotFound,Action not found,未找到操作
+UI/MainMenu_DeleteProfileConfirmation,Are you sure you want to delete the profile? All saves linked to it will be permanently deleted.,确定要删除这个存档资料吗？与之关联的所有存档都将被永久删除。
+UI/UI_Input_ForceFeedback_Damping,Damping,阻尼
+UI/UI_Parts,Parts,部件
+UI/Vehicle_CarParts,Car parts,汽车部件
+UI/Garage_Bed_Name,Sofa,沙发
+UI/Fuel_Diesel,Diesel,柴油
+UI/Vehicle_Diesel,Diesel,柴油
+UI/InteractiveObject_PressKeyToInteract,Press {InputAction::IA_StartInteraction} to interact,按 {InputAction::IA_StartInteraction} 进行互动
+UI/PoliceStation_Interaction,"To enter the police station, park in the visitor parking lot.",想进警察局，请把车停在访客停车场。
+UI/GasStation_Description,"Drive up to a pump to refuel. The fuel filler is on the {TankPosition}, fuel type — {FuelType}",把车开到加油机旁加油。加油口在{TankPosition}，燃油类型——{FuelType}
+UI/GasStation_InstructionsRefueling,Hold the button to refuel,按住按钮加油
+UI/CarWash_BoxInfo,Drive up to bay 1 for washing.,把车开到 1 号工位清洗。
+UI/Shipping_Description,"To start trading, drive into the loading/unloading zone",把车驶入装卸区即可开始交易
+UI/Garage_Interaction,Drive up to a free spot to park,把车停进一个空车位
+UI/CarPaint_EnterHint,"To paint, drive into the bay and stop in the center.",喷漆时，把车驶入工位并停在正中央。
+UI/RepairStation_LeaveZoneBox,Return to the lift for repairs.,回到举升台进行维修。
+UI/RepairStation_Description,"For repairs, drive into the bay and stop on the lift.",维修时，把车驶入工位并停在举升台上。
+UI/Repairstation_Advise,Select vehicle components to repair specific parts. Or fix all issues by pressing a single button.,选中车辆部件可单独维修，也可以一键修好所有问题。
+UI/PoliceStation_DaysBeforeOverdue,Days until fine deduction from income begins: {Days},距离开始从收入中扣除罚款还有：{Days} 天
+UI/MainMenu_CreateNewProfile,Add new profile,新建档案
+UI/Autodrome_Decription_1,"Welcome to the driving circuit.
+Here you can master driving skills and improve your vehicle handling","欢迎来到驾驶训练场。
+在这里你可以练好驾驶技术，提升对车辆的操控。"
+UI/MissionWidget_AdditionalTasks,Additional tasks,附加任务
+UI/Exercise_Mistakes,Mistakes made,失误次数
+UI/Shipping_ItemName_Boards,Planks,木板
+UI/MissionFinishWidget_PositiveResult,Available,可用
+UI/UI_Available,Available,可用
+UI/BuyCar_AvailableCars,Available vehicles,可选车辆
+UI/UI_AvailableResources,Available resources,可用资源
+UI/Shipping_ItemName_Food,Food,食品
+UI/CCD2_LoadingScreen_4,"If you see a yellow diamond sign, it means you're on a priority road, and others must yield to you!",看到黄色菱形标志，说明你正行驶在优先道路上，其他车辆必须给你让行！
+UI/Exercise_Rating,Exercise completed. Your rating:,科目完成。你的评级：
+UI/Exercise_Start_Description_1,"To begin the tracked exercise, drive up to the starting line.",把车开到起始线，即可开始计分科目。
+UI/ControlSystem_Description_4,"If no mistakes are made, you will receive a maximum rating.",全程零失误即可拿到最高评级。
+UI/PoliceStation_NonLineLicense,Wait for the opportunity to get a new license,等待重新获得驾照的机会
+UI/BuyCar_Description_1,Would you like to switch to a new car or park it?,要换一辆新车，还是把它停好？
+UI/UI_Input_ForceFeedback_SpringCoeff,Spring stiffness,弹簧刚度
+UI/UI_Input_ForceFeedback_MaxDamperCoeff,Damper stiffness,阻尼刚度
+UI/UI_Input_ForceFeedback_MaxSpringCoeff,Spring stiffness,弹簧刚度
+UI/UI_Input_ForceFeedback_FrictionCoeff,Friction stiffness,摩擦刚度
+UI/Delivery_ItemMustTakenForDelivery,Pick up for order No. {DeliveryOrder} ,提取 {DeliveryOrder} 号订单的货物
+UI/Exercise_Finished,Completed,已完成
+UI/SaveGame_Finish,Completed,已完成
+UI/Shipping_CompletingStage,Complete stage,完成阶段
+UI/Fines_Message_1,"Tomorrow, an amount equal to {Amount} will be deducted to pay for {n} overdue fines.",明天将扣除 {Amount}，用于支付 {n} 笔逾期罚款。
+UI/Tasks_CheckingCar_Ignition,Turn off engine {InputAction::IA_Ignition},关闭发动机 {InputAction::IA_Ignition}
+UI/Vehicle_Execution_TurnOffEngine,Turn off engine,关闭发动机
+UI/MainMenu_Load,Load,读取
+UI/MainMenu_LoadGame,Load game,读取存档
+UI/UI_LoadLastCheckpoint,Load checkpoint,读取存档点
+UI/UI_LoadLastSave,Load last save,读取上次存档
+UI/PauseMenu_LoadLastCheckpoint,Load checkpoint,读取存档点
+UI/MainMenu_Loading,Loading,加载中
+UI/UI_SaveAndLoadGame,Loading and Saving,存档与读取
+UI/UI_Loading,Loading...,加载中……
+UI/UI_Vehicle_RearFogLights,Rear fog lights,后雾灯
+UI/UI_Vehicle_BackWindshieldWiper,Rear wiper,后雨刮器
+UI/Vehicle_RearPartCargo,Rear interior,后排内饰
+UI/UI_Vehicle_Ignition,Ignition,点火
+UI/GasStation_ButtonTextRefuel,Hold to refuel,按住加油
+UI/UI_Close,Close,关闭
+UI/Garage_Storage_Close,Close warehouse,关闭仓库
+UI/PoliceStation_CloseLicenseList,Close license list,关闭执照列表
+UI/PoliceStation_CloseFines,Close fine list,关闭罚单列表
+UI/Vehicle_Range,Range,续航里程
+UI/GasStation_InstructionNotEqualTankPosition,Refueling impossible. The fuel filler is on the other side,无法加油，加油口在车的另一侧
+UI/GasStation_InstructionNotEqualFuelType,Refueling impossible. The pump provides a different fuel type,无法加油，这个油枪提供的燃油类型不对
+UI/GasStation_InstructionLongDistance,Refueling impossible. The pump is too far away,无法加油，离油枪太远了
+UI/GasStation_InstructionIncorrectEntranceDirection,Refueling impossible. Improper vehicle positioning,无法加油，车没停好
+UI/GasStation_RefuelStopping,Refueling stopped,已停止加油
+UI/UI_Input_ForceFeedback_Spring_MinForceFadeZone,Center fade,中心衰减
+UI/MainMenu_EnvironmentsSounds,Ambient sounds,环境音
+UI/ControlSystem_Description_Stars_1,Stars serve as a rating system that accounts for all your mistakes.,星级是一套评分系统，会记下你所有的失误。
+UI/Autodrome_Decription_2,Here you can master driving skills and improve your vehicle handling.,在这里你可以练好驾驶技术，提升对车辆的操控。
+UI/MainMenu_SettingsGame,Game,游戏
+UI/UI_GameSaved,Game saved,游戏已保存
+UI/Aytodrom_BestCompleted,Perfect execution,完美完成
+UI/RepairStation_WorkInProgress,Repairs in progress,正在维修
+UI/Shipping_ItemName_Wood,Wood products,木制品
+UI/Shipping_ItemName_Tools,Tools,工具
+UI/Garage_Car_Info,Info,信息
+UI/Encyclopedia_Button_History,History,历史
+UI/UI_Settings_Display_Calibration,Screen calibration,屏幕校准
+UI/UI_Vehicle_MoveCameraY,Camera up/down,镜头上下移动
+UI/UI_Vehicle_MoveCameraX,Camera left/right,镜头左右移动
+UI/Shipping_ItemName_Stationery,Stationery,文具
+UI/MainMenuAliasingMethod_Quality,Quality,画质
+UI/MainMenu_VisualEffectQuality,Visual effects quality,视觉特效质量
+UI/MainMenu_GlobalIlluminationQuality,Global illumination quality,全局光照质量
+UI/MainMenu_ShadingQuality,Ambient occlusion quality,环境光遮蔽质量
+UI/MainMenu_MirrorsQuality,Mirror quality,后视镜质量
+UI/MainMenu_ReflectionQuality,Reflection quality,反射质量
+UI/MainMenu_SettingsPostProcess,Post-processing quality,后期处理质量
+UI/MainMenu_FoliageQuality,Vegetation quality,植被质量
+UI/MainMenu_AntiAliasingQuality,Anti-aliasing quality,抗锯齿质量
+UI/MainMenu_TextureQuality,Texture quality,纹理质量
+UI/MainMenu_ShadowQuality,Shadow quality,阴影质量
+UI/MainMenuAliasingMethod_Cinematic,Cinematic,电影级
+UI/MainMenu_Settings_Cinema,Cinematic,电影级
+UI/Shipping_ItemName_Brick,Bricks,砖块
+UI/Keyboard,Keyboard,键盘
+UI/UI_LockedBindInfo,Key “{Key}” is reserved for “{Action}”,“{Key}”键已被“{Action}”占用
+UI/UI_Input_KeyNotBound,Key not assigned,未绑定按键
+UI/UI_Vehicle_Horn,Horn,喇叭
+UI/BookStore_Title,Bookstore,书店
+UI/UI_Input_ForceFeedback_ConstForce_FadeTo,Fade end,衰减终点
+UI/UI_Settings_Display_Contrast,Contrast,对比度
+UI/SaveGame_Checkpoint,Checkpoint,存档点
+UI/Garage_VehicleSlot_Transmission,Gearbox,变速箱
+UI/MainMenu_Settings_Transmission,Gearbox,变速箱
+UI/MainMenu_Settings_Transmission_Info,Transmission will be changed upon the next save load,变速箱设置将在下次读取存档时生效
+UI/Shipping_ItemName_Paints,Paint,喷漆
+UI/UI_Input_ForceFeedback_MaxForce,Torque,扭矩
+UI/RepairStation_DetailsOFCarcase,Body,车身
+UI/Vehicle_Body,Body,车身
+UI/BuyCar_BuyCar,Buy vehicle,购买车辆
+UI/BuyCar_BuyAndStay,Buy and stay,购买并保留当前车辆
+UI/BuyCar_BuyAndPosses,Buy and switch,购买并切换
+UI/UI_Vehicle_LeftTurnLight,Left turn signal,左转向灯
+UI/Vehicle_TypeBody_MotorCar,Passenger car,乘用车
+UI/Sawmill_Name,Sawmill,锯木厂
+UI/PoliceStation_ButtonCategories_License,Licenses,执照
+UI/PoliceStation_LicensesReceived,Licenses obtained,已获得的执照
+UI/License_Shipping,Cargo transport license,货运执照
+UI/Exam_Descrption,"The license grants access to transporting all types of cargo, constructing city objects, and accepting delivery orders.",持有此执照即可运输各类货物、建造城市设施并接取配送订单。
+UI/License_Revocation,Revocation of the cargo transport license,吊销货运执照
+UI/MainMenu_Localization,Localization,本地化
+UI/PoliceStation_BestResult,Best result:,最好成绩：
+UI/UI_Vehicle_Shift-1st,Manual. Reverse gear,手动挡。倒挡
+UI/UI_Vehicle_Shift0st,Manual. Neutral gear,手动挡。空挡
+UI/UI_Vehicle_Shift1st,Manual. Gear 1,手动挡。1 挡
+UI/UI_Vehicle_Shift2st,Manual. Gear 2,手动挡。2 挡
+UI/UI_Vehicle_Shift3st,Manual. Gear 3,手动挡。3 挡
+UI/UI_Vehicle_Shift4st,Manual. Gear 4,手动挡。4 挡
+UI/UI_Vehicle_Shift5st,Manual. Gear 5,手动挡。5 挡
+UI/UI_Vehicle_Shift6st,Manual. Gear 6,手动挡。6 挡
+UI/UI_Vehicle_Clutch,Manual. Clutch,手动挡。离合器
+UI/MaxDamperCoeff,Max damper stiffness,最大阻尼刚度
+UI/Garage_VehicleSlot_MaxSpeed,Max speed,最高速度
+UI/MainMenu_settingDrawDistance_Max,Maximum,最高
+UI/UI_Maximum,Maximum,最高
+UI/CCD2_LoadingScreen_2,Crowds of people often cross the road chaotically – stay alert!,行人常常乱穿马路，注意观察！
+UI/UI_ScaleUI,UI Scale,界面缩放
+UI/UI_Vehicle_ZoomCameraUp,Camera zoom +,镜头拉近 +
+UI/UI_Vehicle_ZoomCameraDown,Camera zoom -,镜头拉远 -
+UI/MainMenu_SettingsResolutionScale,Resolution scale,分辨率缩放
+UI/FurnitureFactory_Title,Furniture Factory,家具厂
+UI/UI_Escape,Menu/Back,菜单/返回
+UI/CarPaint_Metallized,Metallic,金属漆
+UI/MainMenu_AntiAliasingMethod,Anti-aliasing method,抗锯齿方式
+UI/MainMenu_Settings_Transmission_Manual,Manual,手动
+UI/UI_Minimum,Minimum,最低
+UI/CarPaint_ChooseColorInfo,"You can pick a color in the <StyleActionAliases>Color Picker</> tab.
+Or choose a preset color in the <StyleActionAliases>Presets</> tab.","在 <StyleActionAliases>调色板</> 标签页里自选颜色。
+也可以在 <StyleActionAliases>预设</> 标签页里挑选预设配色。"
+UI/Garage_Karcher,Car wash,洗车
+UI/CarWash_ForceEnded,Wash incomplete. Return to the bay for washing.,还没洗完。请回到工位继续清洗。
+UI/CarWash_PaymentFailed,Wash not paid,洗车费未支付
+UI/PoliceStation_DeprivationLicense,"Your driver's license has been revoked for a serious violation.
+You cannot pay fines or interact with objects without a license.
+Retake the test and pay the fine.","你因严重违规被吊销了驾照。
+没有驾照，你无法缴纳罚款，也无法与各类设施互动。
+请重新考试并缴清罚款。"
+UI/ButcherShop_Title,Butcher Shop,肉铺
+UI/UI_Input_DeadZone,Deadzone,死区
+UI/UI_Units_Nm,N·m,牛·米
+UI/CCD2_LoadingScreen_1,"At the roundabout, immediately take the lane for your direction. When changing lanes, check your ""blind spots"" and maintain a safe distance from other drivers",进入环岛后，立即驶入你要去的方向所在车道。变道时注意查看“盲区”，并与其他车辆保持安全距离
+UI/UI_OnStorage,In stock,有货
+UI/Shipping_ResourceDescription,Hover over a resource for detailed information,把鼠标移到资源上可查看详情
+UI/UI_Navigator,Navigator,导航
+UI/UI_Reward,Reward,奖励
+UI/UI_RepeatedInteraction,Press <StyleActionAliases>[N]</> to re-interact,按<StyleActionAliases>[N]</>再次交互
+UI/CarChecker_EnterToMechanics,Press Enter to interact with mechanics,按 Enter 与维修师傅交流
+UI/MainMenu_ContinuePostLoading,Press any button to continue,按任意键继续
+UI/UI_Back,Back,返回
+UI/UI_Input_Bindings,Key bindings,按键设置
+UI/RepairStation_DetailName,Part name,零件名称
+UI/PoliceStation_NonLineChallanges,Find new challenges in the city,在城里寻找新的挑战
+UI/PoliceStation_NonLineExercises,Find new exercises in the city,在城里寻找新的科目
+UI/Shipping_ItemName_Drinks,Drinks,饮料
+UI/PoliceStation_PenaltyTime,Violation committed: {time},违规发生时间：{time}
+UI/UI_Violations,Violations,违规记录
+UI/MainMenu_Settings,Settings,设置
+UI/MainMenu_VehicleAudioSettings,Player vehicle volume settings,玩家车辆音量设置
+UI/MainMenu_ExitSettingsConfirmation,Settings not saved. Do you really want to exit settings?,设置尚未保存，确定要退出吗？
+UI/UI_Input_AxesSettings,Axis settings,轴设置
+UI/UI_Settings_SettingDevice,Device settings,设备设置
+UI/MainMenuAliasingMethod_NativeAA,Native anti-aliasing,原生抗锯齿
+UI/SaveGame_Start,Start,开始
+UI/UI_Input_ForceFeedback_ConstForce_FadeFrom,Fade start,淡入起点
+UI/PoliceStation_AppExercises_Button_Begin,Start,开始
+UI/UI_Start,Start,开始
+UI/UI_StartInteraction,Start interaction,开始交互
+UI/UI_RestartMission,Restart,重新开始
+UI/Autodrom_StartExercise,Start exercise,开始科目
+UI/PoliceStation_UnpaidFines,Unpaid fines,未缴罚款
+UI/Bar_InfoIllegalUseVehicle,Do not drive under the influence,请勿酒后驾驶
+UI/UI_NoMoney,Insufficient funds,资金不足
+UI/CarWash_NoMoneyForPay,Insufficient funds for payment,资金不足，无法支付
+UI/CarWash_NotEnoughMoney,Insufficient funds for payment,资金不足，无法支付
+UI/CarWash_NoMoneyForCoffe,Insufficient funds for payment ,资金不足，无法支付
+UI/CarPaint_NotEnoughMoney,Insufficient funds for payment.,资金不足，无法支付。
+UI/RepairStation_NotEnoughMoneyForSnack,Insufficient funds for a snack. ,钱不够，买不了零食。
+UI/NotEnoughMoney,Insufficient funds!,资金不足！
+UI/Delivery_WrongArrivingPoint,Incorrect delivery point,送货地点不对
+UI/UI_Input_NonLinearity,Non-linearity,非线性
+UI/MissionStart_PlayerDrunk,Cannot start task while intoxicated,酒后状态无法开始任务
+UI/MissionStart_DeliveryActive,Cannot start this mission while there are active delivery orders,还有未完成的送货订单，无法开始此任务
+UI/MissionStart_TaxiActive,Cannot start this mission while there are active taxi orders,还有未完成的出租车订单，无法开始此任务
+UI/PoliceStation_NonLineBails,No unpaid fines,没有未缴罚款
+UI/UI_Journal_NotReceivedRewards,Unclaimed rewards:,待领取的奖励：
+UI/UI_No,No,否
+UI/BuyCar_NoFreeParkingSlots,No parking spots,没有空闲车位
+UI/UI_Vehicle_HighBeamUnfixed,Flash high beams,闪烁远光灯
+UI/MainMenu_Settings_Game_Low,Low,低
+UI/UI_Input_ForceFeedback_LowEngineRPM,Low engine RPM,发动机转速过低
+UI/MainMenuAliasingMethod_Low,Low,低
+UI/MainMenu_Settings_Low,Low,低
+UI/MainMenu_NewGame,New game,新游戏
+UI/CCD2_LoadingScreen_7,Visibility is low at night. Don't forget to turn on your headlights,夜间视线不佳，别忘了打开车灯
+UI/Shipping_InfoStage,About stage,关于本段
+UI/Vehicle_Elantra_Status_OK,OK,正常
+UI/UI_Input_ForceFeedback,Force feedback,力反馈
+UI/UI_Input_ForceFeedback_NotSupported,Force feedback not supported,不支持力反馈
+UI/Vehicle_ServiceTitle,Service in,保养地点
+UI/Encyclopedia_Education,Training,训练
+UI/UI_Vehicle_EducationGame,Training,训练
+UI/UI_Input_ForceFeedback_Gain,Overall force,整体力度
+UI/MainMenu_SettingsGlobalGraphicsSettings,Overall graphics quality,整体画质
+UI/UI_GeneralSettings,General Settings,常规设置
+UI/MainMenu_CommonAudioSettings,General volume settings,常规音量设置
+UI/UI_TotalMileage,Total mileage,总里程
+UI/MainMenu_MasterVolume,Master volume,主音量
+UI/Shipping_ItemName_Cloth,Clothing,服装
+UI/UI_Ok,OK,确定
+UI/Shipping_ItemName_Sawdust,Sawdust,锯末
+UI/UI_PaymentPassed,Payment successful,付款成功
+UI/PoliceStation_PaymentMessage,Fine payment: {Fine},缴纳罚款：{Fine}
+UI/UI_Pay,Pay,支付
+UI/GasStation_PayFilledFuel,Pay for refueling,支付加油费
+UI/CarWash_InfoPayment,Pay for wash,支付洗车费
+UI/PoliceStation_PayAllFines,Pay fines,缴纳罚款
+UI/UI_StoppingZone,Stop in the <StyleBacklight>Parking</> zone,停进<StyleBacklight>停车</>区
+UI/Tasks_CheckingCar_Stop,Stop the car,停车
+UI/CarWash_MessageStop,Stop,停车
+UI/Autodrome_ReadyInteractive,Stop in the parking zone of the driving circuit,停进驾驶训练场的停车区
+UI/UI_Input_AcceleratorAxis,Throttle axis,油门轴
+UI/UI_Input_SteeringAxis,Steering axis,转向轴
+UI/UI_Input_ClutchAxis,Clutch axis,离合器轴
+UI/UI_Input_BrakeAxis,Brake axis,刹车轴
+UI/Delivery_FormatArrivalPoint,Deliver resources to {ArrivalPoint},把货物送到{ArrivalPoint}
+UI/Bed_Sleep,Rest {Time},休息 {Time}
+UI/Garage_Rest,Rest,休息
+UI/UI_Settings_Display_Calibrate,Calibrate,校准
+UI/Garage_OpenStorage,Open warehouse,打开仓库
+UI/Delivery_FormatPoints,"From: {DepatcherPoint}
+To: {ArrivalPoint}","发货地：{DepatcherPoint}
+目的地：{ArrivalPoint}"
+UI/UI_MissionAborted,Canceled,已取消
+UI/UI_Cancel,Cancel,取消
+UI/UI_AbortMission,Cancel mission,取消任务
+UI/UI_LoadPreStart,Abort mission,中止任务
+UI/UI_MissionWidget_SwapFollow,Tracking,追踪
+UI/Tasks_CheckingCar_SafetyBelt,Unbuckle {InputAction::IA_SafetyBelt},解开安全带 {InputAction::IA_SafetyBelt}
+UI/Vehicle_Execution_SafetyBeltOff,Unbuckle,解开安全带
+UI/Shipping_NoLicense,Cargo transportation license is missing,缺少货运执照
+UI/MainMenu_settingDrawDistance_Epic,Very far,极远
+UI/Autodrome_ExerciseParallelParkingName,Parallel parking,侧方停车
+UI/Garage_ParkingTitle,Parking,停车位
+UI/ParkingSlot,Parking,停车位
+UI/UI_PassiveIncome,Passive income,被动收入
+UI/SaveGame_PreStart,Before start,开始前
+UI/Delivery_ItemsMustAddedForDelivery,Deliver for order No. {DeliveryOrder} ,交付订单 {DeliveryOrder}
+UI/UI_Vehicle_ShiftUp,Shift up,升挡
+UI/UI_Vehicle_ShiftDown,Shift down,降挡
+UI/UI_Vehicle_FrontFogLights,Front fog lights,前雾灯
+UI/UI_Vehicle_FrontWindshieldWiper,Front wipers,前雨刮器
+UI/Vehicle_FrontPartCargo,Front interior,前部内饰
+UI/UI_Resave,Rename,重命名
+UI/UI_NextTracked,Toggle tracked,切换追踪目标
+UI/CarPaint_Eat,Snack at the paint shop,在喷漆店吃点东西
+UI/Bar_InfoSnacking,Snacks will restore your energy,吃点零食能恢复体力
+UI/Bar_Snacking,Have a snack,吃点零食
+UI/Encyclopedia_Button_Characters,Characters,人物
+UI/MainMenu_Sandbox,Sandbox,沙盒
+UI/MainMenu_TrafficDensity,Traffic density,车流密度
+UI/MainMenu_PedestrianDensity,Pedestrian density,行人密度
+UI/UI_Default,Default,默认
+UI/UI_Vehicle_SteeringLeft,Steer left,向左转向
+UI/UI_TabLeft,Rotate Left/Zoom In,向左旋转 / 放大
+UI/UI_Vehicle_SteeringRight,Steer right,向右转向
+UI/UI_TabRight,Rotate Right/Zoom Out,向右旋转 / 缩小
+UI/UI_Vehicle_RotationCamera,Rotate camera,旋转镜头
+UI/Garage_OpenChallanges,Repeat challenges,重新挑战
+UI/UI_InDetail,Details,详情
+UI/UI_Confirm,Confirm,确认
+UI/Shipping_ConfirmTransaction,Confirm exchange,确认兑换
+UI/UI_Hint_CarSale,Drive up to the parking space,把车开到停车位
+UI/GasStation_InstructionChoose,Drive up to an appropriate pump,把车开到合适的加油泵旁
+UI/CarWash_MessageCurrentSize,Drive up to the brushes until the STOP signal,把车开到刷辊处，直到出现停止信号
+UI/CarWash_MessageWashStarted,Drive up to the brushes until the STOP signal,把车开到刷辊处，直到出现停止信号
+UI/CarWash_BoxParking_DangerRight,Drive further to the left.,再往左开一点。
+UI/CarWash_BoxParking_DangerLeft,Drive further to the right.,再往右开一点。
+UI/Vehicle_Trip,Trip,行程
+UI/RepairStation_SnackTime,Grab a snack,吃点零食
+UI/UI_EducationBind,Show tutorial,显示教程
+UI/UI_Info,Show tips,显示提示
+UI/UI_Vehicle_DrivingTips,View Controls,查看操作
+UI/Bar_Leave,Leave,离开
+UI/CarPaint_Header,Car painting,车辆喷漆
+UI/CarPaint_TransactionName,Car painting,车辆喷漆
+UI/CarPaint_Construction_Name,Paint Shop,喷漆店
+UI/BuyCar_Header,Car purchase,购车
+UI/CarPaint_Polyurethane,Polyurethane,聚氨酯漆
+UI/PoliceStation_Title,Police Station,警察局
+UI/MainMenu_Fullscreen,Fullscreen,全屏
+UI/UI_Journal_ReceivedRewards,Claimed rewards:,已领取奖励：
+UI/Recieve,Get,领取
+UI/MainMenu_Settings_Custom,Custom,自定义
+UI/ControlSystem_Description_6,Remember — the driving circuit is designed to hone your driving skills.,记住，驾驶训练场就是用来磨练你的驾驶技术的。
+UI/Garage_OpenKarcher,Wash car,洗车
+UI/Garage_Wash,Wash car,洗车
+UI/Bar_Parking,Visit the city's iconic spot for snacks and drinks,去这座城市的地标去处，来点小吃和饮品
+UI/MissionOffer_ViewMission,View mission,查看任务
+UI/UI_ShowinMap,View on Map,在地图上查看
+UI/PoliceStation_ShowLicenseList,View license list,查看执照列表
+UI/PoliceStation_ShowFines,View fines,查看罚单
+UI/Vehicle_Execution_HandBrake,Engage parking brake,拉起手刹
+UI/UI_Input_ForceFeedback_ConstForce,Constant force,恒定力
+UI/Vehicle_Consumers,Consumers,用电设备
+UI/RepairStation_RepairWholeCar,Repair all ,全部维修
+UI/RepairStation_RepairSelected,Repair selected ,维修所选
+UI/UI_Vehicle_RightTurnLight,Right turn signal,右转向灯
+UI/MainMenu_MaxCountProfiles,Maximum number of profiles exceeded,已超出配置文件数量上限
+UI/Shipping_EnterpriseStateWindowTitle,Enterprise,企业
+UI/UI_RadioPreviousBind,Previous Station/Track,上一个电台／曲目
+UI/UI_GoOpenWorld,Abort mission,中止任务
+UI/UI_Preset,Preset,预设
+UI/UI_Apply,Apply,应用
+UI/UI_ConfirmResolution,Apply resolution settings?,要应用分辨率设置吗？
+UI/UI_Accept,Accept,接受
+UI/UI_SomeCar,Parked car: {Car},停放的车辆：{Car}
+UI/MissionFinishWidget_NegativeResult,Failed,失败
+UI/Shipping_ConstructionProgress,Construction progress,施工进度
+UI/MainMenu_Continue,Continue,继续
+UI/BazarFood_Title,Grocery Market,食品市场
+UI/MainMenuAliasingMethod_Performance,Performance,性能
+UI/PoliceStation_AppExercises_Button_Rout,Set route,设置路线
+UI/MediaSlideWidget_SkipVideo,Skip: hold {InputAction::IA_UIEnter} ,跳过：按住 {InputAction::IA_UIEnter}
+UI/Delivery_ItemMessage,Destination — {ArrivalPoint},目的地 — {ArrivalPoint}
+UI/Vehicle_Ride,Path,路径
+UI/Vehicle_Radio,Radio,收音机
+UI/TurnCarForward,Straighten the car,把车摆正
+UI/UI_Expand,Expand,展开
+UI/MainMenu_Resolution,Resolution,分辨率
+UI/Vehicle_Economy,Consumption,油耗
+UI/Fuel_Consumption,Fuel consumption,油耗
+UI/MainMenu_AdvancedGraphicSettings,Advanced settings,高级设置
+UI/UI_AdvancedSettings,Advanced Settings,高级设置
+UI/MainMenu_TipDisplaySettingsWindow,Adjust the gamma and contrast until the gradient sections are clearly distinguishable,调整伽马和对比度，直到能清楚分辨出各个渐变色块
+UI/RepairStation_Diagnostics,Diagnostic results,诊断结果
+UI/UI_Vehicle_SafetyBelt,Seat belt,安全带
+UI/RepairStation_NoOneDetailBroken,No repairs needed. The car is in excellent condition! ,无需维修，这辆车车况极佳！
+UI/RepairStation_NotEnoughMoney,Repairs impossible. Insufficient funds for payment. ,无法维修，余额不足以支付费用。
+UI/RepairStation_PaymentFailed,Repairs impossible. Insufficient funds for payment. ,无法维修，余额不足以支付费用。
+UI/Shipping_ObjectRequestConstruction,Resource for object construction,建造该设施所需的资源
+UI/UI_Resources,Resources,资源
+UI/Shipping_InventoryRequestConstruction,Construction resources,建造资源
+UI/Joystick,Steering wheel,方向盘
+UI/UI_Vehicle_Steering,Steering,转向
+UI/MissionFinishWidget_PedestrianHitResult,Pedestrian hit,撞到行人
+UI/MissionPunishment_PedestrianHit,Pedestrian hit,撞到行人
+UI/UI_Revert,Reset,重置
+UI/UI_Vehicle_ResetCamera,Reset camera,重置视角
+UI/UI_Collapse,Collapse,收起
+UI/Garage_FreeVehicleSlot,Free parking spot,空闲车位
+UI/Parking_FreeSlots,Available spots: {Count},可用车位：{Count}
+UI/MainMenuAliasingMethod_AntiAliasing,Anti-aliasing,抗锯齿
+UI/CarWash_BoxParking_DangerExit,Reverse.,倒车。
+UI/UI_Input_ForceFeedback_DampingForce,Damper force,阻尼力
+UI/UI_Input_ForceFeedback_SpringForce,Spring force,弹簧力
+UI/UI_Input_ForceFeedback_FrictionForce,Friction force,摩擦力
+UI/UI_Input_ForceFeedback_MaxFrictionForce,Friction force,摩擦力
+UI/ControlSystem_Name,Control system,操控系统
+UI/PoliceStation_FineDiscount,Discount: -{Percents}%,折扣：-{Percents}%
+UI/Inventory_Warehouse,Warehouse,仓库
+UI/Warehouse_Title,Warehouse,仓库
+UI/UI_Input_ForceFeedback_MaxVelocity,Rotational velocity,旋转速度
+UI/Mission_Hidden,Hidden: {n},隐藏：{n}
+UI/UI_RadioNextBind,Next Station/Track,下一个电台/曲目
+UI/UI_Vehicle_SwitchCameraUp,Next camera,下一个视角
+UI/UI_Vehicle_SwitchCameraDown,Prev camera,上一个视角
+UI/MainMenu_ChangeProfile,Change profile,切换档案
+UI/MainMenu_LoadProfile,Change profile,切换档案
+UI/Shipping_ItemName_Resin,Resin,树脂
+UI/UI_PromptTitle,Tip,提示
+UI/MainMenu_Creators,Сreators,制作团队
+UI/UI_NewSave,Create new save,新建存档
+UI/UI_Vehicle_DriverSunVisor,Sun visor,遮阳板
+UI/MissionPunishment_SleepDriving,Sleeping at the wheel,开车睡着
+UI/UI_Input_ForceFeedback_DampingCoeff,Damper resistance,阻尼阻力
+UI/RepairStation_DetailState,Condition,状况
+UI/UI_Condition,Condition,状况
+UI/UI_Saving,Saving,保存中
+UI/UI_CantSave,Save unavailable,无法保存
+UI/UI_Save,Save,保存
+UI/Fines_WithdrawMessage,"Amount deducted: {Amount}, to pay for {n} overdue fines.",已扣除 {Amount}，用于缴纳 {n} 笔逾期罚款。
+UI/Garage_CarsList,Vehicle list,车辆列表
+UI/Vehicle_PartsList,Parts list:,零件列表：
+UI/Garage_ChallangesList,Challenge list,挑战列表
+UI/PoliceStation_LicenseList,License list,执照列表
+UI/Autodrom_ExerciseList,Driving circuit exercise list,驾驶训练场科目列表
+UI/PoliceStation_FinesList,Fine list,罚单列表
+UI/UI_Input_ForceFeedback_SpringImitation,Spring simulation method,弹簧模拟方式
+UI/Vehicle_Average,Avg. cons.,平均油耗
+UI/BuyCar_Comparison,Comparison,对比
+UI/MainMenu_settingDrawDistance_Medium,Medium,中
+UI/MainMenuAliasingMethod_Medium,Medium,中
+UI/MainMenu_Settings_Medium,Medium,中
+UI/MainMenu_Settings_Game_Default,Default,默认
+UI/UI_Statistics,Statistics,统计
+UI/Autodrom_ViolationStatistics,Violation statistics:,违规统计：
+UI/Vehicle_StatusTitle,Vehicle status,车辆状态
+UI/UI_Input_ForceFeedback_Crash,Collisions,碰撞
+UI/UI_Vehicle_ParkingBrake,Parking brake,手刹
+UI/RepairTools_Title,Hardware Store,五金店
+UI/Shipping_ConstructionStateWindowTitle,Construction,建造
+UI/UI_Story,Story,剧情
+UI/TaxiCompany_Name,Taxi depot,出租车站
+UI/CurentTime,Current time,当前时间
+UI/UI_Telephone,Phone,手机
+UI/Vehicle_Type,Vehicle type,车辆类型
+UI/CarPaint_MatallicType,Varnish type,清漆类型
+UI/PrintingHouse_Title,Print Shop,印刷厂
+UI/Shipping_ItemName_Fabrics,Fabrics,面料
+UI/CarPaint_BaseLayerThickness,Base layer thickness,底漆厚度
+UI/CarPaint_Roughness,Varnish thickness,清漆厚度
+UI/CarPaint_TintingLayer,Tint layer,着色层
+UI/Vehicle_Elantra_Status_LowFuel,Fuel low,燃油不足
+UI/GasStation_FuelType,Fuel,燃油
+UI/Vehicle_Fuel,Fuel,燃油
+UI/UI_Vehicle_Brake,Brake,刹车
+UI/UI_Expenses,Expenses,开支
+UI/Vehicle_CarTrunkNull,The vehicle is missing its trunk,车辆缺少后备箱
+UI/Vehicle_RearPartCargoNull,The vehicle is missing its rear interior,车辆缺少后排内饰
+UI/Vehicle_FrontPartCargoNull,The vehicle is missing its front interior,车辆缺少前排内饰
+UI/MainMenu_WarningEpilepsy_Msg,"A small percentage of people may experience photosensitive epileptic seizures when exposed to rapidly changing images, flashes of light, or certain graphic patterns in video games. Such reactions can occur even in individuals who have never had epilepsy or seizure disorders and do not have a diagnosed condition. If you experience any unusual sensations, stop playing immediately and seek medical advice. Possible symptoms include: dizziness, distorted vision, involuntary twitching of facial muscles or limbs, loss of coordination, confusion, brief disorientation or loss of consciousness. Seizures may cause falls and injuries. Parents are advised to monitor the condition of children and teenagers during gaming sessions, as this age group has a higher sensitivity to visual stimuli.
+
+To minimise risks, follow these recommendations:
+- Play in a well-lit room.
+- Avoid playing when extremely tired or sleep-deprived.
+- If you or anyone in your family has a history of epilepsy or seizure disorders, consult a healthcare professional before playing.","少数人在玩电子游戏时，看到快速变化的画面、闪光或某些图形图案，可能会诱发光敏性癫痫。即便从没得过癫痫或抽搐之类的毛病、也没有相关诊断的人，也可能出现这种反应。一旦感到任何异常，请立刻停止游戏并就医。可能的症状包括：头晕、视线扭曲、面部肌肉或四肢不自主抽动、动作失调、意识混乱、短暂分不清方向或失去知觉。癫痫发作还可能导致跌倒受伤。建议家长留意孩子和青少年在游戏过程中的状态，这个年龄段对视觉刺激更敏感。
+
+为把风险降到最低，请按以下建议去做：
+- 在光线充足的房间里游玩。
+- 极度疲劳或睡眠不足时不要玩。
+- 如果你或家人有癫痫或抽搐病史，请在游玩前先咨询专业医生。"
+UI/UI_Input_ForceFeedback_FullAngle,Steering angle,转向角
+UI/MainMenu_Delete,Delete,删除
+UI/UI_Input_ForceFeedback_SuspentionPunch,Suspension impacts,悬挂冲击
+UI/MainMenuAliasingMethod_UltraQuality,Ultra quality,超高画质
+UI/MainMenuAliasingMethod_UltraQualityPlus,Ultra quality +,超高画质+
+UI/MainMenuAliasingMethod_UltraPerformance,Ultra performance,超高性能
+UI/MainMenu_SettingsInput,Controls,操控
+UI/UI_CarDriving,Vehicle controls,车辆操控
+UI/ParallelParking_Description,"The exercise simulates parking between two vehicles along a road. You need to drive up to the starting line, stop, engage reverse gear, and start moving backward. Carefully fit into the designated space between imaginary vehicles, straighten the vehicle so it stands parallel to the road, secure it in the parking spot, and complete the exercise.",本科目模拟在路边两车之间停车。开到起始线前停下，挂入倒挡，然后向后倒车。小心驶入假想车辆之间的指定车位，把车摆正、与道路平行，停稳后即可完成科目。
+UI/Slide_Description,"This exercise tests your ability to start on an incline without rolling backward. You must stop before the ""STOP"" line on an incline, secure the vehicle using the parking brake, and then smoothly begin moving while releasing the parking brake and applying throttle to avoid rolling backward. Ensure the vehicle does not roll backward and continue driving once the maneuver is successfully completed",这个科目考查你在坡道上起步而不溜车的能力。你要在坡道的停止线前停车，拉手刹固定住车，然后一边松手刹一边给油，平稳起步，避免溜车。确保车辆不向后溜，顺利完成动作后继续行驶。
+UI/Snake_Description,"This exercise tests your ability to maneuver between obstacles. You need to drive up to the starting line, stop, start moving, and carefully navigate around all the cones without hitting them. Drive smoothly, avoiding sharp turns or sudden stops, and complete the exercise without crossing the boundaries of the designated path.",这个科目考查你在障碍间穿行的能力。开到起始线前停下，再起步，小心绕过所有锥桶、别碰到它们。开得平稳些，避免急转弯和急刹，全程不越出指定路线即可完成科目。
+UI/Box_Description,"The exercise tests your ability to reverse park into a garage or bay. You need to drive up to the starting line, stop, engage reverse gear, and start moving backward. Carefully enter the designated bay without hitting its boundaries, stop inside, straighten the vehicle, and complete the exercise.",本科目考查你倒车入库的能力。开到起始线前停下，挂入倒挡，然后向后倒车。小心倒进指定车位、不碰边界，在里面停稳后把车摆正，即可完成科目。
+UI/TurnAround_Description,"This exercise tests your ability to turn around on a narrow road. You need to drive up to the starting line, stop, engage first gear, and start moving. Using the minimum number of shifts between forward and reverse, turn the vehicle 180 degrees and complete the exercise without crossing the boundaries of the designated zone.",这个科目考查你在窄路上掉头的能力。开到起始线前停下，挂入一挡起步。用尽量少的进退换挡次数把车掉头 180 度，全程不越出指定区域即可完成科目。
+UI/PoliceStation_CompletedExercises,Exercises completed,已完成科目
+UI/Exercises,Exercises,练习
+UI/UI_Input_ForceFeedback_SimpleFriction,Simplified friction,简化摩擦
+UI/Shipping_Level,Level,等级
+UI/UI_Input_ForceFeedback_CenterBoost,Center gain,中心增益
+UI/Bar_Taxi,Sober driver service,代驾服务
+UI/Tasks_CheckingCar_ShifterState,Shift to P {InputAction::IA_ShiftUp} {InputAction::IA_ShiftDown},挂入 P 挡 {InputAction::IA_ShiftUp} {InputAction::IA_ShiftDown}
+UI/Tasks_CheckingCar_ManualShifterState,Shift to neutral {InputAction::IA_ShiftUp} {InputAction::IA_ShiftDown},挂入空挡 {InputAction::IA_ShiftUp} {InputAction::IA_ShiftDown}
+UI/Tasks_CheckingCar_ParkingBrake,Engage parking brake {InputAction::IA_ParkingBrake},拉起手刹 {InputAction::IA_ParkingBrake}
+UI/UI_Device,Device,设备
+UI/UI_Vehicle_SwitchMenuUp,Interior controls. Up,车内控制。向上
+UI/UI_Vehicle_SwitchMenuLeft,Interior controls. Left,车内控制。向左
+UI/UI_Vehicle_SwitchMenuDown,Interior controls. Down,车内控制。向下
+UI/UI_Vehicle_SwitchMenuRight,Interior controls. Right,车内控制。向右
+UI/Vehicle_FunctionUnavailable,Function unavailable,功能不可用
+UI/Vehicle_Chassis,Chassis,底盘
+UI/RepairStation_DetailsOfChassis,Chassis,底盘
+UI/MainMenu_ExitToMainMenuConfirmation,Return to main menu? Any unsaved progress will be lost.,返回主菜单？未保存的进度都将丢失。
+UI/MainMenu_ResaveConfirmation,Do you want to overwrite the existing save?,要覆盖现有的存档吗？
+UI/MainMenu_ExitConfirmation,Do you want to exit the game? Any unsaved progress will be lost.,要退出游戏吗？未保存的进度都将丢失。
+UI/UI_DeleteSaveConfirmation,Do you want to delete the save?,要删除这个存档吗？
+UI/Shipping_ItemName_Cement,Cement,水泥
+UI/UI_Price,Price,价格
+UI/GasStation_PricePerLitre,Price per liter,每升价格
+UI/Shipping_ResourceDescription_PurchasePrice,Purchase price,进货价
+UI/Shipping_ResourceDescription_SalePrice,Selling price,售价
+UI/Autodrome_ExerciseChaneOfExerciseName,Exercise chain,连续科目
+UI/Autodrome_ChainOfExercises_Description,"The exercise chain involves performing all available exercises in succession to test your driving skills. You must complete the “Hill Start“, “Slalom“, “U-Turn“, “Reverse Bay Parking“, and “Parallel Parking“ exercises sequentially without errors. You must stop before the “STOP“ line after each completed element. Guidelines for each element are the same as those for the respective individual exercises",连续科目要求你一口气依次完成所有可练科目，以此考查你的驾驶水平。你必须按顺序无失误地完成「坡道起步」「绕桩」「掉头」「倒车入库」和「侧方停车」。每完成一项，都要在停止线前停稳。各科目的要点与单独练习时一致。
+UI/MissionStart_Allowed,Press {InputAction::IA_StartInteraction} to start the mission,按 {InputAction::IA_StartInteraction} 开始任务
+UI/UI_Input_ForceFeedback_Sensitivity,Sensitivity,灵敏度
+UI/UI_Input_ForceFeedback_CenterBoostWidth,Center width,中心宽度
+UI/PoliceStation_FineOverdue,Fine is overdue,罚款已逾期
+UI/MainMenu_WindowMode,Display mode,显示模式
+UI/UI_Input_ForceFeedback_FrictionStiffness,Friction exponent,摩擦指数
+UI/UI_ElectricActions,Vehicle electricals,车辆电气
+UI/RepairStation_DetailsOfElectronics,Electronics,电子设备
+UI/Shipping_ItemName_Electronics,Electronics,电子设备
+UI/Vehicle_Electronics,Electronics,电子设备
+UI/MainMenu_Encyclopedia,Encyclopedia,百科
+UI/MainMenuAliasingMethod_Epic,Epic,史诗
+UI/MainMenu_Settings_Epic,Epic,史诗
+UI/Garage_NotOwned,This spot does not belong to you,这个车位不属于你
+UI/Garage_SlotOccupied,This parking spot is occupied,这个车位已被占用
+UI/Shipping_ResourceDescription_UnnecessaryItem,The merchant does not need this item,商家不需要这件货物
+UI/MainMenu_Language,Language,语言
+UI/MainMenu_DialogueLocale,Dialogue Language,对话语言
+UI/UI_InStock,in stock - ,现货 -
+UI/UI_Units,units,件
+UI/Unit_Mass_KG,kg,千克
+UI/UI_Kilometers,km,公里
+UI/Vehicle_SpeedUnit,km/h,公里/小时
+UI/UI_Litre,l.,升
+UI/Vehicle_AverageUnit,L/100km,升/100公里
+UI/Shipping_ConstructionReward,construction reward,建设奖励
+UI/UI_TargetPosition_Left,left,左
+UI/UI_TargetPosition_Right,right,右
+UI/UI_Hour,h,小时
+VehicleSpecifications/FuelCapacity,Tank capacity,油箱容量
+VehicleSpecifications/CarName,Car,车型
+VehicleSpecifications/LoadCapacity,Payload capacity,载重量
+VehicleSpecifications/MaxSpeed,Max speed,最高速度
+VehicleSpecifications/Mass,Weight,重量
+VehicleSpecifications/Power,Power,功率
+VehicleSpecifications/DriveType,Drive,驱动方式
+VehicleSpecifications/GeaboxType,Gearbox type,变速箱类型
+VehicleSpecifications/CarType,Vehicle type,车辆类型
+VehicleSpecifications/EngineType,Engine type,发动机类型
+VehicleSpecifications/SeatsNumber,Seating capacity,座位数
+VehicleSpecificationValues/MassInKg,{Mass} kg,{Mass} 公斤
+VehicleSpecificationValues/Power,{Power} hp,{Power} 马力
+VehicleSpecificationValues/PowerAtRpm,{Power} hp at {Rpm} rpm,{Power} 马力 @ {Rpm} 转/分
+VehicleSpecificationValues/SpeedInKmH,{Speed} km/h,{Speed} 公里/小时
+VehicleSpecificationValues/VolumeInLiters,{Volume} L,{Volume} 升
+VehicleSpecificationValues/SeatsNumber,,{number}
+VehicleSpecificationValues/AutomaticTransmission,Automatic,自动
+VehicleSpecificationValues/GasolineEngine,Petrol,汽油
+VehicleSpecificationValues/DieselEngine,Diesel,柴油
+VehicleSpecificationValues/RearWheelDrive,RWD,后驱
+VehicleSpecificationValues/ManualTransmission,Manual,手动
+VehicleSpecificationValues/FrontWheelDrive,FWD,前驱
+VehicleSpecificationValues/Pickup,Pickup,皮卡
+VehicleSpecificationValues/AllWheelDrive,AWD,四驱
+VehicleSpecificationValues/Sedan,Sedan,轿车
+VehicleSpecificationValues/Hatchback,Hatchback,掀背车
